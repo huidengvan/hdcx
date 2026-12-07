@@ -36,6 +36,30 @@ export function getArticleMetadata() {
     return { title: cleanTitle, filename: safeFilename, contentEl };
 }
 
+/** 判断元素是否为导出时应剔除的播放器、控制栏或非正文节点 */
+function isExcludedExportNode(node) {
+    const tag = node.tagName.toLowerCase();
+    if (
+        ['script', 'style', 'button', 'noscript', 'svg', 'audio', 'video', 'iframe', 'input'].includes(tag) ||
+        node.hasAttribute('data-no-export') ||
+        node.hasAttribute('data-audio-section') ||
+        node.hasAttribute('data-video-section') ||
+        node.classList.contains('no-print') ||
+        node.classList.contains('hash-link') ||
+        node.classList.contains('clean-btn') ||
+        node.classList.contains('theme-doc-footer') ||
+        node.classList.contains('pagination-nav') ||
+        node.classList.contains('breadcrumbs')
+    ) {
+        return true;
+    }
+    const id = node.id || '';
+    if (id.startsWith('audio-section-') || id.startsWith('video-section-')) {
+        return true;
+    }
+    return false;
+}
+
 /** 提取排版工整的纯文本（严格剥离 Markdown 语法标记） */
 export function extractPlainText(title, contentElement, includeAnchors) {
     let plain = `${title}\n${'='.repeat(Math.min(Math.max(title.length * 2, 10), 50))}\n\n`;
@@ -53,12 +77,7 @@ export function extractPlainText(title, contentElement, includeAnchors) {
         if (node.nodeType !== Node.ELEMENT_NODE) return '';
 
         const tag = node.tagName.toLowerCase();
-        if (['script', 'style', 'button', 'noscript', 'svg'].includes(tag) ||
-            node.classList.contains('hash-link') ||
-            node.classList.contains('clean-btn') ||
-            node.classList.contains('theme-doc-footer') ||
-            node.classList.contains('pagination-nav') ||
-            node.classList.contains('breadcrumbs')) {
+        if (isExcludedExportNode(node)) {
             return '';
         }
 
@@ -114,12 +133,7 @@ export function serializeToXhtml(node, includeAnchors) {
     if (node.nodeType !== Node.ELEMENT_NODE) return '';
 
     const tag = node.tagName.toLowerCase();
-    if (['script', 'style', 'button', 'noscript', 'svg'].includes(tag) ||
-        node.classList.contains('hash-link') ||
-        node.classList.contains('clean-btn') ||
-        node.classList.contains('theme-doc-footer') ||
-        node.classList.contains('pagination-nav') ||
-        node.classList.contains('breadcrumbs')) {
+    if (isExcludedExportNode(node)) {
         return '';
     }
 
@@ -361,6 +375,9 @@ export async function exportEpub(includeAnchors) {
 
         // 1. 克隆正文 DOM 树，完全在内存中独立处理 EPUB 专属排版与结构，不污染当前网页
         const clonedEl = contentEl.cloneNode(true);
+        clonedEl
+            .querySelectorAll('[data-no-export], [data-audio-section], [data-video-section], [id^="audio-section-"], [id^="video-section-"], .no-print, audio, video, iframe')
+            .forEach((el) => el.remove());
 
         // 2. 收集正文中所有的章节标题，分配符合 XML 1.0 规范的纯 ASCII 标识符（sec-1, sec-2...）
         // 彻底解决安卓与 iOS 平台各阅读器（微信读书、苹果图书）因中文或全角标点导致 XML ID 解析失败、点击无反应的根本问题

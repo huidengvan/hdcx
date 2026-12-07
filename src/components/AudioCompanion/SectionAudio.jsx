@@ -90,6 +90,7 @@ export default function SectionAudio({
       ref={cardRef}
       id={`audio-section-${trackId}`}
       data-audio-section=""
+      data-no-export=""
       className={`${styles.sectionCard} ${isCurrent ? styles.active : ''} ${isFocused ? styles.cardFocused : ''}`}
     >
       <div className={styles.cardMainRow}>

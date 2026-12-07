@@ -73,6 +73,8 @@ export default function SectionVideo({
     <div
       ref={cardRef}
       id={`video-section-${trackId}`}
+      data-video-section=""
+      data-no-export=""
       className={`${styles.sectionCard} ${isOpen ? styles.active : styles.videoCard}`}
       onClick={!isOpen ? handleOpenPlay : undefined}
     >
