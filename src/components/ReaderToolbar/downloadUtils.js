@@ -210,6 +210,9 @@ export function serializeToXhtml(node, includeAnchors) {
     for (const child of node.childNodes) {
         children += serializeToXhtml(child, includeAnchors);
     }
+    if (tag === 'p' && !includeAnchors) {
+        children = children.replace(/^[\s\u00A0\u3000]+/, '');
+    }
 
     return `<${tag}${attrs}>${children}</${tag}>`;
 }
@@ -486,7 +489,7 @@ h1, h2, h3, h4, h5, h6 {
 p {
   margin: 0.9em 0;
   text-align: justify;
-  text-indent: 2em;
+  text-indent: ${includeAnchors ? '2em' : '0'};
   color: inherit;
 }
 blockquote {
