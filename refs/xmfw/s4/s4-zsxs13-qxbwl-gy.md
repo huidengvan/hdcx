@@ -15,7 +15,7 @@ import TOCInline from '@theme/TOCInline';
 
 ---
 
-## 提纲
+- **提纲**
 
 - [前行备忘录•归依实修引导01-08（提纲）.pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC01-08%EF%BC%88%E6%8F%90%E7%BA%B2%EF%BC%89.pdf)
 
