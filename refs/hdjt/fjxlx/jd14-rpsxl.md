@@ -2,7 +2,7 @@
 title: "《入菩萨行论》简要版"
 date: 2020-12-14T17:26:13-08:00
 draft: false
-sidebar_position: 1
+sidebar_position: 99
 ---
 
 import TOCInline from '@theme/TOCInline';
