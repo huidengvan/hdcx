@@ -17,8 +17,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教247•发心 020
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E5%8F%91%E5%BF%83%E8%AE%B2%E8%AE%B020.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87247%EF%BC%88%E5%8F%91%E5%BF%8320%EF%BC%89.mp3)
 
 ## 丙三、开示菩提心学处　分二：一、愿菩提心学处；二、行菩提心学处——修学六度
 
@@ -147,8 +147,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教248•发心 021
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E5%8F%91%E5%BF%83%E8%AE%B2%E8%AE%B021.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87248%EF%BC%88%E5%8F%91%E5%BF%8321%EF%BC%89.mp3)
 
 ###### 庚三、总结要义
 
@@ -233,8 +233,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教249•发心 022
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E5%8F%91%E5%BF%83%E8%AE%B2%E8%AE%B022.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87249%EF%BC%88%E5%8F%91%E5%BF%8322%EF%BC%89.mp3)
 
 
 #### 戊二、自他相换　分二：一、教导修法；二、显示利益劝导勤修
@@ -472,8 +472,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教250•发心 023
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E5%8F%91%E5%BF%83%E8%AE%B2%E8%AE%B023.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87250%EF%BC%88%E5%8F%91%E5%BF%8323%EF%BC%89.mp3)
 
 #### 戊三、自轻他重 分二：一、修法；二、典范
 
@@ -663,8 +663,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教251•发心 024
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E5%8F%91%E5%BF%83%E8%AE%B2%E8%AE%B024.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87251%EF%BC%88%E5%8F%91%E5%BF%8324%EF%BC%89.mp3)
 
 ### 丁二、行菩提心学处——修学六度　分二：一、正说六度；二、总示要义
 
@@ -850,8 +850,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教252•发心 025
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E5%8F%91%E5%BF%83%E8%AE%B2%E8%AE%B025.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87252%EF%BC%88%E5%8F%91%E5%BF%8325%EF%BC%89.mp3)
 
 ###### 癸二、明确当前修持之处
 
@@ -1022,8 +1022,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教253•发心 026
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E5%8F%91%E5%BF%83%E8%AE%B2%E8%AE%B026.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87253%EF%BC%88%E5%8F%91%E5%BF%8326%EF%BC%89.mp3)
 
 ###### 庚二、为法苦行忍　分二：一、此忍修法；二、树立坚毅苦行大观念
 
@@ -1160,8 +1160,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教254•发心 027
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E5%8F%91%E5%BF%83%E8%AE%B2%E8%AE%B027.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87254%EF%BC%88%E5%8F%91%E5%BF%8327%EF%BC%89.mp3)
 
 ##### 己四、精进度　分二：一、三种精进；二、劝导养成精进品德
 
@@ -1288,8 +1288,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教255•发心 028
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E5%8F%91%E5%BF%83%E8%AE%B2%E8%AE%B028.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87255%EF%BC%88%E5%8F%91%E5%BF%8328%EF%BC%89.mp3)
 
 ##### 己五、静虑度　分二：一、静虑前行；二、真实静虑
 
@@ -1448,8 +1448,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教256•发心 029
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E5%8F%91%E5%BF%83%E8%AE%B2%E8%AE%B029.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87256%EF%BC%88%E5%8F%91%E5%BF%8329%EF%BC%89.mp3)
 
 ##### 己六、般若度　分三：一、闻慧；二、思慧；三、修慧
 
@@ -1634,8 +1634,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教257•发心 030
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E5%8F%91%E5%BF%83%E8%AE%B2%E8%AE%B030.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87257%EF%BC%88%E5%8F%91%E5%BF%8330%EF%BC%89.mp3)
 
 ###### 辛二、阿底峡尊者所说
 
@@ -1771,8 +1771,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教258•发心 031
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E5%8F%91%E5%BF%83%E8%AE%B2%E8%AE%B031.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87258%EF%BC%88%E5%8F%91%E5%BF%8331%EF%BC%89.mp3)
 
 ###### 辛二、由种种门径显示具空悲心要菩提心为大道之本　分三：一、无大心仅凭神通之局限；二、具菩提心利他之功德；三、依三大善心增减辨别功德真伪
 
@@ -1907,8 +1907,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教259•发心 032
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E5%8F%91%E5%BF%83%E8%AE%B2%E8%AE%B032.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87259%EF%BC%88%E5%8F%91%E5%BF%8332%EF%BC%89.mp3)
 
 ###### 癸三、闻思修应懂得归纳修持心要　分三：一、归纳心要之必要；二、举例说明如何归纳心要；三、以公案说明不善归纳之过患
 

@@ -17,8 +17,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教260•金刚萨埵 01
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5%E8%AE%B2%E8%AE%B001.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87260%EF%BC%88%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B501%EF%BC%89.mp3)
 
 **虽离二障而示净治相，虽圆大道然示修学规，**
 
@@ -171,8 +171,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教261•金刚萨埵 02
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5%E8%AE%B2%E8%AE%B002.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87261%EF%BC%88%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B502%EF%BC%89.mp3)
 
 ##### 戊四、对治力
 
@@ -301,8 +301,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教262•金刚萨埵 03
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5%E8%AE%B2%E8%AE%B003.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87262%EF%BC%88%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B503%EF%BC%89.mp3)
 
 ###### 庚二、显示伏藏仪轨
 
@@ -459,8 +459,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教263•金刚萨埵 04
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5%E8%AE%B2%E8%AE%B004.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87263%EF%BC%88%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B504%EF%BC%89.mp3)
 
 ###### 辛二、放光下度众生普令成佛、完成色身利他事业
 
@@ -605,8 +605,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 普贤上师言教264•金刚萨埵 05
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5/%E6%96%87%E6%9C%AC/%E8%A8%80%E6%95%99-%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5%E8%AE%B2%E8%AE%B005.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99/%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5/%E9%9F%B3%E9%A2%91/%E5%A4%A7%E5%9C%86%E6%BB%A1%E9%BE%99%E9%92%A6%E5%BF%83%E9%AB%93%E5%89%8D%E8%A1%8C%E5%BC%95%E5%AF%BC%E6%96%87264%EF%BC%88%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B505%EF%BC%89.mp3)
 
 ### 丙四、观诵利益　分二：一、念诵百字明利益；二、密乘行者修持本法之重要性
 
