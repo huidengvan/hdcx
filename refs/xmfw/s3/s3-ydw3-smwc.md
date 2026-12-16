@@ -86,6 +86,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第01课
 
+<SectionAudio
+  id="s3-ydw3-smwc-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常01.mp3"
+  title="前行引导文·寿命无常 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **三有无常观为幻化相，**  
 
 **置现世务如弃舍唾涎，**  
@@ -236,6 +243,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第02课
 
+<SectionAudio
+  id="s3-ydw3-smwc-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常02.mp3"
+  title="前行引导文·寿命无常 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **这就是说，当一大劫的坏期来临之时，内情众生自下界起次第空尽后，初禅天处以下将成一个有情也没有。此后，虚空中将渐次出现七日：以一日而枯死一切果木园林；以二日出，溪流池沼悉皆干竭，无有遗余；以三日出，诸大江河悉皆干竭；由四日出，无热恼大池亦尽干竭；以五日出，外大海水干涸一百由旬，渐次干涸二百由旬、七百由旬、一千由旬、一万由旬，乃至八万由旬，所余的水量又从由旬、俱赊卢起，终将干至连如牛迹中水也无遗余，而干涸穷尽；由六日出，大地包括雪山皆被烧燃；以七日出，须弥山王、四大部洲、八小辅洲、七大金山、铁轮围山悉皆烧燃，随后成一火聚向下旋烧一切地狱之处。火焰上腾，梵天诸空虚宫殿亦皆烧坏，光明天诸幼小天子悉皆惊怖，举声唱言“如此大火，炽然来矣”，尔时诸耆年天子安慰道：此火昔日亦至梵世，随后退没，勿得惊怖。**
 
 心要提示：
@@ -328,6 +342,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第03课
 
+<SectionAudio
+  id="s3-ydw3-smwc-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常03.mp3"
+  title="前行引导文·寿命无常 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **如是水坏满七次后，下基十字金刚杵形风轮上举，三禅天处以下如风飘散粉尘一般飘散而坏。如是一个三千大千世界中的十亿数的四大部洲、须弥山王以及诸天处所，一切同时坏灭后，最后一切成一虚空。**
 
 “水坏满七次”，指七火一水八大劫作为一个周期，每个周期末尾一劫都以水灾坏灭世间。这样的周期满七次即五十六劫以后，又有七个大劫以火灾毁灭世间。再到第八大劫即第六十四劫，以风灾来坏灭世间。
@@ -366,6 +387,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 第04课
+
+<SectionAudio
+  id="s3-ydw3-smwc-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常04.mp3"
+  title="前行引导文·寿命无常 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ## 丁二、思维内精华有情而修无常
 
@@ -511,6 +539,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第05课
 
+<SectionAudio
+  id="s3-ydw3-smwc-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常05.mp3"
+  title="前行引导文·寿命无常 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 《杂譬喻经》里讲了这样一则因缘。佛在世时有一个国王，手下有五个大臣。有个大臣头天晚上请佛应供，佛没有受请，大臣就回去了。国王因此来请佛，佛说：“这个大臣今天就要死了，明天由谁来作福呢？”
 
 大臣曾请相师看过相，相师说：“你会死在兵器之下。”所以他常常派军兵在身边护卫，自己手上也拿着剑，时时警惕。这天到了深夜，他想睡觉，就把剑交给妻子持着。妻子很困，一下子睡过去了，结果剑掉下来斩断了丈夫的头。妻子就在旁边啼哭。国王听说后当即召集那四个大臣问道：“你们都在保卫他，怎么会发生这种奸变？ 他的妻子跟丈夫在一起，怎么突然就导致这种过失？当时谁在旁边？”之后立即斩掉了四个大臣的右手。
@@ -571,6 +606,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 第06课
+
+<SectionAudio
+  id="s3-ydw3-smwc-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常06.mp3"
+  title="前行引导文·寿命无常 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ## 三、思维圣士夫而修无常
 
@@ -676,6 +718,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第07课
 
+<SectionAudio
+  id="s3-ydw3-smwc-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常07.mp3"
+  title="前行引导文·寿命无常 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 总的思维
 
 思维时先要有劫的观念，知道九十一劫中出现了很多次成住坏空、火水风三灾，在那之前毗婆尸佛出世。那时的情形如同释迦佛所说，毗婆尸佛怎么降神、出胎，童年具足哪些殊胜德相，长大后如何见到老、病、死和沙门现相，触动出离心而出家学道，之后观十二缘起成道，由梵天劝请转三乘法轮，度大弟子提舍、骞荼等，以后就入灭了。这一幕幕情景要在心中具体地现出来，之后会确信在久远劫前有佛出世，当时三会度了无数圣弟子，他们都证得圣果，之后全部入涅槃，今天一个也不剩。
@@ -743,6 +792,13 @@ import TOCInline from '@theme/TOCInline';
 2、简述释迦佛出世因缘。
 
 ## 第08课
+
+<SectionAudio
+  id="s3-ydw3-smwc-08"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常08.mp3"
+  title="前行引导文·寿命无常 第08课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 以下讲述佛的两大上首弟子，称为“第一双”的舍利弗和目犍连入灭的经过，以及第一大比丘尼大爱道，连同五百阿罗汉尼示现涅槃的经过。
 
@@ -834,6 +890,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第09课
 
+<SectionAudio
+  id="s3-ydw3-smwc-09"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常09.mp3"
+  title="前行引导文·寿命无常 第09课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 世尊的涅槃
 
 那时，佛在舍卫国祇树给孤独园，尊者阿难来到世尊这里，头面礼足，站在一边。不久用双手摸如来的脚后，又以口亲吻如来的脚而这样说：“圣尊的法体何故如此呢？皮肉这样松缓，如来的身体不如从前了。”世尊说：“如是，阿难！正如你所说，如来身上的皮肉已经松缓，今天的身体不如从前。为什么呢？受了这个身就要被病所逼迫。要病的众生被病所困，应死的众生也为死所逼恼。今天如来已经衰微，年过80了。”阿难听到这话后止不住地哽咽悲泣，并这样说：“可悲啊！老来的时候竟是这般光景。”
@@ -906,6 +969,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第10课
 
+<SectionAudio
+  id="s3-ydw3-smwc-10"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常10.mp3"
+  title="前行引导文·寿命无常 第10课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 那时，阿难从座位起身，上前启白如来说：“佛灭度后，安葬的方式如何？”佛告诉阿难：“你不用说了，想想你该做的事情，诸清信士们会乐意去做。”当时，阿难再三启白：“佛灭度后，葬法如何？”佛说：“要知葬法的话，应当如转轮圣王的安葬方式。”
 
 之后，世尊告诉阿难：“我们一起去拘尸城，末罗双树间。”阿难说：“遵命！”就和大众围绕世尊在道上走。有一位梵志从拘尸城去往波婆城，途中远远见到世尊，容貌端正，诸根寂静安定，见后欢喜，善心自然生起，就前往世尊这里，问讯后在一面站立，启白佛说：“我住的村落离此不远，唯愿世尊到我那里住一宿，用过早餐后再去城里。”佛说：“且止！且止！你现在这样说就已经供养我了。”当时，梵志再三祈请，佛还是像前面一样回答，又告诉梵志：“阿难在后面，你可以跟他说明意思。”梵志听后就到阿难这里，问讯后在一面站立，对阿难说：“我住的村落离此不远，想请世尊屈驾到我那里住一晚，清晨吃饭后再去城里。”阿难说：“止！止！梵志！你现在已经作了供养。”梵志殷勤地再三祈请，阿难回答说：“天气这么酷热，村庄又离得很远，世尊也很累，不能再劳累了。”
@@ -958,6 +1028,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第11课
 
+<SectionAudio
+  id="s3-ydw3-smwc-11"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常11.mp3"
+  title="前行引导文·寿命无常 第11课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 对比思维
 
 这里重点是对比思维，由见到不可思议的佛和圣者阿罗汉示现涅槃，反观自己虚假不净、随时会被死缘摧灭的身体，自然会想到：**不晓得什么时候身体就摧灭了，因此要及时修法**。
@@ -997,6 +1074,13 @@ import TOCInline from '@theme/TOCInline';
 1、对比思维的理路是什么？以释迦佛为例，详述对比圣士夫而思维自身无常的方法。
 
 ## 第12课
+
+<SectionAudio
+  id="s3-ydw3-smwc-12"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常12.mp3"
+  title="前行引导文·寿命无常 第12课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 前面讲到思择内情众生而修无常，在死时无法退却方面，《阿含经》里有很多非常有深义的公案。其实，祖师的教言都来自佛经，譬如当死来临之际，以勇力、财富、智辩、美色、快奔等都无法逃出，没有藏身之处，无法贿赂、收买，甚至以佛力也无法延缓，对此要以经中的案例来得到深刻了解。以下再补充有关案例的说明。
 
@@ -1100,6 +1184,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 第13课
+
+<SectionAudio
+  id="s3-ydw3-smwc-13"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常13.mp3"
+  title="前行引导文·寿命无常 第13课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ## 四、思维世间主而修无常
 
@@ -1259,6 +1350,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第14课
 
+<SectionAudio
+  id="s3-ydw3-smwc-14"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常14.mp3"
+  title="前行引导文·寿命无常 第14课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 二、一切游戏园林
 
 再观察帝释天王的第二园林，有几种林，名字各是什么。此处帝释园林叫做“一切游戏园林”，这个林的自体叫做“一切林”，在这林中有很多天子和天女们一起游戏享乐，百千天女随着心中所想而游戏。
@@ -1376,6 +1474,13 @@ import TOCInline from '@theme/TOCInline';
 1、详细复述《正法念处经》中讲到的三十三天善法堂天里天王及天众福乐的情形，一一思维其福乐相，熟悉此天的状况。
 
 ## 第15课
+
+<SectionAudio
+  id="s3-ydw3-smwc-15"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常15.mp3"
+  title="前行引导文·寿命无常 第15课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 对比思维
 
@@ -1517,6 +1622,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第16课
 
+<SectionAudio
+  id="s3-ydw3-smwc-16"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常16.mp3"
+  title="前行引导文·寿命无常 第16课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 饮食音乐
 
 接着要想到，高耸入云、身形巨大的天人们来到大海般广阔的天河旁边，缓缓流淌的河水里充满了色彩缤纷、香气浓郁、无比美味的天界饮料，天人们随意享用。饮料总的有三种：一种叫“欢喜饮”，喝了以后没有醉乱，使得心情十分畅悦；第二种叫“能观饮”，喝了以后眼目清明、视野广阔，顿时能毫无障碍地见到天界极广阔范围里的各种园林、山峰等极微细的色法情形；第三种叫“众味饮”，它的品种非常多，喝了以后色身精力百倍增长，充满活力。
@@ -1647,6 +1759,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第17课
 
+<SectionAudio
+  id="s3-ydw3-smwc-17"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常17.mp3"
+  title="前行引导文·寿命无常 第17课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 转轮王的无常
 
 此瞻部洲人寿无量岁到八万岁时有转轮王出世，由于此王由轮旋转而行，威德胜伏一切，故称“转轮王”。由于所驾驭的轮宝有金、银、铜、铁四种，故轮王有四种：铁轮王统领一洲的疆域，铜轮王统领二洲的疆域，银轮王统领三洲的疆域，金轮王统领四洲的疆域。四种轮王以威德平定诸方的方式有所差别。金轮王是由诸小王亲自来请，他们说：“我们国土安稳富乐，人口众多，唯愿天尊亲垂教敕，我们都是天尊的辅翼随从。”银轮王需要亲自前往彼土，彼方的小王称臣拜伏。如果是铜轮王，到彼国后要宣扬自身威德，与之较量，彼方小王钦佩，推为尊胜。如果是铁轮王，也要前往彼国，排兵列阵显示君威，一旦胜伏对方就到此为止，对方称臣。所有轮王都不会伤害对方，得胜后都使得天下小国安居乐业，劝化众生普行十善业道。
@@ -1721,6 +1840,13 @@ import TOCInline from '@theme/TOCInline';
 [[1]](#_ftnref1)仞：古时八尺或七尺为一仞。
 
 ## 第18课
+
+<SectionAudio
+  id="s3-ydw3-smwc-18"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常18.mp3"
+  title="前行引导文·寿命无常 第18课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 王城
 
@@ -1849,6 +1975,13 @@ import TOCInline from '@theme/TOCInline';
 1、思维大善见王的王城、住宅、眷属、权势和受用，并与自身所拥有的现世法作对比，显出巨大的差距。思维大善见王出现无常的情形，之后反观自身，打破常有观念。
 
 ## 第19课
+
+<SectionAudio
+  id="s3-ydw3-smwc-19"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常19.mp3"
+  title="前行引导文·寿命无常 第19课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 中阿含王相应品牛粪喻经第四
 
@@ -2018,6 +2151,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第20课
 
+<SectionAudio
+  id="s3-ydw3-smwc-20"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常20.mp3"
+  title="前行引导文·寿命无常 第20课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ## 丁五、思维种种喻义而修习无常
 
 **思维种种喻义而修习无常者，总的思维劫的增减也无常。**
@@ -2122,6 +2262,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第21课
 
+<SectionAudio
+  id="s3-ydw3-smwc-21"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常21.mp3"
+  title="前行引导文·寿命无常 第21课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 下面再讲讲人寿十岁时，出现三中劫的状况。
 
 ### 三中劫
@@ -2220,6 +2367,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第22课
 
+<SectionAudio
+  id="s3-ydw3-smwc-22"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常22.mp3"
+  title="前行引导文·寿命无常 第22课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 《弥勒大成佛经》
 
 释迦佛在《弥勒大成佛经》中具体讲到怙主弥勒降生后成佛、转正法轮的情形。经中说：
@@ -2271,6 +2425,13 @@ import TOCInline from '@theme/TOCInline';
 弥勒佛在此金刚座上转正法轮，宣说这是苦，苦圣谛；这是集，集圣谛；这是灭，灭圣谛；这是道，道圣谛。而且，演说了三十七品助菩提法。也宣说了十二因缘：无明缘行；行缘识；识缘名色；名色缘六入；六入缘触；触缘受；受缘爱；爱缘取；取缘有；有缘生；生缘老死忧悲苦恼等。
 
 ## 第23课
+
+<SectionAudio
+  id="s3-ydw3-smwc-23"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常23.mp3"
+  title="前行引导文·寿命无常 第23课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 当时，大地普皆震动，这样的音声传遍三千大千世界。又穿过无数世界，下至阿鼻地狱，上至色究竟天。当时，四天王各自统领无数鬼神，高声唱道：“佛日出时降法雨露，世间眼目今者始开，普令大地一切八部，与佛有缘皆得闻知。”
 
@@ -2335,6 +2496,13 @@ import TOCInline from '@theme/TOCInline';
 1、如理思维《弥勒大成佛经》中，弥勒降生后成佛、转正法轮等的情形。
 
 ## 第24课
+
+<SectionAudio
+  id="s3-ydw3-smwc-24"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常24.mp3"
+  title="前行引导文·寿命无常 第24课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 贤劫千佛简介
 
@@ -2427,6 +2595,13 @@ import TOCInline from '@theme/TOCInline';
 3、世间总、别的循环相分别是怎样的？
 
 ## 第25课
+
+<SectionAudio
+  id="s3-ydw3-smwc-25"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常25.mp3"
+  title="前行引导文·寿命无常 第25课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ## 别观有二：一、时序无常观；二、分类无常观。
 
@@ -2562,6 +2737,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第26课
 
+<SectionAudio
+  id="s3-ydw3-smwc-26"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常26.mp3"
+  title="前行引导文·寿命无常 第26课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **往昔百年之前一切人中，现在未死而留存的一个也没有，现在南瞻部洲一切众生，百年之内也将全数死尽，无一剩余。**
 
 这里是从前后观察，往前看，百年之前的人是不是全部死掉了？往后看，现在的人百年之内是不是全部要死掉？这就看到实在太无常！一下子就没有了。曾经出现过的一切，过了百年就彻底清场，这世上还有什么可依靠的呢？要像这样来认识。
@@ -2589,6 +2771,13 @@ import TOCInline from '@theme/TOCInline';
 1、结合历史，思维百年之前的一切人如今全部死亡，现在的人百年内也会如此，引生无常定解。
 
 ## 第27课
+
+<SectionAudio
+  id="s3-ydw3-smwc-27"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常27.mp3"
+  title="前行引导文·寿命无常 第27课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 二、分类无常观
 
@@ -2687,6 +2876,13 @@ import TOCInline from '@theme/TOCInline';
 5、“积集皆消散”的思维理路是什么？掌握后数数思维。
 
 ## 第28课
+
+<SectionAudio
+  id="s3-ydw3-smwc-28"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常28.mp3"
+  title="前行引导文·寿命无常 第28课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### （三）合会皆别离
 
@@ -2797,6 +2993,13 @@ import TOCInline from '@theme/TOCInline';
 3、思维顶生王的公案以及近前的事例，认定“崇高必堕落”之理，由此转心求真实果位，数数思维。
 
 ## 第29课
+
+<SectionAudio
+  id="s3-ydw3-smwc-29"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常29.mp3"
+  title="前行引导文·寿命无常 第29课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 顶生圣王经
 
@@ -2929,6 +3132,13 @@ import TOCInline from '@theme/TOCInline';
 1、为什么崇高必定要堕落？这里蕴含了怎样的缘起道理？根据《顶生圣王经》，分析顶生王堕落的必然性所在。
 
 ## 第30课
+
+<SectionAudio
+  id="s3-ydw3-smwc-30"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常30.mp3"
+  title="前行引导文·寿命无常 第30课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 异梦记
 
@@ -3071,6 +3281,13 @@ import TOCInline from '@theme/TOCInline';
 2、人处在高位时，膨胀我执、加剧造业的情形是怎样的？（从嗔恚报复、贪求欲妙这两分作观察。）由此确认崇高必堕落的缘起定律。
 
 ## 第31课
+
+<SectionAudio
+  id="s3-ydw3-smwc-31"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常31.mp3"
+  title="前行引导文·寿命无常 第31课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **是故心作是念：恒无衰坏天地众生普应供养的无上正等觉位，我唯修此。**
 
@@ -3252,6 +3469,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第32课
 
+<SectionAudio
+  id="s3-ydw3-smwc-32"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常32.mp3"
+  title="前行引导文·寿命无常 第32课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **之宝乃独坐自思，深自悔过，欲到五台，访此僧，求自新法。父母不许。在家三月余日，鬼魅日盛，坐卧不安，遂决意欲行。**
 
 之宝就独坐自己反思，深自悔责，想到五台寻访此僧，求治心的办法。但父母不允许。在家三个多月，鬼魅一天比一天厉害，他坐卧不安，就决心要走。
@@ -3406,6 +3630,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第33课
 
+<SectionAudio
+  id="s3-ydw3-smwc-33"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常33.mp3"
+  title="前行引导文·寿命无常 第33课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### （六）苦乐无常
 
 先明总的法则苦乐无常。有情的受用可以大分为苦、乐两种，由于是因缘力所现，不能自持而长久，所以缘散当即变坏。也就是苦和乐是一段一段的，总是苦后出乐、乐后成苦，因此没有常性。接着，这一主题的思择修分成两类：首先，看到苦乐随着阶段而变换的情形，通过具体事例来认证、断定，由衷地起心：我不要在苦乐上起得失的纠缠。其次要看到，为佛法难行是先苦后乐的路，为世法享乐造罪是先乐后苦的路。在这上断定后就毅然绝然地舍掉世间享乐，一心为法难行苦行。
@@ -3556,6 +3787,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第34课
 
+<SectionAudio
+  id="s3-ydw3-smwc-34"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常34.mp3"
+  title="前行引导文·寿命无常 第34课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 苦乐无常，只是业变的，一点不自在
 
 学这个公案关键要看到整个过程由业在支配。弥兰代表轮回中的有情，不自在地受因缘支配。众生过去造了很多业，这些业按次序都排定了，要来显现果报。由于所造的不全是善业，善业恶业非常多，所以苦乐不断地循环。
@@ -3658,6 +3896,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第35课
 
+<SectionAudio
+  id="s3-ydw3-smwc-35"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常35.mp3"
+  title="前行引导文·寿命无常 第35课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 二、分类无常观总说
 
 **具体地说，一切生者无常而死，一切积集无常而尽，一切合会无常而离，一切堆积无常而倒，一切崇高无常而堕。如是一切亲怨、苦乐、贤劣、分别也都无常。**
@@ -3727,6 +3972,13 @@ import TOCInline from '@theme/TOCInline';
 2、观察生、积集、合会、堆积、崇高、亲等法都是坏灭性，由此从这些法中退心，而一心进取法道。
 
 ## 第36课
+
+<SectionAudio
+  id="s3-ydw3-smwc-36"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常36.mp3"
+  title="前行引导文·寿命无常 第36课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **为法难行受很多门类的苦，然而终将得到无上喜乐，就如过去出世的诸佛、诸先辈和至尊米拉日巴那样；由造罪积受用，虽然经营而作成了安乐，然而终将成为无边际的苦。如昔日Nia沃国家最初七天降粮食雨，接着七天降衣服雨，接着七天降珍宝雨，最后降土雨，而国人全数埋在土下，死后堕入恶趣。苦乐的情形就是像譬喻这样，因而心想：我要做到对无常的苦乐不作得失的缠缚，而且对世间此生的一切喜乐受用，要做到像唾液一样舍弃，为法难行、以坚毅取受诸苦后，追步诸佛先圣之足迹。诚心如此观修。**
 
@@ -3810,6 +4062,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第37课
 
+<SectionAudio
+  id="s3-ydw3-smwc-37"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常37.mp3"
+  title="前行引导文·寿命无常 第37课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 三、从结局看到，成无上乐和成无边苦的差别
 
 结局要看到，如果为法难行，在这过程中能克服一切困难，各种苦都能安忍而受，那最终会得到无上喜乐，如同诸佛诸祖那样。什么原因呢？法的功用是寂灭掉苦和苦因，在这个过程中，只要能忍一时之苦，就会逐渐地去掉大苦、中苦、小苦，最终连微细苦都去掉。为法难行忍苦能去掉长劫的生死大苦，就像治病要接受手术、吃药那样，所以，忍一时之苦能得无上的乐。
@@ -3886,6 +4145,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第38课
 
+<SectionAudio
+  id="s3-ydw3-smwc-38"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常38.mp3"
+  title="前行引导文·寿命无常 第38课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 五、心中立志：舍弃世乐如唾液！
 
 得到了以上的胜解后就要立出世志，这又包括消极和积极两分。消极就是把一切世间乐全部像唾液一样舍掉，修出世心、离欲心。也就是看到一切世乐都毫无意义，而且享乐过后接着就是无边的大苦，因此视它为毒。就像喉咙里卡着一口痰，只想把它吐掉，不想留着，因为留着是过患。或者像手被毒蛇咬伤，染了蛇毒，会马上切除，怕感染全身。
@@ -3947,6 +4213,13 @@ import TOCInline from '@theme/TOCInline';
 （4）引生此志的关键是什么？
 
 ## 第39课
+
+<SectionAudio
+  id="s3-ydw3-smwc-39"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常39.mp3"
+  title="前行引导文·寿命无常 第39课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 这节课再补充“堆积皆倒塌”这一科下的内容。
 
@@ -4062,6 +4335,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第40课
 
+<SectionAudio
+  id="s3-ydw3-smwc-40"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常40.mp3"
+  title="前行引导文·寿命无常 第40课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 逍遥游
 
 前面由堆积皆倒塌，说出了一切世间有为的功用、事业、名利、享受全是虚无实义的。看到了它的败亡，就知道为它劳心劳力不值得，因此要寻求一个大道，得到超越世间的自在。这样就发心像噶举先德那样，远离家乡，脱离世缘浓厚的地方，前往清净山林。家也不要，财也不要，世俗朋友也不要，衣食名全部减掉，走一心修法的道路。由于我们这个时代的人对世法迷执得太深、耽著得太浓，会感觉这样很可怕吧？太苦了吧？为此，今天按照憨山大师注解的《庄子》，来讲讲当脱离了功、名、我这三件事以后，会得到大的逍遥自在。
@@ -4154,6 +4434,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第41课
 
+<SectionAudio
+  id="s3-ydw3-smwc-41"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常41.mp3"
+  title="前行引导文·寿命无常 第41课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### （七）贤劣无常与分别无常
 
 首先明确这两段修心的路线。先要发展贤劣无常方面的修心，接着更细地落实到分别无常的修心上，从而使我们的心从“日日进步”发展到“念念在法”，十分精密地把心完全纳入到法道中。
@@ -4240,6 +4527,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第42课
 
+<SectionAudio
+  id="s3-ydw3-smwc-42"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常42.mp3"
+  title="前行引导文·寿命无常 第42课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 3、米拉日巴尊者的歌诀
 
 **米拉日巴尊者云：“寂无人谷岩洞中，心灰无复起心时，师乃三世佛体性，心切无有分离时”，需如此说般修持。**
@@ -4291,6 +4585,13 @@ import TOCInline from '@theme/TOCInline';
 3、如何作念思维能够掌控自心念念在道、不落入非法？
 
 ## 第43课
+
+<SectionAudio
+  id="s3-ydw3-smwc-43"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常43.mp3"
+  title="前行引导文·寿命无常 第43课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 总的对无常法印修深信心
 
@@ -4504,6 +4805,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第44课
 
+<SectionAudio
+  id="s3-ydw3-smwc-44"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常44.mp3"
+  title="前行引导文·寿命无常 第44课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 由死缘极多观死状不定
 
 这里关键要看到，相比于活缘，死缘占绝大多数。由此会感觉到命运叵测，朝不保夕，时时会死，处处可能死，以什么方式、什么作者致死都是不定的。
@@ -4582,6 +4890,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 第45课
+
+<SectionAudio
+  id="s3-ydw3-smwc-45"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常45.mp3"
+  title="前行引导文·寿命无常 第45课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 丁七、思维猛利欲而修无常
 
@@ -4662,6 +4977,13 @@ import TOCInline from '@theme/TOCInline';
 （3）平时修念死想的标准是什么？
 
 ## 第46课
+
+<SectionAudio
+  id="s3-ydw3-smwc-46"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常46.mp3"
+  title="前行引导文·寿命无常 第46课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 二、恒时劝勉自心行十法行分二：（一）总说；（二）别说。
 
@@ -4782,6 +5104,13 @@ import TOCInline from '@theme/TOCInline';
 （4）细致思维本科法义，归纳修法要点。
 
 ## 第47课
+
+<SectionAudio
+  id="s3-ydw3-smwc-47"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常47.mp3"
+  title="前行引导文·寿命无常 第47课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ##### 十二、觉受现证
 
@@ -4933,6 +5262,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第48课
 
+<SectionAudio
+  id="s3-ydw3-smwc-48"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常48.mp3"
+  title="前行引导文·寿命无常 第48课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **如是，有一位居士问善知识博朵瓦：“按修一法来说，以何为重要？”**
 
 居士的问题是：在修持一法中，哪个重要？
@@ -5022,6 +5358,13 @@ import TOCInline from '@theme/TOCInline';
 （1）初作求法之因；（2）中作修法之缘；（3）后作究竟法之助；（4）初作发起擐甲精进之因；（5）中作发起加行精进之缘；（6）后作发起不退转精进之助。
 
 ## 第49课
+
+<SectionAudio
+  id="s3-ydw3-smwc-49"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常49.mp3"
+  title="前行引导文·寿命无常 第49课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 要想一生完成大道，当然须要念念在法、心心在道，要以猛利的修法欲胜伏一切非法因缘，之后全身心投入法道中，每天昼夜勤修才有成道的可能。而要让心完全住在法上，又必须以时时念死——“当下会死”来策励心不散于非法，从最粗的求现世欲到细的求来世欲等，一切世间欲全部要消干净。
 
@@ -5155,6 +5498,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第50课
 
+<SectionAudio
+  id="s3-ydw3-smwc-50"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常50.mp3"
+  title="前行引导文·寿命无常 第50课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **至尊上师**[[1]](#_ftn1)**金口也说：“我见到此世间怎样的一个高贵者、权威者、富饶者、美饰者，心也不逸走于爱慕中，而仰慕先德的传记，这实际是由相续中生起了少许无常。在此之外，我没有更好的教授可开示。”如是数数亲言。**
 
 “心也不逸走于爱慕中”，表示厌患欲到量了。完全看到了它的败坏面、烂坏相，非常大的病发、堕落、受苦相，而厌患至极。当厌患到量时，就一点也不会跑到爱慕里去，这就是胜解和欲到量的相。另一方面，欣求到量了，对先德的传记一心仰望渴慕，这表达了想走法道的志愿。就像晋美朗巴祖师，一听到法就有净信，一见到三宝所依自然起信心、恭敬心，一听到莲师或诸佛、诸菩萨的传记，就一心渴慕想走这条路。修无常会非常清楚地看到法与非法的界限，非常明确义和非义。像这样，欣厌一到量，心就转入法道中了。
@@ -5190,6 +5540,13 @@ import TOCInline from '@theme/TOCInline';
 [[1]](#_ftnref1)此是记录者华智仁波切所加。这里的“至尊上师”指普贤上师嘉维尼固。
 
 ## 第51课
+
+<SectionAudio
+  id="s3-ydw3-smwc-51"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常51.mp3"
+  title="前行引导文·寿命无常 第51课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 《功德藏自释》选段讲解
 
@@ -5309,6 +5666,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第52课
 
+<SectionAudio
+  id="s3-ydw3-smwc-52"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常52.mp3"
+  title="前行引导文·寿命无常 第52课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 引导次第
 
 分二：一、了解先德所示范的心行标准；二、交待未达此标准前需要勤修。
@@ -5421,6 +5785,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第53课
 
+<SectionAudio
+  id="s3-ydw3-smwc-53"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常53.mp3"
+  title="前行引导文·寿命无常 第53课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 前面缺的内容今天要补一下。首先，前面讲“思维死缘不定”的最后一句要补讲：
 
 **是故，对于死时不定、生处不定当起深忍之心。**
@@ -5511,6 +5882,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 第54课-四法印颂
+
+<SectionAudio
+  id="s3-ydw3-smwc-54"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常54-四法印颂·诸行无常01.mp3"
+  title="前行引导文·寿命无常 第54课-四法印颂·诸行无常01"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 四法印颂讲记
 
@@ -5699,6 +6077,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第55课-四法印颂
 
+<SectionAudio
+  id="s3-ydw3-smwc-55"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常55-四法印颂·诸行无常02.mp3"
+  title="前行引导文·寿命无常 第55课-四法印颂·诸行无常02"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 对"万事刹那同，自灭非余因"这一句再补充一些推导方法。
 
 对方立宗：瓶子从第1刹那到第99刹那常住，在第100刹那遇到铁锤的破坏缘而遭到毁坏，所以是铁锤把本非灭性的瓶子转成了坏灭。也因此，有为法灭观待他因，自体并非灭性。
@@ -5838,6 +6223,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第56课-四法印颂
 
+<SectionAudio
+  id="s3-ydw3-smwc-56"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常56-四法印颂•有漏皆苦01.mp3"
+  title="前行引导文·寿命无常 第56课-四法印颂•有漏皆苦01"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **第二法印：有漏皆苦**
 
 我们从清净界中落入生死幻境，从而有一生又一生的相续。这到底是什么命运？这里面有乐可得吗？我们应当深思这个问题。假使有乐可得，那允许我们从中寻求；假使无丝毫乐可得，纯苦而已，那必须从中出离，寻求真实安乐的处所。这就是我们要了解"有漏皆苦"这一法印的原因。
@@ -5956,6 +6348,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第57课-四法印颂
 
+<SectionAudio
+  id="s3-ydw3-smwc-57"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常57-四法印颂•有漏皆苦02.mp3"
+  title="前行引导文·寿命无常 第57课-四法印颂•有漏皆苦02"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 为什么要了解苦苦极繁多
 
 "苦相极繁多"，指由非福业造成的恶趣等苦苦相的种类特别多。了解这些苦相有何必要呢？首先，如果能看到三恶趣等中非常严重的苦苦相，就会发生畏惧，从而断恶行善。其次会认识到，心识随业果愚造各种非福业，它变现的能力实在太厉害，因果丝毫不爽。这就可以看到，整个下界等是一大苦海。
@@ -6034,6 +6433,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 第58课-四法印颂
+
+<SectionAudio
+  id="s3-ydw3-smwc-58"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常58-四法印颂•有漏皆苦03.mp3"
+  title="前行引导文·寿命无常 第58课-四法印颂•有漏皆苦03"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 如何开启最初的认识
 
@@ -6117,6 +6523,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 第59课-四法印颂
+
+<SectionAudio
+  id="s3-ydw3-smwc-59"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常59-四法印颂•有漏皆苦04.mp3"
+  title="前行引导文·寿命无常 第59课-四法印颂•有漏皆苦04"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 未发现的更大过患领域
 
@@ -6224,6 +6637,12 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第60课-四法印·诸法无我
 
+<SectionAudio
+  id="s3-ydw3-smwc-60"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常60-四法印·诸法无我1.mp3"
+  title="前行引导文·寿命无常 第60课-四法印·诸法无我1"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **第四法印：诸法无我**
 
@@ -6366,6 +6785,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第61课-四法印·诸法无我
 
+<SectionAudio
+  id="s3-ydw3-smwc-61"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常61-四法印·诸法无我2.mp3"
+  title="前行引导文·寿命无常 第61课-四法印·诸法无我2"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 承许有我则无法建立名言
 
 **"若我是常，则造业与受用的时位不同，以及苦、乐、高、低、净、秽等差别悉皆不存在。"**
@@ -6489,6 +6915,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 第62课-四法印·涅槃寂静
+
+<SectionAudio
+  id="s3-ydw3-smwc-62"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常62-四法印·涅槃寂静1.mp3"
+  title="前行引导文·寿命无常 第62课-四法印·涅槃寂静1"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **第三法印：涅槃寂静**
 
@@ -6631,6 +7064,12 @@ b破非人格化的色法体性作者
 
 ## 第63课-四法印·涅槃寂静
 
+<SectionAudio
+  id="s3-ydw3-smwc-63"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常63-四法印·涅槃寂静2.mp3"
+  title="前行引导文·寿命无常 第63课-四法印·涅槃寂静2"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 连接
 
@@ -6800,6 +7239,13 @@ b破非人格化的色法体性作者
 
 
 ## 第64课-四法印·涅槃寂静
+
+<SectionAudio
+  id="s3-ydw3-smwc-64"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/03/前行引导文.无常64-四法印·涅槃寂静3.mp3"
+  title="前行引导文·寿命无常 第64课-四法印·涅槃寂静3"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 涅槃寂静分二：一、法印真义；二、教诫发心。
 
