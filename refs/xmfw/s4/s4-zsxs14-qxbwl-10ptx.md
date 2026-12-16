@@ -17,8 +17,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录070•发菩提心01
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC01.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95070%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8301.mp3)
 
 ## 乙二、发菩提心引导　分二：一、开示发菩提心为大乘根本；二、发菩提心三段修心引导
 
@@ -145,8 +145,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录071•发菩提心02
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC02.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95071%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8302.mp3)
 
 #### 丁三、正说修心引导　分三：一、四无量心引导；二、发菩提心引导；三、愿心行心学处引导
 
@@ -367,8 +367,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录072•发菩提心03
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC03.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95072%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8303.mp3)
 
 ###### 癸二、观饶益境法　分二：一、必要性；二、修法
 
@@ -525,8 +525,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录072•发菩提心04
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC04.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95072%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8304.mp3)
 
 丑三、报恩
 
@@ -705,8 +705,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录073•发菩提心05
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC05.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95073%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8305.mp3)
 
 ###### 癸三、报恩修慈　分二：一、反省知过；二、报恩改过
 
@@ -857,8 +857,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录074•发菩提心06
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC06.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95074%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8306.mp3)
 
 ###### 庚三、悲心修法引导　分二：一、有缘悲心修法；二、无缘悲心修法
 
@@ -1015,8 +1015,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录075•发菩提心07
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC07.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95075%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8307.mp3)
 
 ###### 庚四、喜心修法引导　分二：一、上座修法；二、下座修法
 
@@ -1221,8 +1221,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录076•发菩提心08
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC08.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95076%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8308.mp3)
 
 ##### 戊二、发菩提心引导　分三：一、发心本体；二、发心差别；三、发心法则
 
@@ -1411,8 +1411,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录077•发菩提心09
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC09.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95077%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8309.mp3)
 
 ###### 辛二、发世俗心法则　分三：一、加行修习前行法；二、正行建立誓愿；三、结行修习自他欢喜
 
@@ -1607,8 +1607,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录078•发菩提心10
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC10.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95078%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8310.mp3)
 
 ###### 壬二、正行建立誓愿　分二：一、正行之加行；二、正行之正行
 
@@ -1839,8 +1839,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录079•发菩提心11
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC11.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95079%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8311.mp3)
 
 ###### 庚三、发心利益　分二：一、开示菩提心利益；二、忆念利益之必要
 
@@ -2005,8 +2005,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录080•发菩提心12
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC12.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95080%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8312.mp3)
 
 ###### 癸二、定性私欲为魔鬼
 
@@ -2155,8 +2155,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录081•发菩提心13
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC13.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95081%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8313.mp3)
 
 子三、修学自他平等喜无量心
 
@@ -2293,8 +2293,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录082•发菩提心14
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC14.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95082%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8314.mp3)
 
 丑四、结座修法
 
@@ -2439,8 +2439,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录083•发菩提心15
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC15.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95083%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8315.mp3)
 
 ###### 癸三、结合文句修心
 
@@ -2575,8 +2575,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录084•发菩提心16
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC16.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95084%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8316.mp3)
 
 ###### 癸二、一切苦乐转为菩提道体
 
@@ -2693,8 +2693,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录085•发菩提心17
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC17.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95085%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8317.mp3)
 
 ###### 己二、行心学处　分二：一、总说波罗蜜多要义；二、分说波罗蜜多修法
 
@@ -2831,8 +2831,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录086•发菩提心18
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC18.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95086%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8318.mp3)
 
 ###### 癸二、正行
 
@@ -2965,8 +2965,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录087•发菩提心19
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC19.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95087%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8319.mp3)
 
 ###### 癸二、分说其义　分二：一、学十善戒；二、学三乘戒
 
@@ -3155,8 +3155,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录088•发菩提心20
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC20.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95088%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8320.mp3)
 
 ###### 辛三、安忍度修法　分二：一、座上修本体；二、座下学差别
 
@@ -3329,8 +3329,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录089•发菩提心21
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC21.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95089%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8321.mp3)
 
 ###### 癸二、学加行精进　分二：一、认识必要；二、具体做法
 
@@ -3495,8 +3495,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录090•发菩提心22
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC22.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95090%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8322.mp3)
 
 寅二、心远离分别　分二：一、断除各种散乱；二、息灭贪著异性
 
@@ -3675,8 +3675,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录091•发菩提心23
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC23.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95091%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8323.mp3)
 
 ###### 癸四、堪能安住时修习静虑差别　分三：一、凡夫行静虑；二、拣择义静虑；三、如来善静虑
 
@@ -3861,8 +3861,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录092•发菩提心24
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC24.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95092%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8324.mp3)
 
 寅三、唯识派
 
@@ -3999,8 +3999,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录093•发菩提心25
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC25.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95093%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8325.mp3)
 
 辰二、应成派安立　分二：一、世俗谛；二、胜义谛
 
@@ -4150,8 +4150,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录094•发菩提心26
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E5%8F%91%E5%BF%83%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC26.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%83/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95094%E2%80%A2%E5%8F%91%E8%8F%A9%E6%8F%90%E5%BF%8326.mp3)
 
 巳二、内身
 

@@ -18,8 +18,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录095•金刚萨埵01
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC01.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95095%E2%80%A2%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B501.mp3)
 
 ## 乙三、净除违缘罪障——观念金刚萨**埵**　分二：一、净障必要性；二、净障方便
 
@@ -202,8 +202,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录096•金刚萨埵02
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC02.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95096%E2%80%A2%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B502.mp3)
 
 ### 丙二、净障方便　分三：一、上师金刚萨**埵**观诵法门优胜之处；二、本法四力对治内涵；三、开示后行修二身缘起之根本二心
 
@@ -355,8 +355,8 @@ import TOCInline from '@theme/TOCInline';
 
 ## 前行备忘录097•金刚萨埵03
 
-- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/aaa.pdf)
-- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/aaa.mp3)
+- [法本pdf](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5/%E6%96%87%E6%9C%AC/%E5%A4%87%E5%BF%98%E5%BD%95-%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC03.pdf)
+- [音频mp3](https://f.hdcxb.net/jmy/xmfw/2026/01%20%E5%A4%A7%E5%9C%86%E6%BB%A1%E5%89%8D%E8%A1%8C/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95/%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B5/%E9%9F%B3%E9%A2%91/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95097%E2%80%A2%E9%87%91%E5%88%9A%E8%90%A8%E5%9F%B503.mp3)
 
 ###### 庚二、等起门
 
