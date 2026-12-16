@@ -1,5 +1,5 @@
 {
-  "version": "04458b96ccd6",
+  "version": "0c1e28cf8e3d",
   "docs": {
     "b1/01 三个差别(2014)": {
       "id": 1,
@@ -576,10 +576,6 @@
     "/refs/hdjt/fjxlx#佛教心理学": {
       "id": 149,
       "hash": "d9bdbec8e55a74ce0557ae1e9009fb0723b74c2d"
-    },
-    "/refs/hdjt/fjxlx/xpsxl#《入菩萨行论》简要版": {
-      "id": 150,
-      "hash": "8f291b71b6bb84aca789e23f5d3b3c273c6c1e3b"
     },
     "/refs/hdzg/01#三个差别": {
       "id": 151,
@@ -1587,11 +1583,11 @@
     },
     "/refs/xmfw/s2/s2-sxyd6-yzszs#实修引导·依止善知识": {
       "id": 402,
-      "hash": "cf4064e00e02a7a5429f480b02d429bc89bbcd31"
+      "hash": "1c634157962d1c2da43cfbe16ba4cf63538af7c5"
     },
     "/refs/xmfw/s2/s2-sxyd7-gy#实修引导念住·归依": {
       "id": 403,
-      "hash": "724d2a796dc0d1202318689560ed4957f19676b5"
+      "hash": "398439ed9991df8c05f80c99d0adea5247260c2e"
     },
     "/refs/xmfw/s3/s3-ydw1-twgl#系列三.大圆满龙钦宁体前行引导文.普贤上师言教讲记一-听闻轨理": {
       "id": 404,
@@ -1615,11 +1611,11 @@
     },
     "/refs/xmfw/s3/s3-ydw6-jtly#系列三.大圆满龙钦宁体前行引导文.普贤上师言教讲记六-解脱利益": {
       "id": 409,
-      "hash": "8387a5b493bd29e1db90007ad8a6a6ef2ca100e9"
+      "hash": "6dd6e4b8a6e8e2c4467093396706c1c154ce2c07"
     },
     "/refs/xmfw/s3/s3-ydw7-yzszs#前行引导文·依止善知识": {
       "id": 410,
-      "hash": "638f44b1ca4b1dc01d917fb0ccf12daf39534615"
+      "hash": "49915cf44c80a14178116a78becf74fee804ec19"
     },
     "/refs/xmfw/s4/s4-zsxs1-fhqz#系列四.祖师心髓1-法海奇珍": {
       "id": 411,
@@ -1668,6 +1664,162 @@
     "/refs/xmfw/ygns#仪轨念诵": {
       "id": 422,
       "hash": "7087b3e645163584d20397e9eb918d159fc7403f"
+    },
+    "/refs/hdcxk/book1#慧灯禅修课教材一": {
+      "id": 423,
+      "hash": "7ee73625b8394dce33d12e968b41629981532111"
+    },
+    "/refs/hdcxk/book2#慧灯禅修课教材二": {
+      "id": 424,
+      "hash": "befa4e21ff5a1036454c6351a1bc72f5a681003e"
+    },
+    "/refs/hdcxk/book3#慧灯禅修课教材三": {
+      "id": 425,
+      "hash": "38a50b12560e82e7d390742d2a5104c5388d367c"
+    },
+    "/refs/hdcxk/book4#慧灯禅修课教材四": {
+      "id": 426,
+      "hash": "46ab795d9f3ee5e0242e5013f002916ffa80eb6c"
+    },
+    "/refs/hdjt/07-4jx#出离心与菩提心1·四外加行": {
+      "id": 427,
+      "hash": "cb19848f10dcfc0b33dff9741008266285ef6c85"
+    },
+    "/refs/hdjt/08-5jx#出离心与菩提心2·五加行": {
+      "id": 428,
+      "hash": "c6181dca6da717dd02dbc6ba3375548f7e8d1f9b"
+    },
+    "/refs/hdjt/15-3cjl#三乘戒律": {
+      "id": 429,
+      "hash": "2b32de85c416862dff5c71c72b8dd4a7dfb86648"
+    },
+    "/refs/hdjt/cdykx1#禅定与空性1·禅修要领": {
+      "id": 430,
+      "hash": "44904ef3ee39064a1f3d491d558d31563f625dff"
+    },
+    "/refs/hdjt/cdykx2#禅定与空性2·空性的见与修": {
+      "id": 431,
+      "hash": "d96b75830e95b3149c32311fb8ca173f7b45567f"
+    },
+    "/refs/hdjt/ffrrsh1#佛法融入生活1·汇集": {
+      "id": 432,
+      "hash": "49dd1572daca71ae6728069b28431535b82fd7a1"
+    },
+    "/refs/hdjt/ffrrsh2#佛法融入生活2·生活中的六波罗蜜多": {
+      "id": 433,
+      "hash": "894fe130f5f515e5b186bf151dcfd0d1c1223798"
+    },
+    "/refs/hdjt/fjsjg#佛教世界观": {
+      "id": 434,
+      "hash": "d2102f8ca93e62129f9177b790492408ef51a4aa"
+    },
+    "/refs/hdjt/fxjchj1#佛学基础1·汇集": {
+      "id": 435,
+      "hash": "5d420eec7a40ed6f307637e8c170c7f178a5aa4d"
+    },
+    "/refs/hdjt/fxjchj2#佛学基础2·四圣谛详解": {
+      "id": 436,
+      "hash": "bb41f49df030ec50bcd19828963ad66f8f4fd687"
+    },
+    "/refs/hdjt/jd01-bmzyl#《宝鬘庄严论》": {
+      "id": 437,
+      "hash": "36636cd78e41c0f50adc3cc4657ab1069038da04"
+    },
+    "/refs/hdjt/jd02-3zyd#《三主要道论》详解": {
+      "id": 438,
+      "hash": "1525ce446141397eebfb7187f3ca02fca1f7cb99"
+    },
+    "/refs/hdjt/jd03-xx7y8s#《修心七要》《修心八颂》详解": {
+      "id": 439,
+      "hash": "829e17ec0ec8623640b4a2c511ab7443fedb9ebc"
+    },
+    "/refs/hdjt/jd04-yqz#《缘起赞》略释": {
+      "id": 440,
+      "hash": "40171f99acaa110e00db21ffda23460932cceb07"
+    },
+    "/refs/hdjt/jd05-fsdgj#《佛说稻秆经》详解": {
+      "id": 441,
+      "hash": "b8ef12186b5185b3b7b4b8c174f43cdd54de373a"
+    },
+    "/refs/hdjt/jd06-xj#《般若波罗蜜多心经》详解": {
+      "id": 442,
+      "hash": "1bdb3f260e5dba3cd0e80255d29a95d873335dd1"
+    },
+    "/refs/hdjt/jd07-lztj#《六祖坛经》释义": {
+      "id": 443,
+      "hash": "0e7cc43b576e3eb92103fac01285aeb7382dff80"
+    },
+    "/refs/hdjt/jd08-dmpxl#《达摩破相论》释义": {
+      "id": 444,
+      "hash": "701ca3c175d4708966f7d93b6ad28c860ad6d6bd"
+    },
+    "/refs/hdjt/jd08-dmsxg#《达摩四行观》释义": {
+      "id": 445,
+      "hash": "0ff2d553c8a6b1aa4c925f3216d3de54677e08e5"
+    },
+    "/refs/hdjt/jd08-dmwxl#《达摩悟性论》释义": {
+      "id": 446,
+      "hash": "0b69f63568ced76b50f5e4bb0fc08211977a38d4"
+    },
+    "/refs/hdjt/jd08-dmxml#《达摩血脉论》释义": {
+      "id": 447,
+      "hash": "9e0216b1309d6d6a41b333834fa58bdaca9b4e3c"
+    },
+    "/refs/hdjt/jd10-rhzw#如何证悟": {
+      "id": 448,
+      "hash": "9bb78ba815ee64265c2f3ca7004bb11d0409ce65"
+    },
+    "/refs/hdjt/jd11-czql#《成智青莲花论》略释": {
+      "id": 449,
+      "hash": "6150f09f2d5b02fe6832907e7065d24df8fc5c65"
+    },
+    "/refs/hdjt/jd14-rpsxl#《入菩萨行论》简要版": {
+      "id": 450,
+      "hash": "875cb2702d2b5253b112c7731f3fe163280142f7"
+    },
+    "/refs/hdjt/mcjx#密乘见修": {
+      "id": 451,
+      "hash": "0f36482373050db28efe43ddbd6f715e8dcf47d0"
+    },
+    "/refs/hdjt/ptx#出离心与菩提心3·菩提心": {
+      "id": 452,
+      "hash": "d999e49ed3fd80e0759d1e4f3c647b5873dce99b"
+    },
+    "/refs/hdjt/qtxx#其他修法": {
+      "id": 453,
+      "hash": "575b63c6627a60f899070ed20db43b9e5820fb79"
+    },
+    "/refs/hdjt/sys#生与死": {
+      "id": 454,
+      "hash": "fb248b9026d6f96cbb2cce73433adf2c52314d32"
+    },
+    "/refs/hdjt/wendao-1#慧灯问道第1季": {
+      "id": 455,
+      "hash": "270ec3f062be79b522124046fca4a942853b8659"
+    },
+    "/refs/hdjt/wendao-2#慧灯问道第2季": {
+      "id": 456,
+      "hash": "6650222ecd5b4e651b6a467e339c18b2d82bc936"
+    },
+    "/refs/hdjt/xfx#幸福学": {
+      "id": 457,
+      "hash": "0cdbe883a79d0705fb05257e5600498f2a5f4fef"
+    },
+    "/refs/xmfw/s3/s3-ydw8-gy#前行引导文·归依": {
+      "id": 458,
+      "hash": "44c7902896e99ac187a63dc2b03b0ac1b332f3e5"
+    },
+    "/refs/xmfw/s3/s3-ydw9-ptx#前行引导文·发菩提心": {
+      "id": 459,
+      "hash": "837df4e16f8f062b551593550c9c9ae1c1cd6daa"
+    },
+    "/refs/xmfw/s4/s4-zsxs12-qxbwl-yzszs#系列四.祖师心髓-前行备忘录.8依止善知识": {
+      "id": 460,
+      "hash": "0b28f2ebfbd9a37dadbae98c0c4f482a1b040155"
+    },
+    "/refs/xmfw/s4/s4-zsxs13-qxbwl-gy#前行备忘录.9归依实修引导（1-14）": {
+      "id": 461,
+      "hash": "45dfcf3aa8140387c09b945fe743ead086fd54f5"
     }
   }
 }
