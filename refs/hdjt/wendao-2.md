@@ -2,7 +2,7 @@
 title: "慧灯问道第2季"
 date: 2020-12-14T17:26:13-08:00
 draft: false
-sidebar_position: 2
+sidebar_position: 0.2
 ---
 
 import TOCInline from '@theme/TOCInline';
