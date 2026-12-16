@@ -1,9 +1,9 @@
 ---
 sidebar_position: 5
-sidebar_label: 5-前行备忘录.暇满难得
+sidebar_label: 5-前行备忘录.03暇满难得
 ---
 
-# 系列四.祖师心髓5-前行备忘录.暇满难得
+# 系列四.祖师心髓5-前行备忘录.03暇满难得
 
 
 import TOCInline from '@theme/TOCInline';

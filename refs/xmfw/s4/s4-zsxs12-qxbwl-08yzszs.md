@@ -1,9 +1,9 @@
 ---
 sidebar_position: 12
-sidebar_label: 12前行备忘录.8依止善知识
+sidebar_label: 12前行备忘录.08依止善知识
 ---
 
-# 系列四.祖师心髓-前行备忘录.8依止善知识
+# 系列四.祖师心髓-前行备忘录.08依止善知识
 
 import TOCInline from '@theme/TOCInline';
 

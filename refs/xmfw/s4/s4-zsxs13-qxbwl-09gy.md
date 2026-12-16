@@ -3,7 +3,7 @@ sidebar_position: 13
 sidebar_label: 13前行备忘录.归依实修引导(2025)
 ---
 
-# 前行备忘录.9归依实修引导（1-14）
+# 前行备忘录.09归依实修引导（1-14）
 
 
 import TOCInline from '@theme/TOCInline';
