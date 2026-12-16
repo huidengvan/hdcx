@@ -1,5 +1,5 @@
 ---
-title: "心如虚空——《六祖坛经》释义"
+title: "《达摩四行观》释义"
 date: 2020-12-14T17:26:13-08:00
 draft: false
 sidebar_position: 207
