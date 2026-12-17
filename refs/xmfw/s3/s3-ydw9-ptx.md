@@ -20,6 +20,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99228%E2%80%A2%E5%8F%91%E5%BF%83%20001.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99228%E2%80%A2%E5%8F%91%E5%BF%83%20001.mp3)
 
+<SectionAudio
+  id="s3-ydw9-ptx-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教228•发心 001.mp3"
+  title="前行引导文·发菩提心 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **由于大智实证得涅槃，由于大悲志愿取生死，**
 
 **精通方便证轮涅不二，无等上师足下我敬礼。**
@@ -207,6 +214,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99229%E2%80%A2%E5%8F%91%E5%BF%83%20002.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99229%E2%80%A2%E5%8F%91%E5%BF%83%20002.mp3)
 
+<SectionAudio
+  id="s3-ydw9-ptx-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教229•发心 002.mp3"
+  title="前行引导文·发菩提心 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 庚二、发生观念转变
 
 **因此要思惟：对于这亲与怨的刹那分显现执为实有，发起贪著、嗔恚而积累恶业，使自己作了堕落恶趣深渊的坠石，这有何必要？为此我应当对无边无际的一切众生安立父母想、子女想，应当像过去前辈大德的行传那样，对于怨亲平等看待。**
@@ -347,6 +361,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99230%E2%80%A2%E5%8F%91%E5%BF%83%20003.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99230%E2%80%A2%E5%8F%91%E5%BF%83%20003.mp3)
 
+<SectionAudio
+  id="s3-ydw9-ptx-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教230•发心 003.mp3"
+  title="前行引导文·发菩提心 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 #### 戊二、具体开示修心法则　分三：一、座上修心；二、日常修持三慈业；三、慈无量心标准相
 
 ##### 己一、座上修心　分三：一、慈心之所缘与行相；二、于众生皆具厌苦求乐之本能生起定解；三、总结拓展
@@ -462,6 +483,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99231%E2%80%A2%E5%8F%91%E5%BF%83%20004.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99231%E2%80%A2%E5%8F%91%E5%BF%83%20004.mp3)
+
+<SectionAudio
+  id="s3-ydw9-ptx-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教231•发心 004.mp3"
+  title="前行引导文·发菩提心 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ##### 己二、日常修持三慈业　分三：一、总说三慈业修法；二、结合对境教导修行；三、消除障碍
 
@@ -603,6 +631,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99232%E2%80%A2%E5%8F%91%E5%BF%83%20005.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99232%E2%80%A2%E5%8F%91%E5%BF%83%20005.mp3)
 
+<SectionAudio
+  id="s3-ydw9-ptx-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教232•发心 005.mp3"
+  title="前行引导文·发菩提心 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ##### 己三、慈无量心标准相
 
 **因此，慈无量心是所谓如雌鸟抚育小鸟，雌鸟哺育小鸟的时候，首先营造柔软舒适的鸟窝，然后用自己的翅膀覆盖，让小鸟得到温暖，在小鸟能飞翔之前，总是以轻柔的举止精心抚育。我们应当像这样，学习由自己的身口意三门对三界所有有情修慈愍之行。**
@@ -726,6 +761,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99233%E2%80%A2%E5%8F%91%E5%BF%83%20006.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99233%E2%80%A2%E5%8F%91%E5%BF%83%20006.mp3)
 
+<SectionAudio
+  id="s3-ydw9-ptx-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教233•发心 006.mp3"
+  title="前行引导文·发菩提心 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 悲无量心的修法
 
 分七个方面：一、悲无量心的本体——所缘与行相；二、慈心与悲心的区别；三、修悲心的三个步骤；四、此处的身份、关系、关怀之处以及怎样观苦发心；五、悲心的三种差别；六、与本法的对应；七、举例说明
@@ -838,6 +880,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99234%E2%80%A2%E5%8F%91%E5%BF%83%20007.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99234%E2%80%A2%E5%8F%91%E5%BF%83%20007.mp3)
 
+<SectionAudio
+  id="s3-ydw9-ptx-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教234•发心 007.mp3"
+  title="前行引导文·发菩提心 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 6.悲愍爱别离苦
 
 设想某位众生处在爱别离苦当中，对他作母亲想，具体体会到他有哪些苦处，就会油然生起悲心。这里有五种苦可以对照思惟：一、心中忧苦；二、语言愁叹；三、损伤身体；四、由于思恋因缘令心热恼；五、不具受用。
@@ -923,6 +972,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99235%E2%80%A2%E5%8F%91%E5%BF%83%20008.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99235%E2%80%A2%E5%8F%91%E5%BF%83%20008.mp3)
 
+<SectionAudio
+  id="s3-ydw9-ptx-08"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教235•发心 008.mp3"
+  title="前行引导文·发菩提心 第08课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 悲愍长期受苦的数量
 
 众生母亲来到这个世间，早就已经进入了苦的机制，而且不断地循环，导致无量劫里受了不见边际那么多的苦。要看到他的实际情况而发生怜愍之心。
@@ -992,6 +1048,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99236%E2%80%A2%E5%8F%91%E5%BF%83%20009.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99236%E2%80%A2%E5%8F%91%E5%BF%83%20009.mp3)
+
+<SectionAudio
+  id="s3-ydw9-ptx-09"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教236•发心 009.mp3"
+  title="前行引导文·发菩提心 第09课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ##### 己二、日常行持知苦修悲　分二：一、世间方面；二、佛法方面
 
@@ -1150,6 +1213,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99237%E2%80%A2%E5%8F%91%E5%BF%83%20010.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99237%E2%80%A2%E5%8F%91%E5%BF%83%20010.mp3)
 
+<SectionAudio
+  id="s3-ydw9-ptx-10"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教237•发心 010.mp3"
+  title="前行引导文·发菩提心 第10课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 辛二、其他案例　分二：一、知过；二、改过
 
 这里讲到在修持降伏法等方面都要有修行悲心的基础，如果没有悲心就会出现各类过失。从这里要看出，如果没有按照体察众生苦发展悲愍心的路子走，心里没有出现相应的善心，所谓的大乘佛法多半就停留在假象上。这样看清了过失所在，知过而改，改正以前不体察众生苦、不起悲愍心的过失，特别注重念众生苦起悲愍心的修行，来作为大乘佛法的根本。
@@ -1287,6 +1357,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99238%E2%80%A2%E5%8F%91%E5%BF%83%20011.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99238%E2%80%A2%E5%8F%91%E5%BF%83%20011.mp3)
 
+<SectionAudio
+  id="s3-ydw9-ptx-11"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教238•发心 011.mp3"
+  title="前行引导文·发菩提心 第11课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 寅三、违背金刚乘教规　分三：一、正面说；二、反面说；三、结论
 
 卯一、正面说
@@ -1403,6 +1480,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99239%E2%80%A2%E5%8F%91%E5%BF%83%20012.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99239%E2%80%A2%E5%8F%91%E5%BF%83%20012.mp3)
+
+<SectionAudio
+  id="s3-ydw9-ptx-12"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教239•发心 012.mp3"
+  title="前行引导文·发菩提心 第12课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 壬二、改过　分二：一、改正之法；二、证明大悲为根
 
@@ -1526,6 +1610,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99240%E2%80%A2%E5%8F%91%E5%BF%83%20013.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99240%E2%80%A2%E5%8F%91%E5%BF%83%20013.mp3)
+
+<SectionAudio
+  id="s3-ydw9-ptx-13"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教240•发心 013.mp3"
+  title="前行引导文·发菩提心 第13课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 丑三、无著
 
@@ -1694,6 +1785,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99241%E2%80%A2%E5%8F%91%E5%BF%83%20014.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99241%E2%80%A2%E5%8F%91%E5%BF%83%20014.mp3)
 
+<SectionAudio
+  id="s3-ydw9-ptx-14"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教241•发心 014.mp3"
+  title="前行引导文·发菩提心 第14课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 丁四、修学喜无量心　分四：一、启发引导；二、依照《念住》开示修法；三、教诫断除恶心修习喜心；四、喜心标准相
 
 #### 戊一、启发引导
@@ -1798,6 +1896,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99242%E2%80%A2%E5%8F%91%E5%BF%83%20015.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99242%E2%80%A2%E5%8F%91%E5%BF%83%20015.mp3)
+
+<SectionAudio
+  id="s3-ydw9-ptx-15"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教242•发心 015.mp3"
+  title="前行引导文·发菩提心 第15课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ##### 己二、知过改过　分二：一、知过；二、改过
 
@@ -1908,6 +2013,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99243%E2%80%A2%E5%8F%91%E5%BF%83%20016.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99243%E2%80%A2%E5%8F%91%E5%BF%83%20016.mp3)
+
+<SectionAudio
+  id="s3-ydw9-ptx-16"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教243•发心 016.mp3"
+  title="前行引导文·发菩提心 第16课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 丁五、归纳要点开示唯修善心　分四：一、将四无量心归结为善心而劝导恒时唯修善心；二、善心为修行分量，故劝恒时唯修善心；三、以心之好坏决定业性，故一切时处应学善心；四、以心之好坏决定未来前程，故劝恒常反省修学善心
 
@@ -2084,6 +2196,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99244%E2%80%A2%E5%8F%91%E5%BF%83%20017.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99244%E2%80%A2%E5%8F%91%E5%BF%83%20017.mp3)
 
+<SectionAudio
+  id="s3-ydw9-ptx-17"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教244•发心 017.mp3"
+  title="前行引导文·发菩提心 第17课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ## 丙二、发菩提心　分二：一、发心差别；二、正式发心
 
 ### 丁一、发心差别　分三：一、由心力区分；二、由地域区分；三、由本体区分
@@ -2242,6 +2361,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99245%E2%80%A2%E5%8F%91%E5%BF%83%20018.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99245%E2%80%A2%E5%8F%91%E5%BF%83%20018.mp3)
 
+<SectionAudio
+  id="s3-ydw9-ptx-18"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教245•发心 018.mp3"
+  title="前行引导文·发菩提心 第18课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 壬二、念恩
 
 **做父母时，他们与现在的父母一样，以种种珍爱心养育，饮食是优先地给我吃，衣服是顶好的给我穿，极为慈爱地抚育我，纯是大恩人。**
@@ -2347,6 +2473,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99246%E2%80%A2%E5%8F%91%E5%BF%83%20019.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09%E8%8F%A9%E6%8F%90%E5%BF%83/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99246%E2%80%A2%E5%8F%91%E5%BF%83%20019.mp3)
+
+<SectionAudio
+  id="s3-ydw9-ptx-19"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/09菩提心/普贤上师言教246•发心 019.mp3"
+  title="前行引导文·发菩提心 第19课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 #### 戊二、教言　分四：一、赞叹本法功德；二、显示菩提心为成佛正法门而劝导竭尽自己智力修学此心；三、显示教导菩提心窍诀之师长恩德尤重；四、教诫需真实生起三心
 

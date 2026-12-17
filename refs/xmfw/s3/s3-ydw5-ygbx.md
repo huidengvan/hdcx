@@ -58,6 +58,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 01
 
+<SectionAudio
+  id="s3-ydw5-ygbx-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen154-yyg01.mp3"
+  title="前行引导文·业果不虚 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **善恶取舍已奉因果教**
 
 **行为相应诸乘渐深轨**
@@ -150,6 +157,13 @@ import TOCInline from '@theme/TOCInline';
 3、业因果的引导总的要讲哪三方面的内容？
 
 ## 02 
+
+<SectionAudio
+  id="s3-ydw5-ygbx-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen155-yyg02.mp3"
+  title="前行引导文·业果不虚 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 第二、所说之法　分三：一、所断不善业；二、所修善业；三、显示一切是业之自性
 
@@ -318,6 +332,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 03
 
+<SectionAudio
+  id="s3-ydw5-ygbx-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen156-yyg03.mp3"
+  title="前行引导文·业果不虚 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 3）说明杀生圆满之相　分二：①正说；②补充
 
 ①正说　分二：A总说；B举例
@@ -485,6 +506,13 @@ b杀家畜
 
 ## 04
 
+<SectionAudio
+  id="s3-ydw5-ygbx-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen157-yyg04.mp3"
+  title="前行引导文·业果不虚 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 3）显示由私欲经商造无尽的罪业　分三：①以妄语为例；②类推其余；③总结
 
 ①以妄语为例
@@ -595,6 +623,13 @@ B正面观察
 
 
 ## 05
+
+<SectionAudio
+  id="s3-ydw5-ygbx-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen158-yyg05.mp3"
+  title="前行引导文·业果不虚 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 （3）欲邪行　分二：1）僧俗二众淫戒差别；2）邪淫业相
 
@@ -767,6 +802,13 @@ B正面观察
 
 ## 06
 
+<SectionAudio
+  id="s3-ydw5-ygbx-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen159-yyg06.mp3"
+  title="前行引导文·业果不虚 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 （2）离间语　分二：1）业差别相；2）大罪过品类
 
 1）业差别相
@@ -835,6 +877,13 @@ B正面观察
 
 
 ## 07
+
+<SectionAudio
+  id="s3-ydw5-ygbx-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen160-yyg07.mp3"
+  title="前行引导文·业果不虚 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 （4）绮语　分六：1）业差别相；2）大罪过品类；3）绮语发生贪嗔烦恼的过患；4）绮语令念诵不得果；5）集体修法中说绮语的过患；6）教导应断绮语，精纯修法
 
@@ -963,6 +1012,13 @@ B正面观察
 
 ## 08
 
+<SectionAudio
+  id="s3-ydw5-ygbx-08"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen161-yyg08.mp3"
+  title="前行引导文·业果不虚 第08课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 6）教导应断绮语精纯修法　分三：①无德受用黑财的过患；②念咒等中绮语度时的结果；③劝诫上师僧人们应断绮语，精心修持
 
 ①无德受用黑财的过患
@@ -1007,6 +1063,13 @@ B正面观察
 
 
 ## 09
+
+<SectionAudio
+  id="s3-ydw5-ygbx-09"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen162-yyg09.mp3"
+  title="前行引导文·业果不虚 第09课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 3、意三　分三：（1）贪心；（2）害心；（3）邪见
 
@@ -1132,6 +1195,13 @@ b断见　分二：Ⅰ略说；Ⅱ广说
 
 
 ## 10
+
+<SectionAudio
+  id="s3-ydw5-ygbx-10"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen163-yyg10.mp3"
+  title="前行引导文·业果不虚 第10课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ③结说
 
@@ -1279,6 +1349,13 @@ b断见　分二：Ⅰ略说；Ⅱ广说
 
 
 ## 11
+
+<SectionAudio
+  id="s3-ydw5-ygbx-11"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen164-yyg11.mp3"
+  title="前行引导文·业果不虚 第11课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 （二）果相　分二：1、略说；2、广说
 
@@ -1453,6 +1530,13 @@ b旁生
 
 ## 12
 
+<SectionAudio
+  id="s3-ydw5-ygbx-12"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen165-yyg12.mp3"
+  title="前行引导文·业果不虚 第12课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 新时代的业果观------加速度的造作等流
 
 等流有二：一、造作上的等流；二、领受上的等流，都是讲因果律的无紊乱，同类酬报。那么讲到造作等流，着重在业行的习性上，前一次这么做，后面遇缘还会这么做，它总是同类而起的。原先喜欢偷，现在还是喜欢偷，不会一下子喜欢布施；前面喜欢颠倒看待，没有对治到之前，他不会一现行又变成是很纯正，这不可能的。所以，邪熏是很可怕的，过去那么熏了，思想、见解、心理模式等等，这些输进去了以后，就在同类地反应。
@@ -1559,6 +1643,13 @@ b广说　分二：Ⅰ短命；Ⅱ多病
 
 
 ## 13
+
+<SectionAudio
+  id="s3-ydw5-ygbx-13"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen166-yyg13.mp3"
+  title="前行引导文·业果不虚 第13课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 Ⅱ多病
 
@@ -1713,6 +1804,13 @@ b论非理求财无利益　分二：Ⅰ略说；Ⅱ广说
 
 ## 14
 
+<SectionAudio
+  id="s3-ydw5-ygbx-14"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen167-yyg14.mp3"
+  title="前行引导文·业果不虚 第14课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 五、思惟此方非理精勤大失所望　分二：（一）略说；（二）广说
 
 （一）略说
@@ -1845,6 +1943,13 @@ b论非理求财无利益　分二：Ⅰ略说；Ⅱ广说
 
 
 ## 15
+
+<SectionAudio
+  id="s3-ydw5-ygbx-15"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen168-yyg15.mp3"
+  title="前行引导文·业果不虚 第15课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 C欲邪行　分二：a认识；b运用
 
@@ -1990,6 +2095,13 @@ b运用
 
 
 ## 16
+
+<SectionAudio
+  id="s3-ydw5-ygbx-16"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen169-yyg16.mp3"
+  title="前行引导文·业果不虚 第16课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 祖师言教
 
@@ -2156,6 +2268,13 @@ b运用　分二：Ⅰ从业果律上如理思惟；Ⅱ于自心上如理止行
 
 ## 17
 
+<SectionAudio
+  id="s3-ydw5-ygbx-17"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen170-yyg17.mp3"
+  title="前行引导文·业果不虚 第17课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 F粗恶语　分二：a认识；b运用
 
 a认识　分二：Ⅰ人间的领受等流；Ⅱ其他领受等流果等过患
@@ -2262,6 +2381,13 @@ b运用
 
 
 ## 18
+
+<SectionAudio
+  id="s3-ydw5-ygbx-18"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen171-yyg18.mp3"
+  title="前行引导文·业果不虚 第18课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 G绮语　分二：a认识；b运用
 
@@ -2412,6 +2538,13 @@ b运用
 
 ## 19
 
+<SectionAudio
+  id="s3-ydw5-ygbx-19"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen172-yyg19.mp3"
+  title="前行引导文·业果不虚 第19课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 上节课讲到了"条理"这个词，可能有些道友还不太清楚什么是条理。其实，这里说的"条理"，倒不是说比如语文老师改作文，评语说"条理清晰"，那个是属于人的思惟和语言表达上一条一条清楚，那也叫"条理清晰"。这里是说所诠义上的，就是指缘起的条理，缘起的条理表现在丝毫不紊乱。那么"条理"二字非常好，因为总的相上都可以说作善得乐、造恶得苦，不会乱的，但是这是个总的，一种概略、混略的说法；而所谓的"条理"，就是一条一条的，假使是这样一种情况，就会感召那样一种果。像这样一条一条有无数条，无数条都属于缘起的差别相。
 
 你要看到每个地方都有条理。比如一棵树，打开来就可以看到它的条理，一点都不会乱的，这是缘起无紊乱。或者身体打开来，里面的各种运行也丝毫不乱的，这都是果上能够看到的。然后，因和果的关联上也是丝毫不乱，种什么种子得什么果。就像这样，这个条理上能够透显出无数条，它也是法界本来如此。越是条理上一条一条具体认识了，就一条一条具体地会到位，而且越来越会发现缘起是遍在一切处的，这个非常稀奇，所有的法理就是一个缘起。像这样，最终会对缘起发生确认。
@@ -2536,6 +2669,13 @@ b运用
 
 
 ## 20
+
+<SectionAudio
+  id="s3-ydw5-ygbx-20"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen173-yyg20.mp3"
+  title="前行引导文·业果不虚 第20课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 （4）士用果
 
@@ -2739,6 +2879,13 @@ b运用
 
 ## 21
 
+<SectionAudio
+  id="s3-ydw5-ygbx-21"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen174-yyg21.mp3"
+  title="前行引导文·业果不虚 第21课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 二、果相　分四：（一）异熟果；（二）等流果；（三）增上果；（四）士用果
 
 （一）异熟果
@@ -2862,6 +3009,13 @@ b运用
 
 ## 22
 
+<SectionAudio
+  id="s3-ydw5-ygbx-22"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen175-yyg22.mp3"
+  title="前行引导文·业果不虚 第22课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 善行花报
 
 众生的贪嗔痴三毒很难灭除，三乘教（此处指声闻乘、缘觉乘、菩萨乘）不容易得到般若波罗蜜多，所以，自然重点就在事行上力破贪嗔，比如以布施破贪欲，以安忍破嗔恚。这就是落在对治法里，三乘教般若波罗蜜多平等性以后就不是这回事了，但是在这之前，当然要用相反的去对治它，而且要在事上非常励力地去做，这就是所谓的善恶交攻，要以善取胜的意思。
@@ -2980,6 +3134,13 @@ b运用
 
 
 ## 23
+
+<SectionAudio
+  id="s3-ydw5-ygbx-23"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen176-yyg23.mp3"
+  title="前行引导文·业果不虚 第23课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 第三、宣说一切业的自性　分三：一、业感缘起总道理；二、如何用之于修行；三、修心之量
 
@@ -3154,6 +3315,13 @@ b运用
 
 ## 24
 
+<SectionAudio
+  id="s3-ydw5-ygbx-24"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen177-yyg24.mp3"
+  title="前行引导文·业果不虚 第24课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 2、已作业不失，必定受报
 
 我们往往存有侥幸和狐疑，心里想：会不会过了很久，或者得到某种庇护，或者它自身就忽然掉了，由此不受果报啊？
@@ -3306,6 +3474,13 @@ B金枪马麦报
 
 
 ## 25
+
+<SectionAudio
+  id="s3-ydw5-ygbx-25"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen178-yyg25.mp3"
+  title="前行引导文·业果不虚 第25课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ②目犍连
 
@@ -3464,6 +3639,13 @@ B金枪马麦报
 
 ## 26
 
+<SectionAudio
+  id="s3-ydw5-ygbx-26"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen179-yyg26.mp3"
+  title="前行引导文·业果不虚 第26课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ⑤补充　分三：A安世高尊者；B全豁禅师；C师子尊者
 
 A安世高尊者
@@ -3616,6 +3798,13 @@ C师子尊者
 
 ## 27
 
+<SectionAudio
+  id="s3-ydw5-ygbx-27"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen180-yyg27.mp3"
+  title="前行引导文·业果不虚 第27课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 （2）教导尽量行善　分二：1）教导；2）圣教
 
 1）教导
@@ -3694,6 +3883,13 @@ C师子尊者
 
 
 ## 28
+
+<SectionAudio
+  id="s3-ydw5-ygbx-28"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen181-yyg28.mp3"
+  title="前行引导文·业果不虚 第28课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 3、特说
 
@@ -3831,6 +4027,13 @@ C师子尊者
 
 ## 29
 
+<SectionAudio
+  id="s3-ydw5-ygbx-29"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen182-yyg29.mp3"
+  title="前行引导文·业果不虚 第29课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 2）法喻对应而认定　分二：①譬喻；②法理
 
 ①譬喻
@@ -3933,6 +4136,13 @@ C师子尊者
 
 
 ## 30
+
+<SectionAudio
+  id="s3-ydw5-ygbx-30"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen183-yyg30.mp3"
+  title="前行引导文·业果不虚 第30课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 2、别说十恶的开遮　分二（1）身口七恶的开遮；（2）意三恶的遮止
 
@@ -4133,6 +4343,13 @@ B要点指示
 
 ## 31
 
+<SectionAudio
+  id="s3-ydw5-ygbx-31"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen184-yyg31.mp3"
+  title="前行引导文·业果不虚 第31课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 二、修心取舍之道　分三：（一）略说；（二）广说；（三）效果
 
 （一）略说　分二：1.真理；2.修行
@@ -4249,6 +4466,13 @@ B要点指示
 
 
 ## 32
+
+<SectionAudio
+  id="s3-ydw5-ygbx-32"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen185-yyg32.mp3"
+  title="前行引导文·业果不虚 第32课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 2.造恶业时的取舍之道　分二：（1）修行；（2）公案
 
@@ -4397,6 +4621,13 @@ B要点指示
 
 ## 33
 
+<SectionAudio
+  id="s3-ydw5-ygbx-33"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen186-yyg33.mp3"
+  title="前行引导文·业果不虚 第33课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 三、始终要道　分二：（一）由发生大定解，而入常行之道；（二）由纠正偏差，而入真实之道
 
 所谓"始终要道"，就是贯穿于世间界一切时空的普遍要道，也即是行者自从一念无明落入生死，直至全数脱离虚妄分别之间，长久中的常行之道。"始"，指一念妄动入了虚幻世间生灭性的范畴，从此受因果律支配，"终"，指最后际彻底脱出有为法的范畴，在此期间，处处都有取舍上的利害关系，因此是重要的、紧要的，甚至是主要的，此称为"要道"。
@@ -4485,6 +4716,13 @@ B要点指示
 
 
 ## 34
+
+<SectionAudio
+  id="s3-ydw5-ygbx-34"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen187-yyg34.mp3"
+  title="前行引导文·业果不虚 第34课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 （二）由纠正偏差，而入真实之道　分二：1.别说；2.总说
 
@@ -4657,6 +4895,13 @@ B要点指示
 
 ## 35
 
+<SectionAudio
+  id="s3-ydw5-ygbx-35"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen188-yyg35.mp3"
+  title="前行引导文·业果不虚 第35课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 五、四部退心法的轨则与利益　分二：（一）轨则；（二）利益
 
 （一）轨则　分三：1.醒时；2.睡时；3.常时
@@ -4767,6 +5012,13 @@ B要点指示
 
 
 ## 36
+
+<SectionAudio
+  id="s3-ydw5-ygbx-36"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/05/qianxingyindaowen189-yyg36.mp3"
+  title="前行引导文·业果不虚 第36课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 （二）利益　分二：1.生命与三殊胜化为一体；2.由心堪能之力发生全面的翻恶为善的胜利
 

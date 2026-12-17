@@ -40,6 +40,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 01
 
+<SectionAudio
+  id="s3-ydw2-xmnd-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得01.mp3"
+  title="前行引导文·暇满难得 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 丙二、所说修法之次第，思维暇满难得分四：一、思维体性之闲暇；二、思维差别之圆满；三、思维难得之譬喻；四、思维数量之差别。
 
 所谓的“引导”，就是透过思维来引发暇满难得的观念，由此发生珍惜人身的心，以及尽力以人身摄取大义的取心要欲，要引导出内在“暇满难得”这四个字有关的善心。引导又有外引导、内引导，外引导是老师教你怎么来思维，怎么一点一点发生新的观念和取心要欲；内引导是透过老师的引导，自己引导自己，也就是按照法轨，在心里一步一步如理如量地进行。
@@ -202,6 +209,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 02
 
+<SectionAudio
+  id="s3-ydw2-xmnd-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得02.mp3"
+  title="前行引导文·暇满难得 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### (6邪见)
 
 **邪见即总的在佛陀的教之外成了外道的邪见者，所持有的诸常断之见。彼等者自己的相续以邪见染后，于真实的法不生胜解故，是无暇修圣法。然此藏地，以邬金第二佛于护藏十二坚牢母付嘱故，真正的外道不入。虽只是与彼同分的对正法和补特伽罗生邪见的种类，然于圣法如理修是无暇。譬如善星比丘二十五年间做了世尊的侍者，然信心丝毫无，而仅修邪见故，最终在花园中生为饿鬼，是这样子的。**
@@ -301,6 +315,13 @@ import TOCInline from '@theme/TOCInline';
 （3）两种喑哑者的状态如何？为什么其自相续不堪能修法？
 
 ## 03
+
+<SectionAudio
+  id="s3-ydw2-xmnd-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得03.mp3"
+  title="前行引导文·暇满难得 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 结合自身的修心
 
@@ -470,6 +491,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 04
 
+<SectionAudio
+  id="s3-ydw2-xmnd-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得04.mp3"
+  title="前行引导文·暇满难得 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 丁二、思维差别之圆满分二：一、五自圆满 二、五他圆满
 
 之前认定了闲暇的涵义：远离了八种无暇，有修法的时机，而称为闲暇，并且在自身上一一肯定：我真幸运，脱离了这种无暇状态，得到了这种闲暇，才知道自身具足闲暇的体性。在了解体性以后，还要使它具体化，进一步思维：这闲暇人身有哪些方面的圆满？这就叫“思维差别的圆满”。而差别又分成自缘、他缘两方面，为此要思维五自圆满和五他圆满，合起来会认识这闲暇人身上的圆满德相——十圆满。
@@ -590,6 +618,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 05
 
+<SectionAudio
+  id="s3-ydw2-xmnd-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得05.mp3"
+  title="前行引导文·暇满难得 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### (3)根德圆满
 
 **五根门随一不具足，则不成出家律仪之器。并且胜解和恭敬的所依——佛的色像等遇见，闻思的境——善说法宝看书、听闻等的缘分不具足故，是不堪为正法之器。**
@@ -709,6 +744,13 @@ import TOCInline from '@theme/TOCInline';
 （6）从正反面观察，为什么在修行佛法上善意乐最重要？
 
 ## 06
+
+<SectionAudio
+  id="s3-ydw2-xmnd-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得06.mp3"
+  title="前行引导文·暇满难得 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### (5)正信圆满
 
@@ -884,6 +926,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 07
 
+<SectionAudio
+  id="s3-ydw2-xmnd-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得07.mp3"
+  title="前行引导文·暇满难得 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **·**普贤上师引导
 
 ### (1)导师殊胜圆满
@@ -1011,6 +1060,13 @@ import TOCInline from '@theme/TOCInline';
 （3）佛宣说了哪些法？圆满的教法对众生有什么利益？教法缺失有什么过患？
 
 ## 08
+
+<SectionAudio
+  id="s3-ydw2-xmnd-08"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得08.mp3"
+  title="前行引导文·暇满难得 第08课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### (3)时节圆满
 
@@ -1196,6 +1252,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 09
 
+<SectionAudio
+  id="s3-ydw2-xmnd-09"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得09.mp3"
+  title="前行引导文·暇满难得 第09课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### (5)增上大悲圆满
 
 **虽然已入圣教，但是若未得到善知识摄持，则仍无利益。如《摄颂》云：“佛法依于善知识，具一切德佛所说。”谓佛语广大，经教量多，于所知无有穷尽边际之时，故不依止上师口诀，则不知将一切法摄于要点后修持。往昔阿底峡尊者来藏地时，库、鄂、种三人问：“一位行者在能成办解脱和遍智果位上，经论教典和上师教授何者是主要？”答：“上师教授是主要。”问：“何故呢？”答：“三藏能诵、能讲，精通一切法相，修持时若缺了上师教授的实行，将成人、法脱离。”问：“上师教授的实行摄尽而言，是否摄于安住三律仪和三门精勤为善？”答：“此无少益。”问：“这怎么说呢？”答：“住三律仪，而心不从三界轮回出离的话，仍是做轮回之因。昼夜三门精勤为善，而不知回向圆满菩提的话，则以某些颠倒分别而消尽。纵有智、尊、讲、修，心不退世间八法的话，凡是所作仅成今生的活计后，不得后面的因。”以如此说故，上师善知识的摄持有如是重要。**
@@ -1337,6 +1400,13 @@ import TOCInline from '@theme/TOCInline';
 （6）结合阿底峡尊者的教授思维：等起到底有多重要？
 
 ## 10
+
+<SectionAudio
+  id="s3-ydw2-xmnd-10"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得10.mp3"
+  title="前行引导文·暇满难得 第10课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 缘品骤然生八无暇和心品断种性八无暇
 
@@ -1541,6 +1611,13 @@ import TOCInline from '@theme/TOCInline';
 （4）为什么它是“骤然生”？
 
 ## 11
+
+<SectionAudio
+  id="s3-ydw2-xmnd-11"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得11.mp3"
+  title="前行引导文·暇满难得 第11课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### (4)懈怠推延
 
@@ -1764,6 +1841,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 12
 
+<SectionAudio
+  id="s3-ydw2-xmnd-12"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得12.mp3"
+  title="前行引导文·暇满难得 第12课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### (总结暇满之34种自性)
 
 所谓“诸烦恼现行，落于无暇”。比如一打开手机，马上习惯性地看，不停地滑动，这时已经卷入烦恼了。只是很多人不认识随烦恼的体性，所以不明白自己处在怎样的糟糕状态中。可以看到，那时已经起了四个烦恼心所：一、失念，已经不记得法了，沉浸其中；二、不正知，不知道自己的身心状况；三、放逸，任纵妄心在里面不断地转，没有一点修法状态；四、散乱得无法收拾。再怎么看都是四个烦恼强烈现行，这时候人已经身不由己了。
@@ -1904,6 +1988,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 13
 
+<SectionAudio
+  id="s3-ydw2-xmnd-13"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得13.mp3"
+  title="前行引导文·暇满难得 第13课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 死尽偷心
 
 “偷心”一词，在古德教言里经常出现，按现在话说，就是投机取巧的心理，或者不由正当途径，想占便宜、走捷径、空怀幻想等的心理。这里用词非常重，用一个“偷”字来警发我们。
@@ -2024,6 +2115,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 14
 
+<SectionAudio
+  id="s3-ydw2-xmnd-14"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得14.mp3"
+  title="前行引导文·暇满难得 第14课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 6、难具暇满
 
 接着普贤上师的倚天长剑又来了，斩尽我们盲目乐观、幻想的心。他说：“**善观自相续的话，仅十八暇满也定难具足。纵有八暇，也难具足十满。**”你好好观察自相续，仅仅十八暇满也必定难以具足，何况三十四？纵然有八暇也难以具足十满，这样堵尽人的妄想，一定要在积聚前行的因素上用功。也就是，外前行十分重要，没有经过外前行的思维、训练、转心，标准的暇满不会出现。那么多邪思妄想、追求世间的心，怎么停息得下来？其中一个发作就落在非法因缘里，和邪师、邪友、邪法、邪舆论、邪享乐粘和在一起，一下子损失掉落下来。
@@ -2113,6 +2211,13 @@ import TOCInline from '@theme/TOCInline';
 3、我们当前要做什么？
 
 ## 15
+
+<SectionAudio
+  id="s3-ydw2-xmnd-15"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得15.mp3"
+  title="前行引导文·暇满难得 第15课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 丁三、思维难得之譬喻
 
@@ -2211,6 +2316,13 @@ import TOCInline from '@theme/TOCInline';
 （3）针尖累豆一粒难留喻。
 
 ## 16
+
+<SectionAudio
+  id="s3-ydw2-xmnd-16"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得16.mp3"
+  title="前行引导文·暇满难得 第16课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 把这几个相一显就看出数量差别了：整个地球的基本粒子，恒河的沙粒，大酒坛里的酒糟，天空飘下的雪霰，一个指甲上的灰尘。这么一看，人天在一层一层的数量里是极少的，这就叫做透过数量差别了知人身稀少。虽然不精确，但这么一比较会有一个大体的感性认识，才知道，哦！原来人是这么稀少啊！特别宝贵。
 
@@ -2365,6 +2477,13 @@ import TOCInline from '@theme/TOCInline';
 4、为什么以人身造恶业比三恶趣还下流？
 
 ## 17
+
+<SectionAudio
+  id="s3-ydw2-xmnd-17"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/02/前行引导文-暇满难得17.mp3"
+  title="前行引导文·暇满难得 第17课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 祖师引导的理路
 

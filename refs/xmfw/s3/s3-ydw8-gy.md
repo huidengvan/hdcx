@@ -23,6 +23,12 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99215%E2%80%A2%E5%BD%92%E4%BE%9D%20001.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99215%E2%80%A2%E5%BD%92%E4%BE%9D%20001.mp3)
 
+<SectionAudio
+  id="s3-ydw8-gy-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08归依/普贤上师言教215•归依 001.mp3"
+  title="前行引导文·归依 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 外修归依顶戴三宝尊，内修归依成就三根本， 本真归依亲证妙三身，无等师尊足下我敬礼！
 
@@ -215,6 +221,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99216%E2%80%A2%E5%BD%92%E4%BE%9D%20002.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99216%E2%80%A2%E5%BD%92%E4%BE%9D%20002.mp3)
+
+<SectionAudio
+  id="s3-ydw8-gy-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08归依/普贤上师言教216•归依 002.mp3"
+  title="前行引导文·归依 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ###### 庚二、佛悲周遍诚感则应分二：一、教理；二、公案
 
@@ -472,6 +485,12 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99217%E2%80%A2%E5%BD%92%E4%BE%9D%20003.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99217%E2%80%A2%E5%BD%92%E4%BE%9D%20003.mp3)
 
+<SectionAudio
+  id="s3-ydw8-gy-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08归依/普贤上师言教217•归依 003.mp3"
+  title="前行引导文·归依 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 #### 丁二、由等起门辨明归依之差别分四：一、归依二因 --信心与怖畏；二、由等起或发心门认识三种归依；三、 确定此次应发何种心而归依；四、如此发心归依之原因戊一、归依二因--信心与怖畏具备如此信心的归依，
 
@@ -711,6 +730,12 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99218%E2%80%A2%E5%BD%92%E4%BE%9D%20004.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99218%E2%80%A2%E5%BD%92%E4%BE%9D%20004.mp3)
 
+<SectionAudio
+  id="s3-ydw8-gy-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08归依/普贤上师言教218•归依 004.mp3"
+  title="前行引导文·归依 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ##### 戊三、密层
 
@@ -957,6 +982,12 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99219%E2%80%A2%E5%BD%92%E4%BE%9D%20005.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99219%E2%80%A2%E5%BD%92%E4%BE%9D%20005.mp3)
 
+<SectionAudio
+  id="s3-ydw8-gy-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08归依/普贤上师言教219•归依 005.mp3"
+  title="前行引导文·归依 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ###### 辛二、观归依者
 
@@ -1133,6 +1164,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99220%E2%80%A2%E5%BD%92%E4%BE%9D%20006.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99220%E2%80%A2%E5%BD%92%E4%BE%9D%20006.mp3)
 
+<SectionAudio
+  id="s3-ydw8-gy-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08归依/普贤上师言教220•归依 006.mp3"
+  title="前行引导文·归依 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 #### 丁四、下座观修
 
 一切时处中，心不离正知正念的状况，行走时将归依境圣众观在右肩上空，即是转绕之处；安坐时，观在头顶上空， 即为祈请所依；饮食时，观在喉咙中间，成为饮食献新之处； 睡眠时，观在心脏中央，是迷乱消失于光明的要领。由于归依境是全能的所依，因此行者当发精进，于一切威仪中不离归依境圣众明相，以"尊知吾心"的信任，唯一信托三宝、 靠定三宝。
@@ -1305,6 +1343,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99221%E2%80%A2%E5%BD%92%E4%BE%9D%20007.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99221%E2%80%A2%E5%BD%92%E4%BE%9D%20007.mp3)
+
+<SectionAudio
+  id="s3-ydw8-gy-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08归依/普贤上师言教221•归依 007.mp3"
+  title="前行引导文·归依 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 丙三、归依学处及其利益分二：一、归依学处；二、 归依利益
 
@@ -1481,6 +1526,14 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99222%E2%80%A2%E5%BD%92%E4%BE%9D%20008.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99222%E2%80%A2%E5%BD%92%E4%BE%9D%20008.mp3)
+
+<SectionAudio
+  id="s3-ydw8-gy-08"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08归依/普贤上师言教222•归依 008.mp3"
+  title="前行引导文·归依 第08课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ###### 庚三、归依僧应修
 
 归依僧后，对于僧宝所依，下至袈裟补丁，安立真实僧宝想，尔后恭敬供养，以头顶戴，安奉在清净处，修信心， 作清净观。
@@ -1646,6 +1699,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99223%E2%80%A2%E5%BD%92%E4%BE%9D%20009.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99223%E2%80%A2%E5%BD%92%E4%BE%9D%20009.mp3)
 
+<SectionAudio
+  id="s3-ydw8-gy-09"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08归依/普贤上师言教223•归依 009.mp3"
+  title="前行引导文·归依 第09课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 再者，无论出现病痛、苦痛、魔障等任何磨难，除了祈祷三宝之外，不依靠其他解除病痛、苦痛、魔障的方便。假如需要实行医疗术、禳解术等，也应了知这些都是三宝的事业，从而起相应的修持。了知一切显现都是三宝的游戏，由此当修信心和清净观。
 
 当我们全心信托的时候，如果出现了一些灾难、不顺的事情该怎么来看待呢？总的来说，诚心归依莲师三宝体系、 祈请莲师，命运只会往好的方面改变，因为三宝母亲的慈悲和神力无时无刻不在利益着我们，不会有一点落空，这个力量加进来，一定会促进我们解脱成佛。假如我们出现身体病痛等各种灾难，要想到无始劫来自己八识田里熏了无数无量的种子，这里面既有善种子又有恶种子，这些病因既然存在， 自然就会有发动，会次第地成熟果报，有些重恶种子一旦成熟，就会堕到地狱里受报，现在如果有一种极重的病，只要接受轻度的治疗、吃一点小苦就能好的话，那这就不是坏事， 而是好事。像这样，原本应堕在地狱感受极大苦痛的果报， 现在头痛几次就已经解决了，这叫重报轻受、后报现受，是得莲师加持、迅速消业得以好转的妙相。正如《金刚经》所说："先世罪业应堕恶趣，以今世人轻贱故，先世罪业即得消灭。"要想到：在我修行正法的时候，往往会有各种怨家现前阻碍、各种业报现前显现，而依靠莲师母亲的加被，使
@@ -1795,6 +1855,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99224%E2%80%A2%E5%BD%92%E4%BE%9D%20010.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99224%E2%80%A2%E5%BD%92%E4%BE%9D%20010.mp3)
 
+<SectionAudio
+  id="s3-ydw8-gy-10"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08归依/普贤上师言教224•归依 010.mp3"
+  title="前行引导文·归依 第10课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ###### 辛八、劝修
 
 一、以报恩意乐供养三宝
@@ -1942,6 +2009,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99225%E2%80%A2%E5%BD%92%E4%BE%9D%20011.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99225%E2%80%A2%E5%BD%92%E4%BE%9D%20011.mp3)
 
+<SectionAudio
+  id="s3-ydw8-gy-11"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08归依/普贤上师言教225•归依 011.mp3"
+  title="前行引导文·归依 第11课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ###### 辛二、断除对三宝所依言说过失
 
 此外，对于绘制或雕刻的佛像等，除了在按照度量标准进行修正时之外，其他时候如果评论其不庄严进而挑剔缺点等，罪过极其严重，因此切莫这样做。
@@ -2063,6 +2137,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99226%E2%80%A2%E5%BD%92%E4%BE%9D%20012.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99226%E2%80%A2%E5%BD%92%E4%BE%9D%20012.mp3)
+
+<SectionAudio
+  id="s3-ydw8-gy-12"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08归依/普贤上师言教226•归依 012.mp3"
+  title="前行引导文·归依 第12课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ###### 己三、远离诸恶，增长众善分二：一、按共通断恶修善情况开示；二、按特别深广行善情况开示
 
@@ -2212,6 +2293,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99227%E2%80%A2%E5%BD%92%E4%BE%9D%20013.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08%E5%BD%92%E4%BE%9D/%E6%99%AE%E8%B4%A4%E4%B8%8A%E5%B8%88%E8%A8%80%E6%95%99227%E2%80%A2%E5%BD%92%E4%BE%9D%20013.mp3)
+
+<SectionAudio
+  id="s3-ydw8-gy-13"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/08归依/普贤上师言教227•归依 013.mp3"
+  title="前行引导文·归依 第13课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ###### 己四、暂时受白方诸天守护，今生安乐来世安乐，究竟获得佛果位分二：一、今生方面；二、来世方面
 

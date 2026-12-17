@@ -46,6 +46,13 @@ import TOCInline from '@theme/TOCInline';
 
 ---
 
+<SectionAudio
+  id="s3-ydw7-yzszs-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教196•依止善知识 001.mp3"
+  title="前行引导文·依止善知识 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ## 乙六、依止善知识之引导分三：一、首先建立依止善知识与善友之思想；二、由此趣入真实的依止之道；三、总结教诫由三种信心门努力善为依止
 
 ### 丙一、首先建立依止善知识与善友之思想
@@ -120,6 +127,13 @@ import TOCInline from '@theme/TOCInline';
 
 - 1.什么是邪道？什么是正道？
 - 2.为什么众生不依止善知识，行邪道的几率是百分百？ 走正道的几率是零？
+
+<SectionAudio
+  id="s3-ydw7-yzszs-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教197•依止善知识 002.mp3"
+  title="前行引导文·依止善知识 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 丙二、由此趣入真实的依止之道分三：一、由教理、 比喻、窍诀诸门具体开示其道；二、由特别强调要点门总结开示其道；三、由传记门开示其道
 
@@ -276,6 +290,13 @@ import TOCInline from '@theme/TOCInline';
 思考题
 
 - 1.依缘起理思惟：为什么一切时处都要依止善知识和善
+
+<SectionAudio
+  id="s3-ydw7-yzszs-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教198•依止善知识 003.mp3"
+  title="前行引导文·依止善知识 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ###### 壬二、特别密法窍诀上师之德相
 
@@ -448,6 +469,13 @@ import TOCInline from '@theme/TOCInline';
 - 1.传密法窍诀的上师需要具足哪些德相？
 - 2.我们应舍弃哪五类邪知识？具体说明其体相，并思惟：为什么不能依止这类人？
 
+<SectionAudio
+  id="s3-ydw7-yzszs-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教199•依止善知识 004.mp3"
+  title="前行引导文·依止善知识 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ###### 己二、由认识依止邪正二种知识的过患和利益而作无误进止分二：一、认识依止邪知识之过患；二、认识依止善知识之利益
 
 ###### 庚一、认识依止邪知识之过患
@@ -526,6 +554,13 @@ import TOCInline from '@theme/TOCInline';
 
 - 1.依止邪知识有怎样的过患？原因是什么？
 - 2.值遇善知识后，如何做到不离真佛想？从色身法身不二门和权实分辨门具体思惟。
+
+<SectionAudio
+  id="s3-ydw7-yzszs-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教200•依止善知识 005.mp3"
+  title="前行引导文·依止善知识 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ###### 辛二、由比喻门广大认识具德上师之德相与作用
 
@@ -793,6 +828,13 @@ import TOCInline from '@theme/TOCInline';
 
 诸如此类就知道，原来我是一个苦难者、弱小者，单凭自己无法解脱，而上师善知识是医王、是商主、是船师、是护送者等，他是施恩者，我的离苦得乐全要靠他。像这样， 由这些比喻大体就会知道依师之道该怎么做了。
 
+<SectionAudio
+  id="s3-ydw7-yzszs-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教201•依止善知识 006.mp3"
+  title="前行引导文·依止善知识 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ###### 己二、由贤善心行门努力修学依师之道分二：一、由善心门而如法依师；二、由善行门而如法依师
 
 ###### 庚一、由善心门而如法依师分三：一、唯以极大虔信即得解脱之弟子德相；二、具大恭敬调伏相之弟子德相；三、 由恭敬八喻实行依止之道的法则
@@ -1058,6 +1100,13 @@ import TOCInline from '@theme/TOCInline';
 - （2）三种承事中何者最殊胜，原因是什么？做其他两
 - 种承事的目的是什么？了知这一点后，自身应如何做？
 
+<SectionAudio
+  id="s3-ydw7-yzszs-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教202•依止善知识 007.mp3"
+  title="前行引导文·依止善知识 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ###### 辛二、依清净观门修学分二：一、依公案认识清净观与不清净观的差别而修学；二、修学上师示现忿怒相时的清净观
 
 ###### 壬一、依公案认识清净观与不清净观的差别而修学
@@ -1154,6 +1203,13 @@ import TOCInline from '@theme/TOCInline';
 - 2.这样作清净观有什么利益？
 - 3.如果成就者上师示现低劣相等，自己应如何思惟而
 - 作清净观？
+
+<SectionAudio
+  id="s3-ydw7-yzszs-08"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教203•依止善知识 008.mp3"
+  title="前行引导文·依止善知识 第08课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 下面来看不清净观的例子：
 
@@ -1311,6 +1367,13 @@ import TOCInline from '@theme/TOCInline';
 - 4.贤敏弟子应具足何种德相？举例说明具足此种德相
 - 有何作用。
 
+<SectionAudio
+  id="s3-ydw7-yzszs-09"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教204•依止善知识 009.mp3"
+  title="前行引导文·依止善知识 第09课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ###### 辛三、由寂静威仪依止之礼法
 
 这里的"寂静"，指停止两大邪魔轻举妄动的恶态，"礼法"就是顺天理、存敬畏、谨细行的意思。
@@ -1449,6 +1512,13 @@ import TOCInline from '@theme/TOCInline';
 - 3.何种因缘会影响对上师的信心？应如何面对？
 - 4.应如何与上师的眷属及金刚兄弟相处？
 
+<SectionAudio
+  id="s3-ydw7-yzszs-10"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教205•依止善知识 010.mp3"
+  title="前行引导文·依止善知识 第10课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ##### 戊三、最后学习随学上师心行之道分四：一、受用功德味；二、同事行；三、修所依；四、顺应行与悖谬行
 
 依师的目的在于得到上师的成就。所谓的心与行就是意乐和行为，或者智悲的心以及出现的三乘律仪。一切佛法摄归于善心和善行之中，依师学道就是要学到上师心的体系中存在的一切闻思修功德，或者说三乘体系的教法证法功德， 这是总的目标，也是最后的归结点。
@@ -1585,6 +1655,13 @@ import TOCInline from '@theme/TOCInline';
 - 4.（1）为什么上师是归依积资的殊胜田？
 - （2）修生起次第速得加持的要诀是什么？
 - （3）相续中如何能生起圆满次第的本智？
+
+<SectionAudio
+  id="s3-ydw7-yzszs-11"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教206•依止善知识 011.mp3"
+  title="前行引导文·依止善知识 第11课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ###### 己四、顺应行与悖谬行分二：一、正说；二、出处庚一、正说分二：一、此生上师功德传于自心之道；
 
@@ -1765,6 +1842,13 @@ import TOCInline from '@theme/TOCInline';
 - （2）修信心和清净观的要点是什么？从四个方面具体
 - 思惟此理。
 
+<SectionAudio
+  id="s3-ydw7-yzszs-12"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教207•依止善知识 012.mp3"
+  title="前行引导文·依止善知识 第12课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ###### 己二、一切观察之要点归结在是否具足菩提心上
 
 观察上师，总的是指需要具足经典续部中所说的诸项功德，特别是指一定要有菩提心的禀性，因此简要而言，可以归在观察是否具有菩提心这一项观察当中。如果具有菩提心的禀性，今后也就会实办弟子今生来世的诸利益，故不会不成利益。他所说的法也都是与大乘之道相系，故无论如何是走得上正道的。如果不具有菩提心，往后此师长由于有私欲缠，就不会很好地调伏弟子的禀性，而且不管他的说法像是多么甚深、多么稀有，终归唯一是为了追求此生的世间法而已。因此，由于观察上师的一切要领可归摄在此项中的缘故，如果某人充满菩提心的性情，则无论他的外表等如何也应依止；如果远离菩提心，即使暂时出离厌世、专修行为等现似有多么贤善，也不应依止。
@@ -1903,6 +1987,13 @@ import TOCInline from '@theme/TOCInline';
 - 3.哪种师长是自己生生世世的有缘上师？如何得知？ 有何实例？
 - 4.为何要对宿缘上师不离真佛想？
 
+<SectionAudio
+  id="s3-ydw7-yzszs-13"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教208•依止善知识 013.mp3"
+  title="前行引导文·依止善知识 第13课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ###### 辛三、由佛法安分守己之道认识宿缘上师是首位的
 
 如果自己无有福缘，则没有遇见贤德上师的缘分，若自己观念不清净，则虽遇真佛，也不能见其为具功德者，以此缘故，由宿业牵引所遇到的受过法恩的上师是非常主要的。
@@ -2008,6 +2099,13 @@ import TOCInline from '@theme/TOCInline';
 - 应如何学。
 - 4.依师有哪三个善巧？为何说学人有此就会走上正
 - 道？
+
+<SectionAudio
+  id="s3-ydw7-yzszs-14"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教209•依止善知识 014.mp3"
+  title="前行引导文·依止善知识 第14课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 #### 丁三、由传记门开示其道分二：一、正面传记；二、 反面传记
 
@@ -2155,6 +2253,13 @@ import TOCInline from '@theme/TOCInline';
 
 - 1.讲述常啼菩萨依师的传记。
 
+<SectionAudio
+  id="s3-ydw7-yzszs-15"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教210•依止善知识 015.mp3"
+  title="前行引导文·依止善知识 第15课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ###### 己二、班钦那若巴依师传记
 
 如是，大班智达那若巴依止帝洛巴尊者时，也曾行过无量难行。如前面所说，帝洛巴以乞丐相安住时，那若巴前来拜见，请求摄受。帝洛巴答应了，之后，无论他到哪里都带着那若巴，但一直未说法。
@@ -2261,6 +2366,13 @@ import TOCInline from '@theme/TOCInline';
 
 - 1.复述那若巴依师的行传。他能做到如此的苦行源于具
 - 足哪些弟子德相？
+
+<SectionAudio
+  id="s3-ydw7-yzszs-16"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教211•依止善知识 016.mp3"
+  title="前行引导文·依止善知识 第16课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ###### 己三、至尊米拉日巴依师传记
 
@@ -2433,6 +2545,13 @@ import TOCInline from '@theme/TOCInline';
 了他。
 
 受到这样的大波折，他感觉完全没希望了，这是不可能做到的，所以哭了很长时间。他哭的就是这一生竟然得不到法，那这个人身还有什么意义？他非常地伤心。
+
+<SectionAudio
+  id="s3-ydw7-yzszs-17"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教212•依止善知识 017.mp3"
+  title="前行引导文·依止善知识 第17课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 翌晨，上师亲自来说："昨晚我对你争辩太多，不要不高兴，慢慢来，不要急躁，会传你窍诀。你是个肯干的人， 帮我儿子达玛多德建一座碉楼，峻工之后，窍诀也给你，衣食也给你。"
 
@@ -2685,6 +2804,13 @@ import TOCInline from '@theme/TOCInline';
 米拉日巴心想："现在在这里肯定得不到法了，只能离开到别的地方去找出路。"
 
 当时他还在南岩地区，碰到一个老人请他去念《般若八千颂》，说是可以给酬金。他在念经的时候看到常啼菩萨依师的传记，心想："我们同样贫穷无财，但他为法能舍命献身。人掏了心脏就活不成，而他还是毅然决然地卖心脏求法。相比之下，我为法这点苦行根本不算什么！也许上师会传法给我，即使不传，师母好心答应要帮我介绍其他上师。"这么一想，就产生了回去的勇气，于是又回到了玛尔巴上师这里。
+
+<SectionAudio
+  id="s3-ydw7-yzszs-18"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教213•依止善知识 018.mp3"
+  title="前行引导文·依止善知识 第18课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 回来后，上师也只是打骂。正当他灰心之时，师母派他去鄂巴上师跟前求法。鄂巴上师传给他窍诀而修行，但因他未得到上师的开许，所以不能生起少许功德。后来，依照上师的吩咐，随侍鄂巴上师回到玛尔巴上师这里。
 
@@ -2943,6 +3069,13 @@ import TOCInline from '@theme/TOCInline';
 - 1.复述米拉日巴尊者苦行依师的行传。
 - 2.尊者多次经受苦行而未得法导致极度灰心失望，但仍
 - 然不退信心、不生邪见的情形如何？
+
+<SectionAudio
+  id="s3-ydw7-yzszs-19"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/07/普贤上师言教214•依止善知识 019.mp3"
+  title="前行引导文·依止善知识 第19课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ##### 戊二、反面传记
 

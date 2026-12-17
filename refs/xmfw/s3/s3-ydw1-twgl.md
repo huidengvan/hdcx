@@ -44,6 +44,12 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第1课
 
+<SectionAudio
+  id="s3-ydw1-twgl-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/01/前行引导文-听闻轨理01.mp3"
+  title="前行引导文·听闻轨理 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 从今天开始正式开讲大圆满前行法类。
 
@@ -259,6 +265,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第2课
 
+<SectionAudio
+  id="s3-ydw1-twgl-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/01/前行引导文-听闻轨理02.mp3"
+  title="前行引导文·听闻轨理 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### **1、总礼诸至尊上师**
 
 **敬礼至尊上师诸具无缘大悲者！**
@@ -381,6 +394,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第3课
 
+<SectionAudio
+  id="s3-ydw1-twgl-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/01/前行引导文-听闻轨理03.mp3"
+  title="前行引导文·听闻轨理 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### **3、敬礼法王龙钦巴**
 
 **于法尽界得法身密意，于光明界见报身刹土，**
@@ -469,6 +489,12 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第4课
 
+<SectionAudio
+  id="s3-ydw1-twgl-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/01/前行引导文-听闻轨理04.mp3"
+  title="前行引导文·听闻轨理 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **他受用身者，居处圆满：不落执著相之究竟密严刹土；大师圆满：毗卢遮那佛，以八十随行好严饰三十二种庄严相的他受用圆满身；眷属圆满：住地诸大菩萨；法圆满：甚深二十空性，及广大五道十地之建立；时圆满：常相续轮。如是亦见他现受用身刹土。**
 
@@ -682,6 +708,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第5课
 
+<SectionAudio
+  id="s3-ydw1-twgl-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/01/前行引导文-听闻轨理05.mp3"
+  title="前行引导文·听闻轨理 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **此大圆满龙钦宁体（大界心髓）共别外内前行等乃就无等胜师口传记录以备遗忘。大文分三：甲、共同外前行；乙、共同内前行；丙、修持正行支分（即实修捷道颇瓦引导）。**
 
 初又分六：暇满难得；寿命无常；轮回（亦译生死）过患；业之因果；解脱胜利；依止知识。
@@ -789,6 +822,13 @@ import TOCInline from '@theme/TOCInline';
 丧失了它就根本不入轨道，无论做多少都是在表演，在做一些佛教法行的影像，内在没有契入到法道的轨道上。那么怎么契入呢？必须在众多的心里引一个特别有志向的心，以这个立志让心凝聚，直接入到法道里去做。那的确会成为实现佛果的因，除此之外没有别的做法。任何地方都要用它来摄集，因为它是摄集万善，统一趣向佛果的胜妙方便。这就叫广大意乐菩提心的运心。
 
 ## 第6课
+
+<SectionAudio
+  id="s3-ydw1-twgl-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/01/前行引导文-听闻轨理06.mp3"
+  title="前行引导文·听闻轨理 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### (第二、广大方便秘密真言之运心)
 
@@ -930,6 +970,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第7课
 
+<SectionAudio
+  id="s3-ydw1-twgl-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/01/前行引导文-听闻轨理07.mp3"
+  title="前行引导文·听闻轨理 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 我们现在还在讲听闻引导的轨理，包括运心和受行两方面。运心就是在心里每次都作意修显密两种等起。就显乘而言，需要发起广大意乐的菩提心，也就是为着利益一切父母有情，让他们远离苦因苦果，我要取证无上正觉的果位，为此我应当修学大圆满前行的法。修密乘的等起就是要建立清净观，了解到这一切本来是佛，是圆满正等觉的自性，没有杂染的法，因此要观想五种圆满来谛听法。这两部分都做好了以后，再做的是行为方面的引导。
 
 ### 第二受行亦分为二：所断之受行；所取之受行。
@@ -1043,6 +1090,13 @@ import TOCInline from '@theme/TOCInline';
 对于器之三过，一一反省自心是否具有，如果有，思维其过患和原因，并如理遣除。
 
 ## 第8课
+
+<SectionAudio
+  id="s3-ydw1-twgl-08"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/01/前行引导文-听闻轨理08.mp3"
+  title="前行引导文·听闻轨理 第08课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### (六垢)
 
@@ -1161,6 +1215,13 @@ import TOCInline from '@theme/TOCInline';
 （2）为什么说前五识著于五境及第六识著于三时法尘境是一切轮回迷现之本，一切苦恼之源？对此反复观察思维引生定解而立誓截断。
 
 ## 第9课
+
+<SectionAudio
+  id="s3-ydw1-twgl-09"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/01/前行引导文-听闻轨理09.mp3"
+  title="前行引导文·听闻轨理 第09课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 以下着重教导第六识不要去缘三时的法尘境打妄想。
 
@@ -1374,6 +1435,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第10课
 
+<SectionAudio
+  id="s3-ydw1-twgl-10"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/01/前行引导文-听闻轨理10.mp3"
+  title="前行引导文·听闻轨理 第10课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 #### (回顾上两次的内容)
 
 今天这节课首先回顾一下上两次的内容。闻法轨理包括等起和受行两方面，受行又有所断和所行两方面。我们上面讲到的是所断的受行，也就是要把所断的全部在心上断除。所断，就是负面障碍你得闻法利益的事，甚至会出现无边的过患，因此我们一定要像断毒一样断掉它。这又包括三过、六垢、五不取三方面。
@@ -1533,6 +1601,13 @@ import TOCInline from '@theme/TOCInline';
 （3）我们应如何从自、师、法三方面如理思维而对治疲厌的垢染？为什么这样思维能够对治？掌握此法后如理调心而断除此垢。
 
 ## 第11课
+
+<SectionAudio
+  id="s3-ydw1-twgl-11"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/01/前行引导文-听闻轨理11.mp3"
+  title="前行引导文·听闻轨理 第11课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### (五不取)
 
@@ -1694,6 +1769,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第12课
 
+<SectionAudio
+  id="s3-ydw1-twgl-12"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/01/前行引导文-听闻轨理12.mp3"
+  title="前行引导文·听闻轨理 第12课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### (所取之受行)
 
 第二所取之受行分三：一、依止四想；二、具足六度；三、依余威仪。
@@ -1808,6 +1890,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第13课
 
+<SectionAudio
+  id="s3-ydw1-twgl-13"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/01/前行引导文-听闻轨理13.mp3"
+  title="前行引导文·听闻轨理 第13课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **譬如病人得了极重的病，彼遂依止智巧医人，医有所嘱如教奉行，饮所予药，希求除去病苦而得安乐。此当于彼如智巧医生之具相上师所有的言教都奉行，饮正法药，由此能从业惑苦的疾病中解脱。**
 
 就像一个病人得了很重的病，他去寻找医生，终于找到医术高明的医生时，就起了依止心，心想：“我一定要求他看病。”这是他主动发起的。之后，对于医生的嘱咐会如教奉行，医生给的药，会如量地吃下去，一心希求去掉病苦，得到安乐。
@@ -1883,6 +1972,13 @@ import TOCInline from '@theme/TOCInline';
 （3）我们应如何以外四前行，治疗耽著此世及轮回的病？
 
 ## 第14课
+
+<SectionAudio
+  id="s3-ydw1-twgl-14"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/01/前行引导文-听闻轨理14.mp3"
+  title="前行引导文·听闻轨理 第14课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **当知，所谓以上师大悲摄持者，是以悲愍摄受宣说深教授，分辨取舍境，依如来教开示解脱道，除此之外没有任何更胜大悲。依此大悲于解脱道行与不行，全赖自己。**
 
@@ -2024,6 +2120,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 第15课
 
+<SectionAudio
+  id="s3-ydw1-twgl-15"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/01/前行引导文-听闻轨理15.mp3"
+  title="前行引导文·听闻轨理 第15课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 四真实想没建立的话，或多或少都会落在四颠倒想里。他没把自己看成病人，觉得病情非常严重，要去寻求医治；也没把上师看成医王；也没把所传的教授当成药；也没把得法后励力修作为治病的方便，这样在求法过程中，就产生了跟前面四种真实想相反的四种颠倒想。也就是，本来自己非常苦，要去求医生看病，但他却颠倒地认为我非常厉害，我要实现自我价值，上师像只獐鹿，他身上有“麝香”，我取到了以后，就能实现我的价值等等。
 
 很多人有这种想法，因为依止上师后会有名声、有地位，被别人吹捧、赞叹、恭敬，脸上有光。多数人是一种权势欲、虚荣心，差一点的就想以这个去谋取钱财。为了达成这个目标，就在佛教里求些法，之后用它来实现自我。
@@ -2147,6 +2250,13 @@ import TOCInline from '@theme/TOCInline';
 3、为什么闻法时必须守持恭敬的态度、表情、威仪等？结合本师、常啼菩萨等的传记，从正面反复思维，产生定解后如是而行。
 
 ## 第16课
+
+<SectionAudio
+  id="s3-ydw1-twgl-16"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/01/前行引导文-听闻轨理16.mp3"
+  title="前行引导文·听闻轨理 第16课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 今初（广大意乐菩提心之等起）
 

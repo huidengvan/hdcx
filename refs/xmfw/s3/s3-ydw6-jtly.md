@@ -20,6 +20,12 @@ import TOCInline from '@theme/TOCInline';
 - [qianxingyindaowen190-jtly01.docx](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen190-jtly01.docx)    50K
 - [qianxingyindaowen190-jtly01.mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen190-jtly01.mp3)     43M
 
+<SectionAudio
+  id="s3-ydw6-jtly-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen190-jtly01.mp3"
+  title="前行引导文·解脱利益 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 敬礼偈
 
@@ -138,6 +144,12 @@ import TOCInline from '@theme/TOCInline';
 - [qianxingyindaowen191-jtly02.docx](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen191-jtly02.docx)    51K
 - [qianxingyindaowen191-jtly02.mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen191-jtly02.mp3)     45M
 
+<SectionAudio
+  id="s3-ydw6-jtly-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen191-jtly02.mp3"
+  title="前行引导文·解脱利益 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 二、具体怎样思惟的指点
 
@@ -256,6 +268,12 @@ import TOCInline from '@theme/TOCInline';
 - [qianxingyindaowen192-jtly03.docx](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen192-jtly03.docx)    48K
 - [qianxingyindaowen192-jtly03.mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen192-jtly03.mp3)     30M
 
+<SectionAudio
+  id="s3-ydw6-jtly-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen192-jtly03.mp3"
+  title="前行引导文·解脱利益 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 （三）思惟轮回过患
 
@@ -328,6 +346,13 @@ import TOCInline from '@theme/TOCInline';
 - [qianxingyindaowen193-jtly04.docx](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen193-jtly04.docx)    47K
 - [qianxingyindaowen193-jtly04.mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen193-jtly04.mp3)     24M
 
+<SectionAudio
+  id="s3-ydw6-jtly-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen193-jtly04.mp3"
+  title="前行引导文·解脱利益 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 （四）思惟业行因果
 
 思惟轮回过患后，知道身处轮回非常不妙，一心想求出离，但也不可能无缘无故就能脱离。进一步要认识，到底是什么力量在支配轮回的运行？应该怎么修道才能脱出这个圈套？整个解脱道的发展，都要由开启缘起正见出现了眼目，才知道该怎么来走，因此，这分修心非常地重要，修与不修相差极大。
@@ -396,6 +421,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [qianxingyindaowen194-jtly05.docx](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen194-jtly05.docx)    50K
 - [qianxingyindaowen194-jtly05.mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen194-jtly05.mp3)     45M
+
+<SectionAudio
+  id="s3-ydw6-jtly-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen194-jtly05.mp3"
+  title="前行引导文·解脱利益 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 首先补充讲解“思惟解脱之因的利益”中，思惟业行因果的利益。
 
@@ -498,6 +530,12 @@ import TOCInline from '@theme/TOCInline';
 - [qianxingyindaowen195-jtly06.docx](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen195-jtly06.docx)    51K
 - [qianxingyindaowen195-jtly06.mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen195-jtly06.mp3)     49M
 
+<SectionAudio
+  id="s3-ydw6-jtly-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/06/qianxingyindaowen195-jtly06.mp3"
+  title="前行引导文·解脱利益 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 六、思惟从饿鬼饥渴苦海中解脱的大利益
 

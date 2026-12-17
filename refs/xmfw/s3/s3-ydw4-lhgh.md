@@ -78,6 +78,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 01 
 
+<SectionAudio
+  id="s3-ydw4-lhgh-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文098-轮回过患01.mp3"
+  title="前行引导文·轮回过患 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **第三 思维轮回过患**
 
 记录者华智仁波切首先敬礼上师：
@@ -154,6 +161,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 02
 
+<SectionAudio
+  id="s3-ydw4-lhgh-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文099-轮回过患02.mp3"
+  title="前行引导文·轮回过患 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 所说之法分二：一、总思轮回之苦；二、别思六道各自之苦。
 
 ### (一、总思轮回之苦)(3A)
@@ -224,6 +238,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 03
+
+<SectionAudio
+  id="s3-ydw4-lhgh-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文100-轮回过患03.mp3"
+  title="前行引导文·轮回过患 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 思维轮回总苦而发起求解脱心，分成四个部分：一、思维死后落生则不出轮回；二、思维轮回的涵义；三、思维落在轮回里的状况；四、思维心要依止解脱的真实安乐。
 
@@ -309,6 +330,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 04
+
+<SectionAudio
+  id="s3-ydw4-lhgh-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文101-轮回过患04.mp3"
+  title="前行引导文·轮回过患 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 #### （二）由瓶中蜜蜂的比喻，认识在轮回的机制解体之前，一直都困在轮回的区域里 (3A2B)
 
@@ -401,6 +429,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 05
+
+<SectionAudio
+  id="s3-ydw4-lhgh-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文102-轮回过患05.mp3"
+  title="前行引导文·轮回过患 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 三、思维落入轮回的状况分二：（一）总的思维轮回为大苦海；（二）特别思维生到善趣也终将落入苦中。
 
@@ -511,6 +546,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 06
 
+<SectionAudio
+  id="s3-ydw4-lhgh-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文103-轮回过患06.mp3"
+  title="前行引导文·轮回过患 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 二、别思六道各自之苦(3B)
 
 **别思六道各自之苦分六：一、地狱十八类中八热地狱：从等活依次向下至无间地狱之间如楼层般层列而住，此等一切悉是地基及周围一切处，皆如铁匠所烧热铁般，仅由放脚所现之乐亦无，唯是火焰炽然界中，极为炽热。**
@@ -617,6 +659,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 07
+
+<SectionAudio
+  id="s3-ydw4-lhgh-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文104-轮回过患07.mp3"
+  title="前行引导文·轮回过患 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ##### 近边地狱 (3B1B)
 
@@ -737,6 +786,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 08
 
+<SectionAudio
+  id="s3-ydw4-lhgh-08"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文105-轮回过患08.mp3"
+  title="前行引导文·轮回过患 第08课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ##### (八热地狱补充) (3B1A3)
 八热地狱方面，今天还要做一点补充。关键要认识唯识变现的定律。造了嗔恚业，第二刹那在识中熏了习气，这个识叫"因位识"。当它受滋润而成熟成了果位识，就开始放映业的影片了。唯一由自己的识变现，叫做"唯识所现"。由业的势力所支配，叫"业决定"。最初出现地狱有情身心和合的状态，叫"名色"。六根出现，叫"六处"。当时，出现根境识三者和合而分别的状况，叫"触"，这是境界受用。由于极不可意，发生苦受，这就是异熟受用。识的变现在不断地重复，其中所经历的刹那数是寿量。
 
@@ -848,6 +904,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 09
+
+<SectionAudio
+  id="s3-ydw4-lhgh-09"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文106-轮回过患09.mp3"
+  title="前行引导文·轮回过患 第09课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 #### (八寒地狱) (3B1C)
 
@@ -1002,6 +1065,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 10
 
+<SectionAudio
+  id="s3-ydw4-lhgh-10"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文107-轮回过患10.mp3"
+  title="前行引导文·轮回过患 第10课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 #### 孤独地狱 (3B1D)
 
 思维孤独地狱苦相分二：（一）思维苦相；（二）举例说明。
@@ -1108,6 +1178,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 11
+
+<SectionAudio
+  id="s3-ydw4-lhgh-11"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文108-轮回过患11.mp3"
+  title="前行引导文·轮回过患 第11课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 （二）举例说明
 
@@ -1217,6 +1294,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 12
+
+<SectionAudio
+  id="s3-ydw4-lhgh-12"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文109-轮回过患12.mp3"
+  title="前行引导文·轮回过患 第12课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 #### 总示修要及教诫 (3B1E)
 
@@ -1369,6 +1453,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 13
 
+<SectionAudio
+  id="s3-ydw4-lhgh-13"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文110-轮回过患13.mp3"
+  title="前行引导文·轮回过患 第13课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 接着从各个方面来认识所谓"毫无所得"的苦相。
 
 ②别说
@@ -1481,6 +1572,13 @@ D日冷月热，无所得苦
 
 
 ## 14 
+
+<SectionAudio
+  id="s3-ydw4-lhgh-14"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文111-轮回过患14.mp3"
+  title="前行引导文·轮回过患 第14课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ###### (3）思维特障之苦) (3B2B1C)
 
@@ -1630,6 +1728,13 @@ D日冷月热，无所得苦
 
 ## 15
 
+<SectionAudio
+  id="s3-ydw4-lhgh-15"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文112-轮回过患15.mp3"
+  title="前行引导文·轮回过患 第15课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 下面看第二个案例：
 
 争抢之苦
@@ -1765,6 +1870,13 @@ D日冷月热，无所得苦
 
 ## 16
 
+<SectionAudio
+  id="s3-ydw4-lhgh-16"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文113-轮回过患16.mp3"
+  title="前行引导文·轮回过患 第16课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### (思维旁生之苦) (3B3)
 
 三、思维旁生之苦分三：（一）思维隐住旁生之苦；（二）思维散居旁生之苦；（三）总示修要。
@@ -1861,6 +1973,13 @@ D日冷月热，无所得苦
 
 
 ## 17
+
+<SectionAudio
+  id="s3-ydw4-lhgh-17"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文114-轮回过患17.mp3"
+  title="前行引导文·轮回过患 第17课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 小结
 
@@ -2015,6 +2134,13 @@ D日冷月热，无所得苦
 
 ## 18
 
+<SectionAudio
+  id="s3-ydw4-lhgh-18"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文115-轮回过患18.mp3"
+  title="前行引导文·轮回过患 第18课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 在能表当中，鹰吃小鸟、小鸟吃虫只是举个例子，实际贯穿到旁生界无量苦的现相上。这一类众生以杀戮、吞啖为性，这表达了共业的缘起相。
 
 如果对于《念处经》里讲到的六道状况，一个个细致去了解的话，就会发现各道共业现相的普遍性。这里虽然只是几句，但很难得到确定的认识。一旦认识才知道，譬如在地狱里就是火烧、寒冻等等，受非常严酷的刑罚。在饿鬼界整天找不到吃的，代表饥饿，比非洲难民还要惨无数倍。而旁生界现出的是残杀相，像现在拍摄的动物世界的片子，一看就很清楚，尤其在非洲大草原以及广阔的大海里，杀戮的现相非常严重。这是属于六道各自的特征相。所谓的"能表"，表达的就是这个状况。
@@ -2121,6 +2247,13 @@ D日冷月热，无所得苦
 
 
 ## 19
+
+<SectionAudio
+  id="s3-ydw4-lhgh-19"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文116-轮回过患19.mp3"
+  title="前行引导文·轮回过患 第19课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ###### (（2）思维家养旁生之苦) (3B3B2B)
 
@@ -2259,6 +2392,13 @@ D日冷月热，无所得苦
 
 ## 20
 
+<SectionAudio
+  id="s3-ydw4-lhgh-20"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文117-轮回过患20.mp3"
+  title="前行引导文·轮回过患 第20课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 小结
 
 山中、水里、原野、山崖、虚空等处安住的含生、昆虫，以及飞禽走兽等，这些散居类的旁生，有寒热、饥渴、怖畏、迭相吞啖等的无量诸苦，以及各自的身体本身就成了被杀之因，常遭役使等，有无量诸苦。旁生的寿量，《日藏经》中说，寿量短的仅一刹那，长的在一个劫之间感受诸苦，龙王等的寿量能达一个中劫等。
@@ -2365,6 +2505,13 @@ D日冷月热，无所得苦
 
 
 ## 21
+
+<SectionAudio
+  id="s3-ydw4-lhgh-21"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文118-轮回过患21.mp3"
+  title="前行引导文·轮回过患 第21课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 #### 思维三恶趣苦的总结 (3B3D)
 
@@ -2485,6 +2632,13 @@ D日冷月热，无所得苦
 
 ## 22
 
+<SectionAudio
+  id="s3-ydw4-lhgh-22"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文119-轮回过患22.mp3"
+  title="前行引导文·轮回过患 第22课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ##### 六、救度济拔 (3B3D6)
 
 在发了求解脱诸恶趣的愿以后，就要开始付诸实践了。在当前的地位上，也应该以自他二力合修来救度拔济一切恶趣诸有情，这个工作一直要做到尽未来际。作为具大乘种性者，经过这样的启发以后，善根发动，从此以后就关注救度恶趣诸有情的事。这又有在初级分位上自己要作的发心，和对于佛和上师作祈请等实际的修作，因此，下面转入真实救度众生的法行。
@@ -2586,6 +2740,13 @@ D日冷月热，无所得苦
 
 ## 23
 
+<SectionAudio
+  id="s3-ydw4-lhgh-23"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文120-轮回过患23.mp3"
+  title="前行引导文·轮回过患 第23课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **如是若想：倘若生三恶趣那是苦的自性，然而三善趣是否有乐而堪喜呢？善趣之中也无安乐。**
 
 前面思维了三恶趣苦，看到生在那里纯一是苦的自性，性质上已经决定唯一是苦，一点乐也没有，这时候当然不会有想生三恶趣的欲。那么在轮回里，除了三恶趣就是三善趣，就像前面“瓶中蜂”的譬喻所说，飞到瓶子下端是恶趣，飞到瓶子上端是善趣。那在这里就要想：生到三善趣是不是有真实的乐，而能够让心欢喜呢？如果有真实的乐，那当然可以求生三善趣；假使不但没有乐，而且有无量的过患，那就不能求生三善趣。就像这样，由观察生到善趣的状况来决定能否求它。答案是，善趣之中也没有真实安乐。
@@ -2670,6 +2831,13 @@ D日冷月热，无所得苦
 
 ## 24
 
+<SectionAudio
+  id="s3-ydw4-lhgh-24"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文121-轮回过患24.mp3"
+  title="前行引导文·轮回过患 第24课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 一、思维人类的苦 (3B4)
 
 **第一、人的苦者：于诸人有三根本大苦；生、老、病、死的四大苦河；怨憎会苦；爱别离苦；不欲临苦；求不得苦等。**
@@ -2746,6 +2914,13 @@ D日冷月热，无所得苦
 
 
 ## 25
+
+<SectionAudio
+  id="s3-ydw4-lhgh-25"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文122-轮回过患25.mp3"
+  title="前行引导文·轮回过患 第25课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 连接
 
@@ -2869,6 +3044,13 @@ D日冷月热，无所得苦
 
 
 ## 26
+
+<SectionAudio
+  id="s3-ydw4-lhgh-26"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文123-轮回过患26.mp3"
+  title="前行引导文·轮回过患 第26课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ###### （2）结合实例思维 (3B4A3B)
 
@@ -2999,6 +3181,13 @@ D日冷月热，无所得苦
 
 ## 27
 
+<SectionAudio
+  id="s3-ydw4-lhgh-27"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文124-轮回过患27.mp3"
+  title="前行引导文·轮回过患 第27课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 汉地的情况同样如此，可以观察饮食、衣服、房屋、车辆，以及各种生活用品、生活享受等。观察了整个缘起的过程，就明确无不是苦因，将来会趣向无边际的恶趣苦海。这是由于在过程中，有无数杀生、盗窃等的罪业，而成为苦因。又有造作者的艰辛，伤损筋骨、流血流汗等，无不是苦缘。而自身以贪心等来受用，就已经入了杂染的罪业之网，三途苦报也就有份了。
 
 我们从饮食开始观察，要看到这一碗饭、一盘菜到底是怎么来的。我们去观察整个过程的时候就会发现，它其实来之不易。过程中要耕种、除草，长好了要收割、扬播，还要很辛苦地搬运，然后储存在仓库里，又要车辆运输，还要舂磨，再要洗、烧、煮、蒸等等，这样才做成了饮食来受用。
@@ -3029,6 +3218,13 @@ D日冷月热，无所得苦
 
 
 ## 28
+
+<SectionAudio
+  id="s3-ydw4-lhgh-28"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文125-轮回过患28.mp3"
+  title="前行引导文·轮回过患 第28课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ###### （3）总结思维 (3B4A3C)
 
@@ -3131,6 +3327,13 @@ D日冷月热，无所得苦
 
 ## 29
 
+<SectionAudio
+  id="s3-ydw4-lhgh-29"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文126-轮回过患29.mp3"
+  title="前行引导文·轮回过患 第29课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ###### (2）思维出胎之苦) (3B4B1B)
 
 2）思维出胎之苦
@@ -3232,6 +3435,13 @@ C产门狭窄苦
 
 ## 30
 
+<SectionAudio
+  id="s3-ydw4-lhgh-30"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文127-轮回过患30.mp3"
+  title="前行引导文·轮回过患 第30课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **无有了办、无有完结的世间此生之俗事如水面的波纹般一个接一个出现，于此状况中行，此等一切也是由唯一与罪相连而只能作恶趣之因，故极苦难。**
 
 前面通过全面地观察，我们已经知道坏苦，但还没有完全看透，这时候还要连前连后，一路展开对三世流转状况的观照。这时会发现，从前的宿业推过来的时候，人生的一件件事情就逐渐在展开，而正在展开的时候，它又联系到后世。那么，这个运作的状况是怎样的？它到底往哪里走？像这样在缘起理上去认定，结果发现全部都是行苦。这样的话，我们就彻底会认识，人的一生真是一大苦海。
@@ -3302,6 +3512,13 @@ C产门狭窄苦
 
 
 ## 31
+
+<SectionAudio
+  id="s3-ydw4-lhgh-31"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文128-轮回过患31.mp3"
+  title="前行引导文·轮回过患 第31课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 2）分别思维分二：①思维衰残之苦；②思维畏死之苦。
 
@@ -3413,6 +3630,13 @@ A依《法轨》分项思维
 
 
 ## 32
+
+<SectionAudio
+  id="s3-ydw4-lhgh-32"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文129-轮回过患32.mp3"
+  title="前行引导文·轮回过患 第32课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 B依《米拉日巴道歌》综合思维
 
@@ -3548,6 +3772,13 @@ B依《米拉日巴道歌》综合思维
 
 ## 33
 
+<SectionAudio
+  id="s3-ydw4-lhgh-33"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文130-轮回过患33.mp3"
+  title="前行引导文·轮回过患 第33课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ##### (（3）思维病苦) (3B4B3)
 
 （3）思维病苦
@@ -3594,6 +3825,13 @@ B依《米拉日巴道歌》综合思维
 
 
 ## 34
+
+<SectionAudio
+  id="s3-ydw4-lhgh-34"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文131-轮回过患34.mp3"
+  title="前行引导文·轮回过患 第34课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ②各门类的苦相在所难免
 
@@ -3677,6 +3915,13 @@ B依《米拉日巴道歌》综合思维
 
 
 ## 35
+
+<SectionAudio
+  id="s3-ydw4-lhgh-35"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文132-轮回过患35.mp3"
+  title="前行引导文·轮回过患 第35课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ##### (（4）思维死苦) (3B4B4)
 
@@ -3787,6 +4032,13 @@ B依《米拉日巴道歌》综合思维
 
 ## 36
 
+<SectionAudio
+  id="s3-ydw4-lhgh-36"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文133-轮回过患36.mp3"
+  title="前行引导文·轮回过患 第36课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 归结于生厌患生
 
 一、总思
@@ -3879,6 +4131,13 @@ B依《米拉日巴道歌》综合思维
 
 
 ## 37
+
+<SectionAudio
+  id="s3-ydw4-lhgh-37"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文134-轮回过患37.mp3"
+  title="前行引导文·轮回过患 第37课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 2、思维其余四苦　分四：（1）思维怨憎会苦；（2）思维爱别离苦；（3）思维不欲临苦；（4）思维求不得苦。
 
@@ -4043,6 +4302,13 @@ C依据实例具体思维
 
 ## 38
 
+<SectionAudio
+  id="s3-ydw4-lhgh-38"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文135-轮回过患38.mp3"
+  title="前行引导文·轮回过患 第38课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ②思维无财离怨是具无量乐的自性
 
 **如颂云："无财则离敌"。如是般，若无财，就远离了怨敌，而得喜乐。**
@@ -4171,6 +4437,13 @@ C依据实例具体思维
 
 
 ## 39
+
+<SectionAudio
+  id="s3-ydw4-lhgh-39"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文136-轮回过患39.mp3"
+  title="前行引导文·轮回过患 第39课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 2）思维亲无定性多成怨害，从而远离爱著、去除爱别离苦　分二：A父母等不决定为亲；B子女等不决定为亲。
 
@@ -4399,6 +4672,13 @@ b依《米拉日巴道歌》分别思维　分三：Ⅰ断除于儿子爱著；�
 
 ## 40
 
+<SectionAudio
+  id="s3-ydw4-lhgh-40"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文137-轮回过患40.mp3"
+  title="前行引导文·轮回过患 第40课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ##### (（7）思维所欲不临苦) (3B4B7)
 
 （3）思维求不得苦（所欲不临苦）　分五：1）思维认定所欲不临之苦相；2）认定极大量的非理邪求不如极小量的如理正求；3）对于非理求取无义唯苦，引生大周遍定解；
@@ -4559,6 +4839,13 @@ b依《米拉日巴道歌》分别思维　分三：Ⅰ断除于儿子爱著；�
 
 ## 41
 
+<SectionAudio
+  id="s3-ydw4-lhgh-41"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文138-轮回过患41.mp3"
+  title="前行引导文·轮回过患 第41课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ##### (（8）思惟不欲临苦) (3B4B8)
 
 （4）思惟不欲临苦　分三：1）思惟认定不欲临苦苦相；2）依大遍知法语思惟，认定生死中周遍的不欲临苦；3）以理抉择，入法门后作世间俗事实为颠倒。
@@ -4676,6 +4963,13 @@ B遍推一切
 
 ## 42
 
+<SectionAudio
+  id="s3-ydw4-lhgh-42"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文139-轮回过患42.mp3"
+  title="前行引导文·轮回过患 第42课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 3）以理抉择，入法门后作世间俗事实为颠倒　分二：①由正反面思惟而认定；②特别依《米拉日巴道歌》思惟如何为圣者所讥。
 
 ①由正反面思惟而认定
@@ -4762,6 +5056,13 @@ D摄要思惟
 
 
 ## 43
+
+<SectionAudio
+  id="s3-ydw4-lhgh-43"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文140-轮回过患43.mp3"
+  title="前行引导文·轮回过患 第43课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ##### 总体的人生厌患观 (3B4C)
 
@@ -4901,6 +5202,13 @@ D摄要思惟
 
 
 ## 44
+
+<SectionAudio
+  id="s3-ydw4-lhgh-44"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文141-轮回过患44.mp3"
+  title="前行引导文·轮回过患 第44课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 上面修了总体的人生厌患观后，会定解总的娑婆、特别的南洲，生而为人决定没有得安乐的机会。而且，如果来世还想生在这人世间的话，按照缘起总体退化的状况来看，只会越来越苦。以这种认定会发出彻底的厌离之心。接着一段就是要看到，我们既然还处在这个世界，就是有一种现实的状况，面临着自己缘着这些苦难世界里的现相，到底该怎么取舍，它决定了缘起的走向。缘起是泾渭分明的，走得不好就落入到越来越苦的状况，走得好就能从苦中超出，因此，下面非常切身地就我们自身的状况作取舍的引导。
 
@@ -5059,6 +5367,13 @@ D摄要思惟
 
 ## 45
 
+<SectionAudio
+  id="s3-ydw4-lhgh-45"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文142-轮回过患45.mp3"
+  title="前行引导文·轮回过患 第45课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 五、思惟阿修罗苦 (3B5)
 
 首先要问："生在恶趣里都很苦，一点也不想生，只想找个安乐处所，因此把希望寄托在善趣中。第一处的人道八苦交煎，的确毫无乐处可得，由此生了厌患心。接着还要看第二处，在那须弥山中或者海洋区域当中，有所谓很好的福乐之处，叫'阿修罗处'，那里是否可生呢？"对此来作思惟抉择。这是我们对于未来前程的考虑。
@@ -5205,6 +5520,13 @@ D摄要思惟
 
 
 ## 46
+
+<SectionAudio
+  id="s3-ydw4-lhgh-46"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文143-轮回过患46.mp3"
+  title="前行引导文·轮回过患 第46课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 六、思惟诸天之苦 (3B6)
 
@@ -5475,6 +5797,13 @@ D摄要思惟
 
 ## 47
 
+<SectionAudio
+  id="s3-ydw4-lhgh-47"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文144-轮回过患47.mp3"
+  title="前行引导文·轮回过患 第47课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 修心摄义 (3C)
 
 分四：一、立轮回无乐宗；二、由思惟发生的观念；三、教诫需要真实修苦；四、生起深信的效果。
@@ -5612,6 +5941,13 @@ D摄要思惟
 
 ## 48
 
+<SectionAudio
+  id="s3-ydw4-lhgh-48"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文145-轮回过患48.mp3"
+  title="前行引导文·轮回过患 第48课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 轮回无乐论
 
 这里要抉择的主题是轮回的生。也就是讨论，将来我在六道范畴里形形色色各类处所或地方生的话是怎样的状况呢？对此的立宗只有两种，有乐或者无乐。如果有乐，当然允许你求生，或者立愿生到那里；而无乐的话，那就没有必要再生了，这样就会遮退生的欲。下面通过三因、五喻来成立轮回无乐宗。其实其中的一个也就可以了，但是说得多一些，对学人来说透过的理路就多一些，观察多一些、证明多一些就能有力地发生定解。
@@ -5726,6 +6062,13 @@ D摄要思惟
 
 
 ## 49
+
+<SectionAudio
+  id="s3-ydw4-lhgh-49"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文146-轮回过患49.mp3"
+  title="前行引导文·轮回过患 第49课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 三、教诫需要真实修苦 (3C3)
 
@@ -5993,6 +6336,13 @@ D摄要思惟
 
 ## 50
 
+<SectionAudio
+  id="s3-ydw4-lhgh-50"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文147-轮回过患50.mp3"
+  title="前行引导文·轮回过患 第50课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 下面来看《言教》这段原文。
 
 （二）榜样
@@ -6185,6 +6535,13 @@ D摄要思惟
 
 ## 51
 
+<SectionAudio
+  id="s3-ydw4-lhgh-51"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文148-轮回过患51.mp3"
+  title="前行引导文·轮回过患 第51课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### (六、放下此生的必要性) (3C6)
 
 六、放下此生的必要性　分二：（一）正说需要由多门思惟轮回之苦而放下此生俗事；（二）反显若不放下此生，凡诸似真修法都不成真实之法。
@@ -6331,6 +6688,13 @@ D摄要思惟
 
 
 ## 52
+
+<SectionAudio
+  id="s3-ydw4-lhgh-52"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文149-轮回过患52.mp3"
+  title="前行引导文·轮回过患 第52课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 #### （二）依止帕当巴口诀真实践行 (3C7B)
 
@@ -6511,6 +6875,13 @@ D摄要思惟
 
 ## 53
 
+<SectionAudio
+  id="s3-ydw4-lhgh-53"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文150-轮回过患53.mp3"
+  title="前行引导文·轮回过患 第53课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ##### 生死轮 (3C7B1)
 
 （生死轮的图在精装本《菩提道次第广论讲记》第六册的314页和315页中间。）
@@ -6633,6 +7004,13 @@ D摄要思惟
 
 
 ## 54
+
+<SectionAudio
+  id="s3-ydw4-lhgh-54"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文151-轮回过患54.mp3"
+  title="前行引导文·轮回过患 第54课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ###### 十二缘起 (3C7B1C6)
 
@@ -6863,6 +7241,13 @@ D摄要思惟
 
 ## 55
 
+<SectionAudio
+  id="s3-ydw4-lhgh-55"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文152-轮回过患55.mp3"
+  title="前行引导文·轮回过患 第55课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 三、几世圆满　分六：（一）正说；（二）了知唯法无我；（三）不知此理的过患；（四）了知的必要；（五）认识烦恼为怨敌上首，于灭烦恼能发精进；（六）三士道的根源。
 
 （一）正说
@@ -6911,6 +7296,13 @@ D摄要思惟
 
 
 ## 56
+
+<SectionAudio
+  id="s3-ydw4-lhgh-56"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s3/04/前行引导文153-轮回过患56.mp3"
+  title="前行引导文·轮回过患 第56课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 #### （三）结成修圣道必须修苦 (3C7C)
 

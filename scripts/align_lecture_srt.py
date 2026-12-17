@@ -1,23 +1,21 @@
 #!/usr/bin/env python3
 """
-按顶部课程表将讲记 md（如 refs/xmfw/s3/s3-ydw3-smwc.md）与对应音频对齐，生成 SRT 字幕与审计报告。
+讲记 md 与音频自动对齐工具，生成 SRT 字幕与审计报告。
+
+支持三种文档组织模式（`--mode auto|table|inline|continuous`，默认 auto）：
+  1. table（如 s3-ydw3、s3-ydw4、s3-ydw5）：顶部 Markdown 课程表映射课次与 .mp3 文件名，
+     正文按 `^##\\s+(?:第(\\d+)课(?!（续）).*|(\\d+))[ \\t]*$` 切分，合并 `第N课（续）` 并去重。
+  2. inline（如 s3-ydw6、s3-ydw8、s3-ydw9）：正文内嵌各课 `.mp3` 链接，每课正文从该链接下方到下一课标题/链接前。
+  3. continuous（如 s3-ydw7）：顶部列出全部 `.mp3` 链接，正文连续无分课标题；
+     全书全部音频识别就绪后自动将连续段落单调切分为 N 课，输出 `boundaries.json` 并逐课对齐。
 
 特性：
-  1. 课程表 + 正文解析：从 md 顶部 Markdown 表格读取课次与 .mp3 文件名映射；
-     严格按 `^##\\s+第(\\d+)课(?!（续）)` 切分正文，保留内部子标题，合并 `第43课` 与 `第43课（续）` 并去重。
-  2. 无稿开头/结尾开示裁剪：全局对齐后定位可靠密集锚点区间 [h_start, h_end]；
-     若开头或结尾存在较长无锚点片段（>=40 字或 >=15s，仅零星 1-2 字巧合命中），
-     则在边界留少量余量裁剪 `hyp` 后重新对齐，不为无稿开示生成字幕，并在报告中记录裁剪区间与摘要。
-     同时自动检测文末未朗读的「思考题」块，避免伪造超时字幕。
-  3. 藏汉/川音模糊拼音：`--accent sichuan`（默认开启）归并 z/zh, c/ch, s/sh, n/l, r/l, f/h, an/ang, en/eng, in/ing。
-  4. 硬件与流水线控制：支持 `--device auto|xpu|cpu`（默认 auto -> Intel Arc XPU，限额 8GB）、
-     `--cpu-limit 80`（Windows Job Object 硬限 + 线程数控制）、`--skip-missing`、`--align-only`、`--workers`（<=6）。
-
-输出：
-  subtitles/asr/<音频名>.json
-  subtitles/asr/<音频名>.srt
-  subtitles/srt/s3-ydw3-smwc/<音频名>.srt
-  subtitles/srt/s3-ydw3-smwc/report/<音频名>.report.txt
+  - 无稿开头/结尾开示裁剪：定位密集可靠锚点区间 `[h_start, h_end]`，
+    裁剪前后长段无稿念诵/开示后重新对齐，不为无稿部分生成字幕，并在报告中记录裁剪详情。
+  - 自动检测文末未朗读的「思考题」块，防止生成超时或重叠伪字幕。
+  - 藏汉/川音模糊拼音：`--accent sichuan`（默认开启）归并 z/zh, c/ch, s/sh, n/l, r/l, f/h, an/ang, en/eng, in/ing。
+  - 硬件与流水线控制：`--device auto|xpu|cpu`（默认 auto -> Intel Arc XPU，限额 8GB）、
+    `--cpu-limit 80`（Windows Job Object 硬限 + 线程数控制）、`--skip-missing`、`--align-only`、`--asr-only`、`--workers`（<=6）。
 """
 
 import argparse
@@ -28,6 +26,7 @@ import os
 import re
 import subprocess
 import time
+from collections import defaultdict
 from difflib import SequenceMatcher
 from pathlib import Path
 from urllib.parse import unquote
@@ -72,17 +71,21 @@ TRIM_MARGIN_MAX_MS = 5000
 LABEL = re.compile(r"^(?:问|答)[：:]")
 ATTRIB = re.compile(r"（[^（）]{1,8}(?:法师|堪布|上师|仁波切|喇嘛)）")
 SKIP_LINE = re.compile(
-    r"^(?:本稿为内部学习所用|import\s|\[\^[^\]]*\]:|\[\d+\]|(?:[-*+]\s+)?\[[^\]]*\]\([^)]*\)\s*$|[-*_]{3,}\s*$)"
+    r"^(?:本稿为内部学习所用|import\s|\[\^[^\]]*\]:|\[\d+\]|"
+    r"(?:[-*+]\s+)?\[[^\]]*\]\([^)]*\)(?:\s+\d+(?:\.\d+)?[KMGkmg]?)?\s*$|[-*_]{3,}\s*$)"
 )
 FOOTNOTE_RULE = re.compile(r"^-{10,}$")
 FOOTNOTE_REF = re.compile(r"\[\\?\[[^\]]*\\?\]\](?:\([^)]*\))?")
 FOOTNOTE_BODY = re.compile(r"^\[\\?\[[^\]]*\\?\]\](?:\([^)]*_ftnref[^)]*\)|(?:\([^)]*\))?\s*)")
 ANSWER_HEAD = re.compile(r"^第.{1,3}品\s*思考题答案$")
 
-LESSON_SPLIT = re.compile(r"^##\s+第(\d+)课(?!（续）).*$", re.M)
-CONT_HEAD = re.compile(r"^##\s+第(\d+)课（续）.*$", re.M)
+LESSON_SPLIT = re.compile(r"^#{1,2}\s+(?:第(\d+)课(?!（续）).*|(\d+))[ \t]*$", re.M)
+CONT_HEAD = re.compile(r"^##\s+(?:第(\d+)课|(\d+))（续）.*$", re.M)
 TABLE_ROW = re.compile(r"^\|\s*(\d+)\s*\|(.+)$")
 MD_LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
+MP3_LINE = re.compile(r"^\s*(?:[-*+]\s+)?\[([^\]]+)\]\(([^)]+\.mp3)\)", re.I)
+INLINE_TITLE = re.compile(r"^(?:##\s+.+|普贤上师言教\d+[^\n]*)$")
+COMPANION_LINK = re.compile(r"^\s*(?:[-*+]\s+)?\[[^\]]+\]\([^)]+\.(?:pdf|docx|doc|mp4|zip)\)(?:\s+\d+(?:\.\d+)?[KMGkmg]?)?\s*$", re.I)
 
 TOKEN_RUN = re.compile(r"[0-9０-９A-Za-zＡ-Ｚａ-ｚ\u3400-\u9fff\uf900-\ufaff]+")
 DIGITS = re.compile(r"[0-9０-９]+|.", re.S)
@@ -150,14 +153,30 @@ def clean(body):
     return "\n".join(lines)
 
 
-def parse_md_lessons(md_path):
-    """解析 md 顶部表格和各课正文，返回 [(课次, 音频文件名, 标题, 清洗后正文, 备注)]。"""
-    md_text = md_path.read_text("utf-8")
+def detect_mode(md_text, requested="auto"):
+    """自动判定文档模式：table / inline / continuous。"""
+    if requested != "auto":
+        return requested
+    if parse_table(md_text):
+        return "table"
+    mp3_lines = [i for i, l in enumerate(md_text.splitlines()) if MP3_LINE.match(l)]
+    if len(mp3_lines) >= 2:
+        gaps = [b - a for a, b in zip(mp3_lines, mp3_lines[1:])]
+        if max(gaps) > 10:
+            return "inline"
+        return "continuous"
+    if len(mp3_lines) == 1:
+        return "inline"
+    raise ValueError("无法自动识别文档模式（未发现课程表或 .mp3 链接）")
+
+
+def parse_table_lessons(md_text):
+    """解析 table 模式文档，返回 [(课次, 音频文件名, 标题, 清洗后正文, 备注)]。"""
     table = parse_table(md_text)
     splits = list(LESSON_SPLIT.finditer(md_text))
     raw_bodies = {}
     for idx, m in enumerate(splits):
-        num = int(m.group(1))
+        num = int(m.group(1) or m.group(2))
         start = m.end()
         end = splits[idx + 1].start() if idx + 1 < len(splits) else len(md_text)
         raw_bodies[num] = (m.group(0).lstrip("#").strip(), md_text[start:end])
@@ -185,6 +204,79 @@ def parse_md_lessons(md_path):
         if text.strip():
             lessons.append((num, table[num], title, text, notes))
     return lessons
+
+
+def parse_inline_lessons(md_text):
+    """解析 inline 模式文档（s3-ydw6、s3-ydw8、s3-ydw9），返回 [(课次, 音频文件名, 标题, 清洗后正文, 备注)]。"""
+    lines = md_text.splitlines()
+    entries = []
+    for i, line in enumerate(lines):
+        m = MP3_LINE.match(line)
+        if not m:
+            continue
+        fname = unquote(m.group(2).rsplit("/", 1)[-1]).strip()
+        # 向上回溯本课对应的同级伴随链接（pdf/docx）及课次标题行，避免下一课标题漏入上一课尾部
+        hdr_idx = i
+        j = i - 1
+        while j >= 0:
+            s = lines[j].strip()
+            if not s:
+                j -= 1
+                continue
+            if COMPANION_LINK.match(s):
+                hdr_idx = j
+                j -= 1
+                continue
+            if INLINE_TITLE.match(s):
+                hdr_idx = j
+            break
+        title = lines[hdr_idx].lstrip("#").strip() if INLINE_TITLE.match(lines[hdr_idx].strip()) else Path(fname).stem
+        entries.append((len(entries) + 1, fname, title, i, hdr_idx))
+
+    lessons = []
+    for idx, (num, fname, title, mp3_idx, _) in enumerate(entries):
+        end_idx = entries[idx + 1][4] if idx + 1 < len(entries) else len(lines)
+        raw = "\n".join(lines[mp3_idx + 1:end_idx])
+        text = clean(raw)
+        if text.strip():
+            lessons.append((num, fname, title, text, []))
+    return lessons
+
+
+def parse_continuous_md(md_text):
+    """解析 continuous 模式文档（s3-ydw7），返回 (audio_list, paras)。
+    audio_list: [(课次, 音频文件名, 标题)]
+    paras: [(1-based md_line, raw_block, cleaned_text)]
+    """
+    lines = md_text.splitlines()
+    audios = []
+    last_mp3_idx = -1
+    for i, line in enumerate(lines):
+        m = MP3_LINE.match(line)
+        if m:
+            fname = unquote(m.group(2).rsplit("/", 1)[-1]).strip()
+            title = m.group(1).strip() or Path(fname).stem
+            audios.append((len(audios) + 1, fname, title))
+            last_mp3_idx = i
+
+    body_idx = last_mp3_idx + 1
+    while body_idx < len(lines) and (not lines[body_idx].strip() or re.match(r"^[-*_]{3,}\s*$", lines[body_idx].strip())):
+        body_idx += 1
+
+    paras = []
+    i = body_idx
+    while i < len(lines):
+        if not lines[i].strip():
+            i += 1
+            continue
+        start = i
+        while i < len(lines) and lines[i].strip():
+            i += 1
+        raw_blk = "\n".join(lines[start:i])
+        cleaned_blk = clean(raw_blk)
+        if cleaned_blk:
+            paras.append((start + 1, raw_blk, cleaned_blk))
+    return audios, paras
 
 
 # ---------- 读音 ----------
@@ -574,26 +666,53 @@ def align_all(text, ref, hyp):
 
 
 def detect_unread_questions(text, ref, link):
-    """检测文末的「思考题」块是否在音频中朗读；未朗读则返回截断后的文稿及过滤说明。"""
-    m = re.search(r"\n思考题(?:\n|$)", text)
-    if not m or m.start() < len(text) * 0.55:
+    """检测文末的「思考题」块是否在音频中朗读；未朗读则返回截断后的文稿及过滤说明（支持连续多块未读尾注）。"""
+    matches = list(re.finditer(r"\n思考题[：:]?(?:\n|$)", text))
+    if not matches:
         return text, None
-    q_pos = m.start()
-    q_ks = [k for k, (p, _) in enumerate(ref) if p >= q_pos]
-    if len(q_ks) < 6:
-        return text, None
-    hits = [link[k] is not None for k in q_ks]
-    rate = sum(hits) / len(q_ks)
-    max_run = cur = 0
-    for h in hits:
-        cur = cur + 1 if h else 0
-        if cur > max_run:
-            max_run = cur
-    if rate < 0.25 or (rate < 0.40 and max_run < 12):
-        dropped_text = text[q_pos + 1:].strip()
-        n_lines = len([x for x in dropped_text.splitlines() if x.strip()])
-        return text[:q_pos].rstrip(), f"未朗读思考题（文末 {n_lines} 行 / {len(q_ks)} 读音字，命中 {sum(hits)} 字/{rate:.1%}，最长连续 {max_run} 字，已过滤不出字幕）"
-    return text, None
+    notes = []
+    cur_text = text
+    for m in reversed(matches):
+        q_pos = m.start()
+        if q_pos >= len(cur_text):
+            continue
+        if q_pos < len(cur_text) * 0.25:
+            break
+        q_ks = [k for k, (p, _) in enumerate(ref) if q_pos <= p < len(cur_text)]
+        if len(q_ks) < 6:
+            break
+        hits = [link[k] is not None for k in q_ks]
+        rate = sum(hits) / len(q_ks)
+        max_run = cur = 0
+        for h in hits:
+            cur = cur + 1 if h else 0
+            if cur > max_run:
+                max_run = cur
+        if rate < 0.25 or (rate < 0.40 and max_run < 12):
+            dropped_text = cur_text[q_pos + 1:].strip()
+            n_lines = len([x for x in dropped_text.splitlines() if x.strip()])
+            notes.append(f"未朗读思考题（文末 {n_lines} 行 / {len(q_ks)} 读音字，命中 {sum(hits)} 字/{rate:.1%}，最长连续 {max_run} 字，已过滤不出字幕）")
+            cur_text = cur_text[:q_pos].rstrip()
+        else:
+            break
+    # 检查残留的文末/文内「思考题 + 题干列表」块（例如连续多讲合并时的段间思考题），仅当命中极低时剔除该题块本身
+    for m in reversed(list(re.finditer(r"\n思考题[：:]?\n((?:(?:\d+[\.、]|（\d+）)[^\n]*(?:\n|$))+)", cur_text))):
+        b_start, b_end = m.start(), m.end()
+        b_ks = [k for k, (p, _) in enumerate(ref) if b_start <= p < b_end]
+        if len(b_ks) < 6:
+            continue
+        hits = [link[k] is not None for k in b_ks]
+        rate = sum(hits) / len(b_ks)
+        max_run = cur = 0
+        for h in hits:
+            cur = cur + 1 if h else 0
+            if cur > max_run:
+                max_run = cur
+        if rate < 0.20 and max_run < 6:
+            notes.append(f"未朗读段间思考题（{len(b_ks)} 读音字，命中 {sum(hits)} 字/{rate:.1%}，已过滤不出字幕）")
+            cur_text = (cur_text[:b_start].rstrip() + "\n" + cur_text[b_end:].lstrip()).strip()
+
+    return cur_text, ("；".join(reversed(notes)) if notes else None)
 
 
 def find_reliable_bounds(blocks, units):
@@ -648,7 +767,6 @@ def trim_unscripted_units(text, ref, units):
     k_start, k_end, h_start, h_end = bounds
     cut_start, cut_end = 0, len(units)
 
-    # 开头裁剪：h_start 之前体量大（>=40字或>=15s）且无密集可靠锚点
     if h_start > 0:
         head_ms = units[h_start][1] - units[0][1]
         if h_start >= TRIM_MIN_UNITS or head_ms >= TRIM_MIN_MS:
@@ -670,7 +788,6 @@ def trim_unscripted_units(text, ref, units):
                     "last60": h_txt[-60:] if len(h_txt) > 60 else h_txt,
                 }
 
-    # 结尾裁剪：h_end 之后体量大（>=40字或>=15s）且无密集可靠锚点
     tail_count = len(units) - 1 - h_end
     if tail_count > 0:
         tail_ms = units[-1][2] - units[h_end][2]
@@ -695,6 +812,172 @@ def trim_unscripted_units(text, ref, units):
                 }
 
     return units[cut_start:cut_end], info
+
+
+# ---------- Continuous 模式正文分段 ----------
+
+def segment_continuous_body(audios, paras, asr_dir, accent):
+    """将连续正文段落按各课 ASR 匹配结果单调切分为 N 个连续切片，返回 (lessons, boundaries)。"""
+    N = len(audios)
+    full_text = "\n".join(p[2] for p in paras)
+    para_char_spans = []
+    pos_cur = 0
+    for _, _, ctxt in paras:
+        para_char_spans.append((pos_cur, pos_cur + len(ctxt)))
+        pos_cur += len(ctxt) + 1
+
+    full_ref = ref_units(full_text, accent)
+    k_to_p = []
+    p_idx = 0
+    for k, (ch_pos, _) in enumerate(full_ref):
+        while p_idx + 1 < len(para_char_spans) and ch_pos >= para_char_spans[p_idx + 1][0]:
+            p_idx += 1
+        k_to_p.append(p_idx)
+
+    p_first_k = [None] * len(paras)
+    p_last_k = [None] * len(paras)
+    for k, p in enumerate(k_to_p):
+        if p_first_k[p] is None:
+            p_first_k[p] = k
+        p_last_k[p] = k
+
+    # 用 6-gram 倒排索引快速锁定每课在整篇正文中的大致范围，再局部精确对齐
+    table = {}
+    full_codes = codes([p for _, p in full_ref], table)
+    ngram = 6
+    index = defaultdict(list)
+    for k in range(len(full_codes) - ngram + 1):
+        index[full_codes[k:k + ngram]].append(k)
+    index = {g: ks for g, ks in index.items() if len(ks) <= 10}
+
+    p_first = [0] * N
+    p_last = [0] * N
+    search_k_lo = 0
+
+    for i, (num, fname, title) in enumerate(audios):
+        stem = Path(fname).stem
+        part = json.loads((asr_dir / f"{stem}.json").read_text("utf-8"))
+        units_i = hyp_units(part, accent)
+        hyp_codes_i = codes([u[0] for u in units_i], table)
+
+        # 收集所有在 search_k_lo 之后的 6-gram 命中并聚簇，仅取主密集簇避免被跨课长段未读文字拖偏
+        hits_k = sorted(
+            k
+            for h in range(len(hyp_codes_i) - ngram + 1)
+            if hyp_codes_i[h:h + ngram] in index
+            for k in index[hyp_codes_i[h:h + ngram]]
+            if k >= search_k_lo
+        )
+
+        if hits_k:
+            hit_clusters = [[hits_k[0]]]
+            for k in hits_k[1:]:
+                if k - hit_clusters[-1][-1] <= 800:
+                    hit_clusters[-1].append(k)
+                else:
+                    hit_clusters.append([k])
+            main_cl = max(hit_clusters, key=len)
+            k_win_lo = max(search_k_lo, main_cl[0] - 250)
+            k_win_hi = min(len(full_ref), main_cl[-1] + 500)
+        else:
+            rem_k = len(full_ref) - search_k_lo
+            k_win_lo = search_k_lo
+            k_win_hi = min(len(full_ref), search_k_lo + max(4000, rem_k // max(1, N - i) * 2))
+
+        p_win_lo = k_to_p[k_win_lo]
+        p_win_hi = k_to_p[max(k_win_lo, k_win_hi - 1)] + 1
+        slice_base_char = para_char_spans[p_win_lo][0]
+        slice_text = full_text[slice_base_char:para_char_spans[p_win_hi - 1][1]]
+        slice_ref = [(ch - slice_base_char, py) for ch, py in full_ref[k_win_lo:k_win_hi]]
+
+        _, _, _, blocks = align(slice_text, slice_ref, units_i)
+        bounds = find_reliable_bounds(blocks, units_i)
+        if bounds:
+            k0_loc, k1_loc, _, _ = bounds
+            gk0 = k_win_lo + k0_loc
+            gk1 = k_win_lo + k1_loc
+        else:
+            gk0 = hits_k[0] if hits_k else k_win_lo
+            gk1 = hits_k[-1] if hits_k else min(len(full_ref) - 1, k_win_lo + 100)
+
+        p_first[i] = k_to_p[gk0]
+        p_last[i] = k_to_p[gk1]
+        # 跳过上一课末尾紧接的「思考题」块，确保下一课搜索窗口不回落进上一课思考题
+        next_p = p_last[i] + 1
+        if next_p < len(paras) and paras[next_p][2].strip() == "思考题":
+            next_p += 1
+            while next_p < len(paras) and (
+                paras[next_p][1].strip().startswith("- ") or re.match(r"^\d+[\.、]", paras[next_p][2].strip())
+            ):
+                next_p += 1
+        search_k_lo = p_first_k[next_p] if next_p < len(paras) and p_first_k[next_p] is not None else max(search_k_lo, gk1 + 1)
+
+    # 确定每课严格单调的起始段落 p_start[0..N-1]，第 1 课固定从正文第 0 段起
+    p_starts = [0] * N
+    for i in range(1, N):
+        lo_bound = max(p_starts[i - 1] + 1, p_last[i - 1] + 1 if p_last[i - 1] < p_first[i] else p_starts[i - 1] + 1)
+        cand = max(lo_bound, p_first[i])
+        # 若 cand 落在「思考题」块内，或紧邻下一课 # 标题前的 1-2 段内即有「思考题」（例如上讲末注+思考题被开头提及），推至思考题后
+        if cand < len(paras):
+            cur_raw = paras[cand][1].strip()
+            cur_clean = paras[cand][2].strip()
+            near_q = any(paras[p][2].strip() == "思考题" for p in range(max(lo_bound, cand - 10), cand + 1))
+            if near_q and (cur_clean == "思考题" or cur_raw.startswith("- ") or re.match(r"^\d+[\.、]", cur_clean)):
+                while cand < len(paras):
+                    r = paras[cand][1].strip()
+                    c = paras[cand][2].strip()
+                    if c == "思考题" or r.startswith("- ") or re.match(r"^\d+[\.、]", c):
+                        cand += 1
+                    else:
+                        break
+            else:
+                q_ahead = next(
+                    (p for p in range(cand, min(len(paras), cand + 3)) if paras[p][2].strip() == "思考题"),
+                    None,
+                )
+                if q_ahead is not None:
+                    after_q = q_ahead + 1
+                    while after_q < len(paras) and (
+                        paras[after_q][1].strip().startswith("- ") or re.match(r"^\d+[\.、]", paras[after_q][2].strip())
+                    ):
+                        after_q += 1
+                    if after_q < len(paras) and paras[after_q][1].strip().startswith("#"):
+                        cand = after_q
+        # 仅向上回溯紧邻本课开头的 # 科判标题（允许跨越夹在两级 # 标题之间的单行折行科判），绝不吞入未读散文
+        while cand > lo_bound:
+            prev_raw = paras[cand - 1][1].strip()
+            prev_clean = paras[cand - 1][2].strip()
+            if prev_clean == "思考题" or prev_raw.startswith("- ") or re.match(r"^\d+[\.、]", prev_clean):
+                break
+            if prev_raw.startswith("#"):
+                cand -= 1
+                continue
+            if cand - 2 >= lo_bound and paras[cand - 2][1].strip().startswith("#") and len(prev_clean) <= 40 and "。" not in prev_clean:
+                cand -= 1
+                continue
+            break
+        p_starts[i] = cand
+
+    lessons = []
+    boundaries = []
+    for i, (num, fname, title) in enumerate(audios):
+        ps = p_starts[i]
+        pe = p_starts[i + 1] if i + 1 < N else len(paras)
+        slice_paras = paras[ps:pe]
+        text = "\n".join(p[2] for p in slice_paras)
+        md_line = slice_paras[0][0]
+        end_md_line = slice_paras[-1][0]
+        preview = slice_paras[0][1].splitlines()[0][:80]
+        lessons.append((num, fname, title, text, [f"连续正文自动分段：第 {md_line}..{end_md_line} 行（共 {len(slice_paras)} 段）"]))
+        boundaries.append({
+            "index": num,
+            "filename": fname,
+            "md_line": md_line,
+            "end_md_line": end_md_line,
+            "para_count": len(slice_paras),
+            "para_preview": preview,
+        })
+    return lessons, boundaries
 
 
 # ---------- 切分 ----------
@@ -898,42 +1181,21 @@ def asr_cues(hyp):
 
 
 def enforce_monotonic_cues(cues, min_start_ms, max_end_ms):
-    """将字幕时间限制在 [min_start_ms, max_end_ms] 内，并严格保证不倒挂、不重叠。"""
+    """将字幕时间限制在 [min_start_ms, max_end_ms] 内，并严格保证每条至少 min_dur 且不倒挂、不重叠。"""
     if not cues:
         return cues
+    n = len(cues)
     min_dur = 50
-    max_end_ms = max(max_end_ms, min_start_ms + min_dur * len(cues))
+    max_end_ms = max(max_end_ms, min_start_ms + min_dur * n)
 
-    for c in cues:
-        s = max(min_start_ms, min(int(c["start"]), max_end_ms - min_dur))
-        e = max(s + min_dur, min(int(c["end"]), max_end_ms))
+    prev_end = min_start_ms
+    for i, c in enumerate(cues):
+        latest_s = max_end_ms - (n - i) * min_dur
+        latest_e = max_end_ms - (n - 1 - i) * min_dur
+        s = max(prev_end, min(int(c["start"]), latest_s))
+        e = max(s + min_dur, min(int(c["end"]), latest_e))
         c["start"], c["end"] = s, e
-
-    # 从左到右解决起始时间碰撞（例如开头标题被夹到 min_start_ms）
-    for i in range(len(cues) - 1):
-        a, b = cues[i], cues[i + 1]
-        if a["end"] <= b["start"]:
-            continue
-        if b["start"] - a["start"] >= min_dur:
-            a["end"] = b["start"]
-            continue
-        # 紧邻两条起点几乎重合：若下一条还有裕量，切一小段给上一条
-        avail = b["end"] - a["start"]
-        if avail >= min_dur * 2:
-            take = min(max(min_dur, (a["end"] - a["start"])), max(min_dur, avail // 3), avail - min_dur)
-            a["end"] = a["start"] + take
-            b["start"] = a["end"]
-
-    # 从右到左解决尾部挤压（保证严格的 a["end"] <= b["start"] 且每条 start < end）
-    for i in range(len(cues) - 2, -1, -1):
-        a, b = cues[i], cues[i + 1]
-        if a["end"] > b["start"]:
-            a["end"] = b["start"]
-        if a["end"] - a["start"] < min_dur:
-            a["start"] = max(min_start_ms, a["end"] - min_dur)
-            if a["end"] <= a["start"]:
-                # 极端情形：向后顺延 1ms 避免零时长
-                a["end"] = a["start"] + 1
+        prev_end = e
     return cues
 
 
@@ -961,17 +1223,14 @@ def align_and_write(item):
     full_units = hyp_units(part, accent)
     ref = ref_units(text, accent)
 
-    # 1. 初次全局单调对齐，用于识别文末未朗读思考题及头尾无稿开示边界
     _, link0, _, _ = align(text, ref, full_units)
     text, q_note = detect_unread_questions(text, ref, link0)
     if q_note:
         notes = [*notes, q_note]
         ref = ref_units(text, accent)
 
-    # 2. 裁剪无稿开头与结尾开示
     trimmed_units, trim_info = trim_unscripted_units(text, ref, full_units)
 
-    # 3. 在裁剪后的区间上做完整对齐（含乱序句重排与可选逐行去未读）
     times, link, diffs, moves = align_all(text, ref, trimmed_units)
     dropped = []
     if drop_unread:
@@ -984,10 +1243,7 @@ def align_and_write(item):
     cues = build_cues(text, ref, times, hit)
 
     last_ms = part[-1][2] if part else 0
-    if trim_info["tail"] is not None:
-        max_end_ms = trimmed_units[-1][2] + 500
-    else:
-        max_end_ms = last_ms + 1000
+    max_end_ms = (trimmed_units[-1][2] + 500) if trim_info["tail"] is not None else (last_ms + 1000)
     min_start_ms = trimmed_units[0][1] if trim_info["head"] is not None and trimmed_units else 0
     enforce_monotonic_cues(cues, min_start_ms, max_end_ms)
 
@@ -1084,10 +1340,11 @@ def _init_worker(threads):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--md", type=Path, default=DEFAULT_MD, help="含顶部课程表的 md 文稿")
-    ap.add_argument("--lessons", default="1-53", help="课次范围，如 1-53 或 1,5,43")
+    ap.add_argument("--md", type=Path, default=DEFAULT_MD, help="讲记 md 文稿路径")
+    ap.add_argument("--mode", choices=["auto", "table", "inline", "continuous"], default="auto", help="文档解析模式")
+    ap.add_argument("--lessons", help="课次范围，如 1-53 或 1,5,43（默认全部）")
     ap.add_argument("--only", help="只处理音频名或标题包含此字符串的课次")
-    ap.add_argument("--audio-dir", type=Path, default=ROOT / "subtitles" / "audio" / "s3-ydw3-smwc", help="本地音频目录")
+    ap.add_argument("--audio-dir", type=Path, help="本地音频目录，默认 subtitles/audio/<md名>")
     ap.add_argument("--out", type=Path, help="SRT 与报告输出目录，默认 subtitles/srt/<md名>")
     ap.add_argument("--asr-dir", type=Path, default=ASR_DIR, help="ASR 缓存目录，默认 subtitles/asr")
     ap.add_argument("--device", choices=["auto", "xpu", "cpu"], default="auto", help="ASR 设备")
@@ -1095,10 +1352,11 @@ def main():
     ap.add_argument("--cpu-limit", type=float, default=80.0, help="CPU 总占用上限百分比（Windows，0 表示不限）")
     ap.add_argument("--skip-missing", action="store_true", help="跳过尚未下载完成的音频")
     ap.add_argument("--align-only", action="store_true", help="只做对齐，若 ASR JSON 缺失则跳过")
+    ap.add_argument("--asr-only", action="store_true", help="只执行 ASR 并生成缓存，不做对齐")
     ap.add_argument("--workers", type=int, default=1, help="多进程 CPU 对齐并发数（上限 6）")
     ap.add_argument("--homophones", action="store_true", help="报告里列出同音异字")
     ap.add_argument("--drop-unread", action="store_true", help="整行对不上的不出字幕")
-    ap.add_argument("--parse-only", action="store_true", help="仅测试解析课程表与正文并打印摘要")
+    ap.add_argument("--parse-only", action="store_true", help="仅测试解析并打印摘要")
     args = ap.parse_args()
 
     md_path = args.md if args.md.is_absolute() else (Path.cwd() / args.md)
@@ -1107,21 +1365,40 @@ def main():
     if not md_path.exists():
         ap.error(f"找不到文稿：{args.md}")
 
-    wanted = parse_lessons_arg(args.lessons)
-    all_lessons = parse_md_lessons(md_path)
-    todo = [
-        item for item in all_lessons
-        if item[0] in wanted and (not args.only or args.only in item[1] or args.only in item[2] or args.only == str(item[0]))
-    ]
-    if not todo:
-        ap.error("没有匹配的课次")
+    md_text = md_path.read_text("utf-8")
+    mode = detect_mode(md_text, args.mode)
+    audio_dir = args.audio_dir or (ROOT / "subtitles" / "audio" / md_path.stem)
+    out_dir = args.out or (SRT_DIR / md_path.stem)
+    asr_dir = args.asr_dir
+    wanted = parse_lessons_arg(args.lessons) if args.lessons else None
 
-    if args.parse_only:
-        print(f"解析完成：{len(todo)} 课（文稿 {md_path}）")
-        for num, fname, title, text, notes in todo:
-            extra = f" | {'; '.join(notes)}" if notes else ""
-            print(f"  第{num:02d}课 -> {fname} ({len(text)} 字, {len(text.splitlines())} 段){extra}")
-        return
+    if mode == "continuous":
+        audios, paras = parse_continuous_md(md_text)
+        if args.parse_only:
+            total_chars = sum(len(p[2]) for p in paras)
+            print(f"解析完成 [continuous]：{len(audios)} 音频，连续正文 {len(paras)} 段 / {total_chars} 字（文稿 {md_path}）")
+            for num, fname, title in audios:
+                if wanted and num not in wanted:
+                    continue
+                if args.only and args.only not in fname and args.only not in title and args.only != str(num):
+                    continue
+                print(f"  第{num:02d}课 -> {fname} ({title})")
+            return
+    else:
+        all_lessons = parse_table_lessons(md_text) if mode == "table" else parse_inline_lessons(md_text)
+        todo = [
+            item for item in all_lessons
+            if (not wanted or item[0] in wanted)
+            and (not args.only or args.only in item[1] or args.only in item[2] or args.only == str(item[0]))
+        ]
+        if not todo:
+            ap.error("没有匹配的课次")
+        if args.parse_only:
+            print(f"解析完成 [{mode}]：{len(todo)} 课（文稿 {md_path}）")
+            for num, fname, title, text, notes in todo:
+                extra = f" | {'; '.join(notes)}" if notes else ""
+                print(f"  第{num:02d}课 -> {fname} ({len(text)} 字, {len(text.splitlines())} 段){extra}")
+            return
 
     if args.cpu_limit and args.cpu_limit > 0:
         global _threads, _job
@@ -1130,23 +1407,15 @@ def main():
         _init_worker(_threads)
         print(f"CPU 上限 {args.cpu_limit:g}%，总线程上限 {_threads}", flush=True)
 
-    out_dir = args.out or (SRT_DIR / md_path.stem)
-    asr_dir = args.asr_dir
-    workers = max(1, min(args.workers, 6))
-    if args.cpu_limit and args.cpu_limit > 0:
-        workers = min(workers, max(1, int((os.cpu_count() or 4) * args.cpu_limit / 100)))
-
-    ready_items = []
-    for num, fname, title, text, notes in todo:
-        stem = Path(fname).stem
-        audio_path = args.audio_dir / fname
-        cache = asr_dir / f"{stem}.json"
-
-        if args.align_only:
-            if not cache.exists():
-                print(f"跳过（无 ASR 缓存）{fname}", flush=True)
+    # 先确保所需音频完成 ASR
+    if mode == "continuous":
+        asr_targets = [(num, fname, title) for num, fname, title in audios]
+        for num, fname, title in asr_targets:
+            stem = Path(fname).stem
+            audio_path = audio_dir / fname
+            cache = asr_dir / f"{stem}.json"
+            if args.align_only:
                 continue
-        else:
             if not cache.exists():
                 if not audio_path.exists() or audio_path.stat().st_size == 0:
                     if args.skip_missing:
@@ -1154,15 +1423,62 @@ def main():
                         continue
                     ap.error(f"缺少音频文件：{audio_path}")
                 asr(audio_path, cache, args.device)
+        if args.asr_only:
+            print("continuous 模式 ASR 阶段完成。", flush=True)
+            return
+        missing_json = [fname for _, fname, _ in audios if not (asr_dir / f"{Path(fname).stem}.json").exists()]
+        if missing_json:
+            ap.error(f"continuous 模式需全部 {len(audios)} 课 ASR 就绪才能分段，仍缺：{', '.join(missing_json[:5])}")
+        print(f"continuous 模式：开始对 {len(audios)} 课与 {len(paras)} 段正文做单调边界切分...", flush=True)
+        all_lessons, boundaries = segment_continuous_body(audios, paras, asr_dir, args.accent)
+        out_dir.mkdir(parents=True, exist_ok=True)
+        (out_dir / "boundaries.json").write_text(json.dumps(boundaries, ensure_ascii=False, indent=2), "utf-8")
+        print(f"已写入分段边界：{out_dir / 'boundaries.json'}", flush=True)
+        todo = [
+            item for item in all_lessons
+            if (not wanted or item[0] in wanted)
+            and (not args.only or args.only in item[1] or args.only in item[2] or args.only == str(item[0]))
+        ]
+    else:
+        filtered_todo = []
+        for item in todo:
+            num, fname, title, text, notes = item
+            stem = Path(fname).stem
+            audio_path = audio_dir / fname
+            cache = asr_dir / f"{stem}.json"
+            if args.align_only:
+                if not cache.exists():
+                    print(f"跳过（无 ASR 缓存）{fname}", flush=True)
+                    continue
+            else:
+                if not cache.exists():
+                    if not audio_path.exists() or audio_path.stat().st_size == 0:
+                        if args.skip_missing:
+                            print(f"跳过（无音频）{fname}", flush=True)
+                            continue
+                        ap.error(f"缺少音频文件：{audio_path}")
+                    asr(audio_path, cache, args.device)
+            filtered_todo.append(item)
+        todo = filtered_todo
+        if args.asr_only:
+            print("ASR 阶段完成。", flush=True)
+            return
 
-        ready_items.append((
-            num, fname, title, text, notes, audio_path, out_dir, asr_dir,
+    ready_items = [
+        (
+            num, fname, title, text, notes, audio_dir / fname, out_dir, asr_dir,
             args.accent, args.homophones, args.drop_unread,
-        ))
+        )
+        for num, fname, title, text, notes in todo
+    ]
 
     if not ready_items:
         print("没有可对齐的课次。", flush=True)
         return
+
+    workers = max(1, min(args.workers, 6))
+    if args.cpu_limit and args.cpu_limit > 0:
+        workers = min(workers, max(1, int((os.cpu_count() or 4) * args.cpu_limit / 100)))
 
     def print_result(r):
         trim_msg = ""
