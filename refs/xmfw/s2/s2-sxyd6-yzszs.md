@@ -35,6 +35,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E6%B3%95%E8%BD%A8%E2%80%A2%E4%BE%9D%E6%AD%A2%E5%96%84%E7%9F%A5%E8%AF%86%E8%AE%B2%E8%AE%B0%EF%BC%88%E6%9C%AA%E5%AE%9A%E7%A8%BF%EF%BC%89.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%89%8D%E8%A1%8C%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E4%B9%8B%E6%B3%95%E8%BD%A840-%E4%BE%9D%E6%AD%A2%E5%96%84%E7%9F%A5%E8%AF%86%2003.mp3)
 
+<SectionAudio
+  id="s2-sxyd6-yzszs-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%89%8D%E8%A1%8C%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E4%B9%8B%E6%B3%95%E8%BD%A838-%E4%BE%9D%E6%AD%A2%E5%96%84%E7%9F%A5%E8%AF%86%2001.mp3"
+  title="实修引导·依止善知识 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 # 第六、依止善知识引导分二：一、建立修解脱道需依善知识之思想；二、教导修习依师之道之要点
 
 ## 一、建立修解脱道需依善知识之思想分二：（一）以理决定不依善知识则不得成就；（二）由此认识修解脱道需恭敬依止善知识
@@ -154,6 +161,13 @@ import TOCInline from '@theme/TOCInline';
 - 2.修习依师之道中：
   - （1）如何修习依师意乐？
   - （2）如何修习依师加行？
+
+<SectionAudio
+  id="s2-sxyd6-yzszs-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%89%8D%E8%A1%8C%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E4%B9%8B%E6%B3%95%E8%BD%A839-%E4%BE%9D%E6%AD%A2%E5%96%84%E7%9F%A5%E8%AF%86%2002.mp3"
+  title="实修引导·依止善知识 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 # 天理酬报法则
 
@@ -314,6 +328,13 @@ import TOCInline from '@theme/TOCInline';
 条路，那么既稳当，又可靠，又简单，又能快速到达安乐之
 
 处。这样思惟后，应当依从向导的指示，删除自由主义。思惟1分钟。
+
+<SectionAudio
+  id="s2-sxyd6-yzszs-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%89%8D%E8%A1%8C%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E4%B9%8B%E6%B3%95%E8%BD%A840-%E4%BE%9D%E6%AD%A2%E5%96%84%E7%9F%A5%E8%AF%86%2003.mp3"
+  title="实修引导·依止善知识 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 # 三殊胜实践方法
 

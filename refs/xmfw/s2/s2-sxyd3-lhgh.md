@@ -38,6 +38,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 01
 
+<SectionAudio
+  id="s2-sxyd3-lhgh-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a301.mp3"
+  title="实修引导·轮回过患 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 思维无常，知道人生在世石火电光，转眼就到了后世，因此应该把重点放在来世的前途上，这样会退掉现世心。也就是，仅有的一期暇满人身这么宝贵，专用来求取现世利益如扬空谷般，得不到任何坚实，死时才发现一切无义。看到这里就很明白，今生要为长远的后世着想，到此为止就可以退掉现世心。
 
 进一步的修心是要退来世心。要把眼光放长，看自己未来将走向何方？应当知道，在修解脱道之前，无论如何都是在轮回范畴里转。轮回又如何呢？我们要根据过往的经历了解未来的状况，鉴往知来，这才是智者的做法。也就是好好看一看自身正处在哪里，正遭受着什么，有实义可得吗？如果不换一种方式，未来将继续重复过往的命运；如果换一种方式，那将和以往完全不同。因此，这里要抉择往后的状况，要看后有的事。最终会发现，这叫“轮回”，里面充满过患。因此采取退回的态度，不再往里钻，不再落到为求取生死中的圆满而起惑造业的缘起范畴里。这时才能抽身退回，从而决定自己一生的路是求解脱，轮回不是希求处，而是要从中脱离。由此将退掉来世心，发展出求解脱心。
@@ -91,6 +98,13 @@ import TOCInline from '@theme/TOCInline';
 （3）如何由比较法认定“现在的喜乐如美梦正浓即当醒般无实义”？
 
 ## 02
+
+<SectionAudio
+  id="s2-sxyd3-lhgh-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a302.mp3"
+  title="实修引导·轮回过患 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 这里最关键要知道，我们目前处在轮回苦海中。在作总思维时，先要看到苦的状况无量无边，知道这里没有乐，然后会发生求解脱心。这跟过去的方向完全相反，原先以为这里有很多乐，想在里面求取，而透过思维认定苦性后就会彻底退出。因此，总思维的目的是发生彻底的求解脱心，这又要依靠对轮回的真相发生认识。
 
@@ -174,6 +188,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 03
 
+<SectionAudio
+  id="s2-sxyd3-lhgh-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a303.mp3"
+  title="实修引导·轮回过患 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 金刚句的另一重含摄
 
 金刚句里含摄了《亲友书》中说的六苦。在众生之处——六道中的所依身无一未取，这是数数结生过患。在这过程中与众生互做亲友、怨敌、中庸等，为亲友时作利益，为怨敌时作损害，这是亲怨不定过患。为所欲截断的头颅身肢等不可称计，仅流下的泪水合集起来具有大海之量等，这是无饱足过患。做微细含生的尸体堆积起来超过须弥山，这是数数舍身的过患。轮回中纵然高为梵王、帝释也堕入恶趣，非常孱弱地受那些大苦，这是数数高下变易过患。在轮回过程中，总是业一舍了之后独自漂泊，没有人能跟去，这是无伴过患。诸如此类，《亲友书》所说的六种过患都含摄在这段引导文里。
@@ -229,6 +250,13 @@ import TOCInline from '@theme/TOCInline';
 再思维数数舍身的过患。《法轨》里给的表示是做微小含生，舍掉的肢体堆起来超过须弥山。总之是得一个舍一个，永远没意义。想一想，那么一点点小虫的尸体，堆起来都超过须弥山，那是多少次生死！每一世生命就是在一个所依身上建立的，而这个所依身是虚假的，到最后连它都要扔掉的话，何况这一世所经营的任何轮回的事业、感情等？从中可以发现，我们总是在营造事业，最终彻底破产。我们总是在营造感情，最终彻底破产。我们总是在争取一次又一次的机会，想登上名誉、权势的顶峰等，但最后连身体都要丢在世上，何况其他？所以，轮回的事永远无意义，不要再去做这些虚假的事了。从后边际看就发现，所做的一切都没有意义。像这样一类一类去想，在这里经营任何事都是失望而归，都是一无所得。要像这样，对于轮回无意义的运动发生厌离，对于这里的所作都是白辛苦一场发生厌离，对于各种处心积虑的妄想与在虚假上建立意义的行动发生厌离。
 
 ## 04 
+
+<SectionAudio
+  id="s2-sxyd3-lhgh-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a304.mp3"
+  title="实修引导·轮回过患 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 5、数数高下变易过患
 
@@ -353,6 +381,13 @@ import TOCInline from '@theme/TOCInline';
 2、法轨中怎样引导我们总的退现世心、退来世心、发求解脱心？
 
 ## 05
+
+<SectionAudio
+  id="s2-sxyd3-lhgh-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a305.mp3"
+  title="实修引导·轮回过患 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### **第二、别思六道各别之苦分六：**
 
@@ -508,6 +543,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 06
 
+<SectionAudio
+  id="s2-sxyd3-lhgh-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a306.mp3"
+  title="实修引导·轮回过患 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **四、号叫者，被煎煮于炽熔的铁水中厉声号叫。**
 
 有情在炽热熔化的铁水里被煎煮，发出惨烈的号叫声，因此叫做“号叫地狱”。
@@ -607,6 +649,13 @@ import TOCInline from '@theme/TOCInline';
 思维其苦相，并修忏悔和大悲心。
 
 ## 07
+
+<SectionAudio
+  id="s2-sxyd3-lhgh-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a307.mp3"
+  title="实修引导·轮回过患 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **于彼近边者，即是无间地狱周围的十六增地狱。四方各有煻煨坑、尸粪泥、利刃原、剑叶林四种地狱。**
 
@@ -768,6 +817,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 08
 
+<SectionAudio
+  id="s2-sxyd3-lhgh-08"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a308.mp3"
+  title="实修引导·轮回过患 第08课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **其次思维八寒地狱者，共同而言，皆在雪山、寒冰之内。其地之相，谓仅置足之地亦不显现，而唯由风雪弥漫，寒冻其身，寄居此处。**
 
 八寒地狱分总、别两分思维。“总”是从八个地狱共同的苦相而言，又有处所和苦相两分。苦相中又有程度和范围两分。
@@ -851,6 +907,13 @@ import TOCInline from '@theme/TOCInline';
 设身处地地细致思维，并修忏悔和大悲心。
 
 ## 09
+
+<SectionAudio
+  id="s2-sxyd3-lhgh-09"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a309.mp3"
+  title="实修引导·轮回过患 第09课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **复次孤独地狱者，有山崖中受挤压，坚石中受封闭，寒冰中受冻结，沸水中受烧煮，烈火中受焚烧等苦楚，或在树中以断砍树木的近取而自身明显受后，有断身肢及支节的苦。又有杵臼、扫帚、陶罐、房门、柱子、席垫、炉灶、绳子等，常被使用时，由于想成自身，受着难忍的苦楚。以及在铁屋中白昼苦夜晚乐，及轮番互相杀戮等。**
 
@@ -966,6 +1029,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 10
 
+<SectionAudio
+  id="s2-sxyd3-lhgh-10"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a310.mp3"
+  title="实修引导·轮回过患 第10课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **第二类具内障之苦：以仅如针孔大的口，即使饮到了大海水，也在尚未入于仅细如马尾的咽喉之间，由口毒而无间干消。再者，大如地区的腹部，由仅如茅草般细的身肢无法支撑。纵然得到少许，也由口中有炽然热沙降下而在夜晚一切时分，心肺燃火而从鼻中冒出烟来，因此称此为“具有饮食障碍”。**
 
 具内障饿鬼的苦处要从根身的障碍来思维。也就是由于悭吝的猛业成熟，出现了很大的异熟障，表现为嘴像针眼一样小，喉咙像马尾毛一样细，肚子像一个大地区一样大，肢体像茅草一样细。受用饮食时，口里会出炽燃的热沙，降入体内后烧心烧肺等。像这样，先要了解根身上的障碍，之后按照一层比一层可怜的方式来思维。
@@ -1055,6 +1125,13 @@ import TOCInline from '@theme/TOCInline';
 如理思维其苦相，修持“我须勤修不生彼处的方便”之观念，并修忏悔和大悲心。
 
 ## 11
+
+<SectionAudio
+  id="s2-sxyd3-lhgh-11"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a311.mp3"
+  title="实修引导·轮回过患 第11课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### **复次旁生之苦，有散居、隐住二类。**
 
@@ -1238,6 +1315,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 12
 
+<SectionAudio
+  id="s2-sxyd3-lhgh-12"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a312.mp3"
+  title="实修引导·轮回过患 第12课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 《功德藏自释二谛车》
 
 恶趣苦与善趣苦修的连接
@@ -1386,6 +1470,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 13
 
+<SectionAudio
+  id="s2-sxyd3-lhgh-13"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a313.mp3"
+  title="实修引导·轮回过患 第13课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **坏苦者，如颂云：**
 
 **住增上生满德园，享具贪毒妙欲味，**
@@ -1423,6 +1514,13 @@ import TOCInline from '@theme/TOCInline';
 1、为什么善趣的各种乐受都是坏苦自性？结合譬喻、实例分析此理。
 
 ## 14
+
+<SectionAudio
+  id="s2-sxyd3-lhgh-14"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a314.mp3"
+  title="实修引导·轮回过患 第14课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **行苦者具周遍性者，如颂云：**
 
@@ -1544,6 +1642,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 15
 
+<SectionAudio
+  id="s2-sxyd3-lhgh-15"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a315.mp3"
+  title="实修引导·轮回过患 第15课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **复次思维人道之苦，有三大根本苦。**
 
 思维人道苦分三苦、八苦两部分，思维的要求是对于生的自性生起厌患。也就是通过思维，明确了知生的体性有大过患，由此必然生厌心，这样就遮止了生死爱或三有爱（“三有爱”，特指对安乐趣的爱，因为但凡有理智者都不会爱三恶趣），遮止以后就有了纯粹的求解脱心。以此出离心摄持，一切心行全部往出世解脱道走，所修的任何善法都成为解脱的资粮。世出世间的差别从这里区分。缘起的枢要在于欲，如果没发展出厌患欲，那无论做什么都锁定在世间缘起里，做得好也只是得善趣果报，不能脱离轮回。这就知道，目前急需发展出离心，这又要遮掉后有爱，出现对生的厌患欲。有了厌患欲，就一心求证无生，因此佛法重在证无生。
@@ -1605,6 +1710,13 @@ import TOCInline from '@theme/TOCInline';
 （3）什么是“遍行苦”？为什么叫做“遍行苦”？举例说明其体相。
 
 ## 16
+
+<SectionAudio
+  id="s2-sxyd3-lhgh-16"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a316.mp3"
+  title="实修引导·轮回过患 第16课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 生的自性
 
@@ -1684,6 +1796,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 17
 
+<SectionAudio
+  id="s2-sxyd3-lhgh-17"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a317.mp3"
+  title="实修引导·轮回过患 第17课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **之后死将会到来，彼时唯卧床榻不能起身，虽见饮食而不欲食，被临死之受所逼切故心不喜乐，丧失了勇健、骄慢的气概，错乱显现的迎宾女到来了，已到作大迁移的时候，虽然亲友围绕但无力延缓，解肢节苦一己独受，虽有无量受用也无自在携带丝毫，极难割舍也无一随行，肢体颤动而正眼白上翻之时，四大收摄，心想错乱，眼中流泪，走往另一个世界了，中阴的显现出现，那里无归无救，一切显现都恐怖，一切受用都生苦，那时，最爱惜的身体为绳所缚、为脚所踩而扔弃在不可爱的尸陀林中，虽有圆满受用也只能食香的时候到来了，而且还要从那里无自在地随业漂流的话，今后如果不念死而为了护亲伏怨、营办住宅、卧具、财物等活计和亲属等，以贪嗔痴三来虚度时间的话，罪恶极大，当如是想而思维。**
 
 还要思维，最终死会降临，生的节结束，从而认识到生是众苦之本。有生就难免死，死时的情形如何呢？这一生从十月住胎形成身体，到后来一步步经营人生，在这里付出大量心力，爱执不已，然而到死的时候整个一套都要反转过来。先前特别耽著，现在全部舍离，想留留不住，想抓抓不到，想带带不走，现行猛利的忧苦。就像鲸鱼吞嚼人，龙遇到金翅鸟一样，人在死苦面前不堪一击。
@@ -1743,6 +1862,13 @@ import TOCInline from '@theme/TOCInline';
 4、求不得苦的体相如何？为什么会有这种苦？
 
 ## 18
+
+<SectionAudio
+  id="s2-sxyd3-lhgh-18"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a318.mp3"
+  title="实修引导·轮回过患 第18课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **自从有了苦谛的近取者有漏蕴之后，色成为所依、由受了知其自性、以想迁流不断、以行熏成未来的种子、以识将其见为我所，因而成为一切苦之处、一切苦之依、一切苦之源而常时相连，故称为“轮回之苦蕴”。**
 

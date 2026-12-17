@@ -26,6 +26,13 @@ import TOCInline from '@theme/TOCInline';
 
 # 01 
 
+<SectionAudio
+  id="s2-sxyd1-xmnd-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e6%9a%87%e6%bb%a1%e5%bc%95%e5%af%bc01.mp3"
+  title="实修引导·暇满难得 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### 大圆满龙钦宁体共同前行实修引导之法轨讲记
 
 晋美朗巴尊者  造轨
@@ -165,6 +172,13 @@ import TOCInline from '@theme/TOCInline';
 （4）对于自身的闲暇，如何体认而修欢喜心？如何思维来修珍惜心？
 
 ## 02 
+
+<SectionAudio
+  id="s2-sxyd1-xmnd-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e6%9a%87%e6%bb%a1%e5%bc%95%e5%af%bc02.mp3"
+  title="实修引导·暇满难得 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **顺带也对由缘品骤然生八无暇、心品断种性八无暇，虚耗或者失坏自相续的情形，要在审细观察后揭露自身的过失，因为这样做有大意义。**
 
@@ -327,6 +341,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 03 
 
+<SectionAudio
+  id="s2-sxyd1-xmnd-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e6%9a%87%e6%bb%a1%e5%bc%95%e5%af%bc03.mp3"
+  title="实修引导·暇满难得 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### **（二）五他圆满**
 
 **五他圆满者，若不生在佛出世的明劫，尚且无正法之名，而今已遇佛出世之明劫故，大师殊胜圆满。佛虽出世，若不说法亦无利益，而今佛已次第三转法轮，故正法圆满。虽说法，若圣教隐没亦不得利益，而今圣教住世期尚未满故，时分圆满。圣教虽住世，若不趣入仍无利益，而今已入圣教之门故，自缘圆满。虽已趣入，若无顺缘善知识摄受，则不知法的真实义，而今有善知识摄受，故增上大悲圆满。此五者须观待他缘而具足故，称为“五他圆满”。**
@@ -435,6 +456,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 04 
 
+<SectionAudio
+  id="s2-sxyd1-xmnd-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e6%9a%87%e6%bb%a1%e5%bc%95%e5%af%bc04.mp3"
+  title="实修引导·暇满难得 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **此外，对于由业颠倒、信心退等，还会从暇满十八法中退减的阶段应须谨慎，此是大关键。**
 
 我们在负面应该知道，暇满人身是有为法，要特别谨慎地处理方方面面的因缘。稍不注意，比如离开善知识的摄持，很快就丧失一个满了。
@@ -522,6 +550,13 @@ import TOCInline from '@theme/TOCInline';
 3、善观察城市等中具暇满的人身宝有多少，反观自身所得暇满，数数思维其难得而策励自心珍惜暇满。
 
 ## 05
+
+<SectionAudio
+  id="s2-sxyd1-xmnd-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e6%9a%87%e6%bb%a1%e5%bc%95%e5%af%bc05.mp3"
+  title="实修引导·暇满难得 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 三、思维难得之譬喻
 

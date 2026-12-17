@@ -29,6 +29,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 01 
 
+<SectionAudio
+  id="s2-sxyd2-smwc-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e6%97%a0%e5%b8%b8%e5%bc%95%e5%af%bc01.mp3"
+  title="实修引导·寿命无常 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 按照晋美朗巴大祖师的宗轨，在外前行第二部分思维寿命无常的修法里，首先要思维外器世间的大无常相。也就是按照经教，了解到我们以为似乎恒常永固的须弥山、四大洲、天界，乃至整个铁围山所包括的上下所有境界，到坏灭时经历“七火一水”等的大灾难，最终连微尘也不剩，对此生起厌患之心。
 
 ### 三灾和三恢复
@@ -120,6 +127,13 @@ import TOCInline from '@theme/TOCInline';
 6、为什么海水是咸苦的？
 
 ## 02
+
+<SectionAudio
+  id="s2-sxyd2-smwc-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e6%97%a0%e5%b8%b8%e5%bc%95%e5%af%bc02.mp3"
+  title="实修引导·寿命无常 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 了解了火灾如何毁坏世界后，再继续了解水灾如何毁坏世界，依据佛的圣言量来认识。
 
@@ -220,6 +234,13 @@ import TOCInline from '@theme/TOCInline';
 4、叙述七佛的名号、种性、成道处、弟子数量、寿量，对此无常相应如何思维而转心？
 
 ## 03
+
+<SectionAudio
+  id="s2-sxyd2-smwc-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e6%97%a0%e5%b8%b8%e5%bc%95%e5%af%bc03.mp3"
+  title="实修引导·寿命无常 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 再从七佛缩短到释迦佛住世时的情形。根据经中具体的记载，我们选几个例子，让大家自己品味无常的那种悲怆，以及它是世上的铁律，无法扭转。这里举释迦佛的父亲、姨母以及释迦种族的无常事例，会让我们有很大触动。下面大家翻到这三个篇章，按照经文来学习。
 
@@ -365,6 +386,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 04 
 
+<SectionAudio
+  id="s2-sxyd2-smwc-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e6%97%a0%e5%b8%b8%e5%bc%95%e5%af%bc04.mp3"
+  title="实修引导·寿命无常 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### **释迦姨母大爱道泥洹记(出《佛母泥洹经》)**
 
 **王园精舍，大爱道比丘尼，即佛姨母也，将欲灭度曰：“吾不忍见世无如来、无所著、正真道、最正觉，及诸应真灭度，吾当先息灵还于本无矣。”**
@@ -457,6 +485,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 05
 
+<SectionAudio
+  id="s2-sxyd2-smwc-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e6%97%a0%e5%b8%b8%e5%bc%95%e5%af%bc05.mp3"
+  title="实修引导·寿命无常 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### **释种灭宿业缘记(出《长阿含经》)**
 
 **尔时波斯匿王新绍王位，便作是念：“我今新绍王位，先应取释种家女。”即告一臣曰：“往迦毗罗卫，至释种家持我名字，告彼释种云：‘波斯匿王问讯兴居轻利，致问无量。’又语彼释种：‘欲取释种女，设与我者抱德无已，若见违者当以力相逼。’”**
@@ -524,6 +559,13 @@ import TOCInline from '@theme/TOCInline';
 目连还是很着急，又上前对佛说：“唯愿世尊听许，我能以铁笼覆盖在迦毗罗越城上保卫释迦族。”世尊说：“目连！你能以铁笼覆盖释迦族的宿世因缘吗？”目连对佛说：“不能，世尊！”佛告诉目连：“释迦种族今天宿缘已经成熟，现在要受报应了。”
 
 ## 06
+
+<SectionAudio
+  id="s2-sxyd2-smwc-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e6%97%a0%e5%b8%b8%e5%bc%95%e5%af%bc06.mp3"
+  title="实修引导·寿命无常 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **是时流离王，往诣迦毗罗越。时诸释种复集四部之众，一由旬中，往逆流离王。**
 
@@ -638,6 +680,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 07
 
+<SectionAudio
+  id="s2-sxyd2-smwc-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e6%97%a0%e5%b8%b8%e5%bc%95%e5%af%bc07.mp3"
+  title="实修引导·寿命无常 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 二、思维寿命无常分二：（一）思维器之世间而修无常；（二）思维精华有情而修无常。
 
 承接暇满难得的实修，接着要发展念死无常的心。这里的“寿命”指具足暇满的寿命，它极其珍贵，可以用来成办解脱等。然而它却十分无常，在此世存活不久，甚至今日就可能失去，因此要念无常，尽快把心投入到修法中，摄取后世解脱成佛的大义。尤其修持《大圆满龙钦宁体》法，要即生得到成就，因此需要尽一生的时间用于修法，这就更要有迫切的无常感，才能遮止掉对现世法的一切贪著，远离八法，一心一意地精修殊胜妙法。这是思维无常的必要性。
@@ -711,6 +760,13 @@ import TOCInline from '@theme/TOCInline';
 3、对比人天而修无常的理路是什么？具体要作哪三分思维？需要产生什么观念？
 
 ## 08
+
+<SectionAudio
+  id="s2-sxyd2-smwc-08"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e6%97%a0%e5%b8%b8%e5%bc%95%e5%af%bc08.mp3"
+  title="实修引导·寿命无常 第08课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 在作了人天寿命、身心状况等的比较后，还要关注末法时代世界的现状，从而认识到自己身处其间，处处都有损害寿命的因缘。当了解到内在身心和外在世界的各种染污后，就会对这方面产生定解。
 

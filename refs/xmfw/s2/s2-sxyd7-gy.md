@@ -22,6 +22,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E4%B9%8B%E5%BF%B5%E4%BD%8F%E4%B8%80%E2%80%A2%E5%BD%92%E4%BE%9D01.pdf)
 - [讲解音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E4%B9%8B%E5%BF%B5%E4%BD%8F%E4%B8%80%E2%80%A2%E5%BD%92%E4%BE%9D01.mp3)
 
+<SectionAudio
+  id="s2-sxyd7-gy-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E4%B9%8B%E5%BF%B5%E4%BD%8F%E4%B8%80%E2%80%A2%E5%BD%92%E4%BE%9D01.mp3"
+  title="实修引导念住·归依 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **敬礼本来自然法界！**
 
 **依靠共同前行的七种修心使自相续得堪能后，即当由不共和特别两种前行开辟道路，尔后安置于自性大圆满之心髓——光明胜乘王的殊胜果位。**
@@ -169,6 +176,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E4%B9%8B%E5%BF%B5%E4%BD%8F%E4%B8%80%E2%80%A2%E5%BD%92%E4%BE%9D02.pdf)
 - [讲解音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E4%B9%8B%E5%BF%B5%E4%BD%8F%E4%B8%80%E2%80%A2%E5%BD%92%E4%BE%9D02.mp3)
+
+<SectionAudio
+  id="s2-sxyd7-gy-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E4%B9%8B%E5%BF%B5%E4%BD%8F%E4%B8%80%E2%80%A2%E5%BD%92%E4%BE%9D02.mp3"
+  title="实修引导念住·归依 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **以父母和作害魔怨为首，自他一切众生在大地上双手合掌，心作是念：从现在起乃至无上菩提，依止您、供养您，除您之外无有其他归依处、指望处。如此以猛利的渴望念诵：**
 

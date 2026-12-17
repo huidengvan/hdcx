@@ -26,6 +26,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 01
 
+<SectionAudio
+  id="s2-sxyd4-ygbx-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e4%b8%9a%e5%9b%a0%e6%9e%9c01.mp3"
+  title="实修引导·业因果 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 第四、思惟业因果　分二：一、总体思惟；二、分别思惟。
 
 ### 一、总体思惟　分二：（一）建立正见；（二）如理行持。
@@ -154,6 +161,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 02
 
+<SectionAudio
+  id="s2-sxyd4-ygbx-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e4%b8%9a%e5%9b%a0%e6%9e%9c02.mp3"
+  title="实修引导·业因果 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### C邪淫
 
 **邪淫者，具大过患分，即是做了令他者舍戒之缘。再者，自己出精，或他已有主、或已给价钱，或虽有自主权，但在白昼、或受斋戒时、或生病时、或怀孕时、或忧所逼时、或月经来时、或坐月子期间，或在有三宝所依之地行淫，或与父母及种姓所守护女，或未成熟童女，或于口或肛门等中而行，即是由境、时、分位诸门径，各个邪淫之相而领受。**
@@ -280,6 +294,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 03
 
+<SectionAudio
+  id="s2-sxyd4-ygbx-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e4%b8%9a%e5%9b%a0%e6%9e%9c03.mp3"
+  title="实修引导·业因果 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 2）圆满相
 
 **如是身语七业相者，为有见有对色故，由具足事、意乐、加行、究竟四支，其业功能便得圆满。**
@@ -394,6 +415,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 04
 
+<SectionAudio
+  id="s2-sxyd4-ygbx-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e4%b8%9a%e5%9b%a0%e6%9e%9c04.mp3"
+  title="实修引导·业因果 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ### （二）发展修善心　分二：1、总示受取十善业的道相；2、具体教示修心的要点。
 
 ### 1、总示受取十善业的道相
@@ -503,6 +531,13 @@ import TOCInline from '@theme/TOCInline';
 2、发展修善心时需引发何种心力？从道心的相和程度两分思惟。掌握后如是修习。
 
 ## 05
+
+<SectionAudio
+  id="s2-sxyd4-ygbx-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%e5%89%8d%e8%a1%8c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e4%b9%8b%e6%b3%95%e8%bd%a8%e2%80%94%e4%b8%9a%e5%9b%a0%e6%9e%9c05.mp3"
+  title="实修引导·业因果 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ### 由四支圆满身语业
 
