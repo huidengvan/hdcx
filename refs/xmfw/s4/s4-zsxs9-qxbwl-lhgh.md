@@ -30,6 +30,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 01
 
+<SectionAudio
+  id="s4-zsxs9-qxbwl-lhgh-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a3%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc01.mp3"
+  title="前行备忘录·轮回过患 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 三、思惟轮回过患　分二：一、引入；二、正明。
 
 一、引入　分三：（一）开示思惟轮回过患的必要性；（二）明示生死之间的状况；（三）按四谛方式说明本轨组织成佛法道的次第。
@@ -137,6 +144,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 02
 
+<SectionAudio
+  id="s4-zsxs9-qxbwl-lhgh-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a3%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc02.mp3"
+  title="前行备忘录·轮回过患 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 二、正明　分二：（一）总体思惟；（二）别别思惟。
 
 （一）总体思惟　分二：1、六相思惟；2、利根者可达修量。
@@ -222,6 +236,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 03
 
+<SectionAudio
+  id="s4-zsxs9-qxbwl-lhgh-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a3%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc03.mp3"
+  title="前行备忘录·轮回过患 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 要吃苦修的原因
 
 **因为世间人乃是先以乐开始、后以苦告终，而修法人则是先以苦开始、后以乐告终故。**
@@ -303,6 +324,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 04
 
+<SectionAudio
+  id="s4-zsxs9-qxbwl-lhgh-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a3%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc04.mp3"
+  title="前行备忘录·轮回过患 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 4）需要设身处地思惟
 
 **思惟诸差别苦相之时，不是向外对某个人被割截的苦状如看戏那样子，而是要像自己真实受生在彼彼处后，真切受苦那样一种来思惟。**
@@ -341,6 +369,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 05
+
+<SectionAudio
+  id="s4-zsxs9-qxbwl-lhgh-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a3%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc05.mp3"
+  title="前行备忘录·轮回过患 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 （2）忏悔立誓
 
@@ -439,6 +474,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 06
 
+<SectionAudio
+  id="s4-zsxs9-qxbwl-lhgh-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a3%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc06.mp3"
+  title="前行备忘录·轮回过患 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 人苦的修法
 
 总的人类有不可思议的处所、苦相等的差别，对此要按照《处胎经》《入胎经》等来了解。比如，一个大千世界有十亿个小世界，每个世界有东南西北四洲，其中的南洲像我们地球又有很多国家，一个国家比如中国又有很多省、市、县、乡等等，人就受生在这里面的一个家庭里，生下来就处在这样的国土中，这是处所。从生到死之间，先是有住胎、出胎的苦，小时候有各种成长的苦，然后读书、工作、成家，在这个过程中有种种世间的追求、得失、爱恨情仇、身心劳累、疾病、战争等等，都摄在总的三根本苦以及支分的八大苦当中。就像这样，有不可思议那么多的差别。在修习人类的苦时，需要数数地观阅《处胎经》《入胎经》，以及《法轨》《言教》中宣说八苦的部分，如果时间充裕还可以看各种相关书籍。
@@ -500,6 +542,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 07
 
+<SectionAudio
+  id="s4-zsxs9-qxbwl-lhgh-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a3%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc07.mp3"
+  title="前行备忘录·轮回过患 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 天苦的修法
 
 一、欲天苦的修法
@@ -546,6 +595,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 08
+
+<SectionAudio
+  id="s4-zsxs9-qxbwl-lhgh-08"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e8%bd%ae%e5%9b%9e%e8%bf%87%e6%82%a3%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc08.mp3"
+  title="前行备忘录·轮回过患 第08课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 六道苦的总修法
 

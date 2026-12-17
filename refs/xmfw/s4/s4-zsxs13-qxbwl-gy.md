@@ -24,6 +24,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本Pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95056%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC01.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95056%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC01.mp3)
 
+<SectionAudio
+  id="s4-zsxs13-qxbwl-gy-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95056%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC01.mp3"
+  title="前行备忘录·归依 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 前面讲了由信心开启归依之门的道理。《普贤上师言教》 中接下来的内容，在《前行备忘录》里面有很细致的解释。 为了方便大家理解《言教》的法义，所以先讲一下《前行备忘录》中归依的相关内容。
 
 第二、不共内前行是四摄法中之利行。分六部分：第一、 一切道之基石--归依之引导。
@@ -182,6 +189,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本Pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95057%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC02.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95057%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC02.mp3)
 
+<SectionAudio
+  id="s4-zsxs13-qxbwl-gy-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95057%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC02.mp3"
+  title="前行备忘录·归依 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 第三、上士归依。意乐差别，并非为了自身利益，纯粹为利他获得佛果位而起归依意乐，即是加行发心殊胜。时差别，从今日起乃至未获得菩提藏期间而行归依。若问：得菩提时是否还需要归依呢？答曰：彼时自身具足十力无碍的力量，由十自在而证得大自在，故自身已远离一切怖畏，又具有救护他者的能力，因而彼时无需归依。
 
 上士归依意乐的特点是完全去掉自利的心，专一起利他的心，为了利益法界无量母亲，让他们全部获得佛果位，为此归投依靠三宝来完成此愿望。像这样，为了完成最高的目的而起归依的心，实际就是归依法行的加行发心殊胜。这就超出了下士和中士，不是只为自求人天福报，也不是只为自求解脱生死，而是纯粹为了利益法界所有的母亲，要把他们安置于佛果位，以这样的发心祈求三宝作助缘，依止三宝来实现此目的，这就是上士意乐超胜的地方。
@@ -308,7 +322,14 @@ import TOCInline from '@theme/TOCInline';
 ## 前行备忘录058•归依实修引导03
 
 - [法本Pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95058%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC03.pdf)
-- [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95058%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC03.pdf)
+- [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95058%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC03.mp3)
+
+<SectionAudio
+  id="s4-zsxs13-qxbwl-gy-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95058%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC03.mp3"
+  title="前行备忘录·归依 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 时差别，依照法相因乘，乃至未住于外菩提藏菩提树下及未现前内菩提藏觉性如来藏期间；依照密咒果乘，乃至未觉醒虚空佛轮期间，当常行归依。
 
@@ -455,6 +476,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本Pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95059%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC04.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95059%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC04.mp3)
 
+<SectionAudio
+  id="s4-zsxs13-qxbwl-gy-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95059%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC04.mp3"
+  title="前行备忘录·归依 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ## （二）差别分三：1.所依身；2.能依智；3.所作事业。
 
 前面讲到了佛的本体是满分断证，也就是通常说的佛的涵义"如睡梦醒、如莲花开"，这表示断证到了究竟。"如睡梦醒"，就是彻底从无明睡眠中醒来了，一点点错乱也没有了，表示断德圆满；"如莲花开"，表示证德圆满，对一切所知彻底悉知悉见，这就是佛的体性。但他的具体内涵如何呢？好比一个人，他有他的所依身，身上有个能依的心，有他所行的事业。那么我们看，从一个人发展成了佛，这样到了佛宝的地位的时候，他的所依身到底是什么？他的具体内涵是什么？究竟推到极致是怎样一个身呢？其次他的心，前面说了他已经断证达到究竟，那是怎样的一种智慧呢？这样就要明白所依身和能依智的内涵，要对佛宝有一个具体的身智的了解。再者，具有这样的身智，他所行的事业又如何呢？ 像这样，要从佛的身、智、事业这三个方面认识佛宝具体的内涵。
@@ -579,6 +607,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本Pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95060%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC05.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95060%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC05.mp3)
+
+<SectionAudio
+  id="s4-zsxs13-qxbwl-gy-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95060%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC05.mp3"
+  title="前行备忘录·归依 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 不净所化众生分上，由圆满受用身的本愿力与所化众生白法增上的福德力，而显现最胜佛界变化身。这又可分为四类：最胜变化身、受生变化身、工巧变化身、种种变化身。
 
@@ -727,6 +762,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本Pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95061%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC06.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95061%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC06.mp3)
+
+<SectionAudio
+  id="s4-zsxs13-qxbwl-gy-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95061%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC06.mp3"
+  title="前行备忘录·归依 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ## （三）佛宝功德
 
@@ -939,6 +981,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本Pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95062%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC07.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95062%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC07.mp3)
+
+<SectionAudio
+  id="s4-zsxs13-qxbwl-gy-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95062%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC07.mp3"
+  title="前行备忘录·归依 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 前面从本体、差别、功德三个方面认识了佛宝的内涵， 这里再进一步讲一下密教上师佛归于佛宝的涵义。
 
@@ -1248,6 +1297,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本Pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95063%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC08.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95063%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC08.mp3)
 
+<SectionAudio
+  id="s4-zsxs13-qxbwl-gy-08"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95063%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC08.mp3"
+  title="前行备忘录·归依 第08课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ## 以法为道
 
 以上通过五道十地、三十七菩提分法指示了正法的本体，实际就是道灭二谛。从纵向来看，它是一条光明的大道。 从因地资粮道开始，经过五道，完成了一切道分，达到佛地， 这就是道灭二谛的内涵。往昔的诸佛菩萨、祖师大德、圣贤们走的全都是这样的菩提大道。
@@ -1469,6 +1525,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本Pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95064%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC09.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95064%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC09.mp3)
+
+<SectionAudio
+  id="s4-zsxs13-qxbwl-gy-09"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95064%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC09.mp3"
+  title="前行备忘录·归依 第09课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 庚三、僧宝内涵分三：一、本体；二、差别；三、功德
 
@@ -1704,6 +1767,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本Pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95065%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC10.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95065%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC10.mp3)
 
+<SectionAudio
+  id="s4-zsxs13-qxbwl-gy-10"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95065%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC10.mp3"
+  title="前行备忘录·归依 第10课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 子二、内三续持明内僧分三：一、玛哈瑜伽持明内僧； 二、阿努瑜伽持明内僧；三、阿底瑜伽持明内僧
 
 丑一、玛哈瑜伽持明内僧分三：一、能成熟之灌顶方面；二、能解脱之教授方面；三、随法修持之持明内僧
@@ -1922,6 +1992,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本Pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95066%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC11.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95066%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC11.mp3)
 
+<SectionAudio
+  id="s4-zsxs13-qxbwl-gy-11"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95066%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC11.mp3"
+  title="前行备忘录·归依 第11课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 丑二、阿努瑜伽持明内僧分三：一、能成熟之灌顶方面；二、能解脱之教授方面；三、随法修持之持明内僧寅一、能成熟之灌顶方面
 
 阿努瑜伽能成熟的灌顶，包括外灌顶十相续河流、内灌顶十一大种河流、修灌顶十三名称河流、密灌顶二圆满河流。 获得如此三十六种根本的殊胜灌顶之后，以自道的清净三昧耶防护相续。
@@ -2121,6 +2198,13 @@ import TOCInline from '@theme/TOCInline';
 - [法本Pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95067%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC12.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95067%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC12.mp3)
 
+<SectionAudio
+  id="s4-zsxs13-qxbwl-gy-12"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95067%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC12.mp3"
+  title="前行备忘录·归依 第12课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 己五、不共内归依境三根本归于三宝不共内层归依境三根本与三宝具体的情形：
 
 依照显教之规，承许佛为殊胜变化身，依照密教之规， 承许佛为圆满受用身。又有认为上师是僧，信奉的本尊、有缘的本尊二者为佛。还有一种观点说，上师为佛，本尊为法宝，其他传承祖师为持明内僧。
@@ -2274,6 +2358,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本Pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95068%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC13.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95068%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC13.mp3)
+
+<SectionAudio
+  id="s4-zsxs13-qxbwl-gy-13"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95068%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC13.mp3"
+  title="前行备忘录·归依 第13课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 ## 庚三、归依心
 
@@ -2450,6 +2541,13 @@ import TOCInline from '@theme/TOCInline';
 
 - [法本Pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95069%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC14.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95069%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC14.mp3)
+
+<SectionAudio
+  id="s4-zsxs13-qxbwl-gy-14"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95%E2%80%A2%E5%BD%92%E4%BE%9D/%E5%89%8D%E8%A1%8C%E5%A4%87%E5%BF%98%E5%BD%95069%E2%80%A2%E5%BD%92%E4%BE%9D%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC14.mp3"
+  title="前行备忘录·归依 第14课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 戊三、一生彻底心连三宝分二：一、苦时信心缘念三宝大悲；二、乐时信心缘念三宝大悲
 

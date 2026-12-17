@@ -33,6 +33,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 01
 
+<SectionAudio
+  id="s4-zsxs10-qxbwl-ygbx-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e4%b8%9a%e5%9b%a0%e6%9e%9c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc01.mp3"
+  title="前行备忘录·业因果 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 第四、依照集当断一句开示业因果之修法　分二：一、法王缘起正印；二、业因果修法
 
 甲一、法王缘起正印　分三：一、略说法印；二、广示深广法义；三、结成
@@ -157,6 +164,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 02
+
+<SectionAudio
+  id="s4-zsxs10-qxbwl-ygbx-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e4%b8%9a%e5%9b%a0%e6%9e%9c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc02.mp3"
+  title="前行备忘录·业因果 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 庚二、非因论
 
@@ -339,6 +353,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 03
 
+<SectionAudio
+  id="s4-zsxs10-qxbwl-ygbx-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e4%b8%9a%e5%9b%a0%e6%9e%9c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc03.mp3"
+  title="前行备忘录·业因果 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 己二、佛遍知因果律　分二：一、遍知之理；二、遍知分类
 
 庚一、遍知之理
@@ -445,6 +466,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 04
+
+<SectionAudio
+  id="s4-zsxs10-qxbwl-ygbx-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e4%b8%9a%e5%9b%a0%e6%9e%9c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc04.mp3"
+  title="前行备忘录·业因果 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 戊二、中士上士灭因之道　分二：一、中士有余之道；二、上士无余之道
 
@@ -610,6 +638,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 05
 
+<SectionAudio
+  id="s4-zsxs10-qxbwl-ygbx-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e4%b8%9a%e5%9b%a0%e6%9e%9c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc05.mp3"
+  title="前行备忘录·业因果 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 甲二、业因果修法　分三：一、观察应断恶业；二、观察应修善业；三、观察一切业之自性
 
 乙一、观察应断恶业　分二：一、观察业差别；二、观察果差别
@@ -748,6 +783,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 06
+
+<SectionAudio
+  id="s4-zsxs10-qxbwl-ygbx-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e4%b8%9a%e5%9b%a0%e6%9e%9c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc06.mp3"
+  title="前行备忘录·业因果 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 乙三、观察一切业之自性　分三：一、观察业感缘起四大法则；二、观察业感缘起种种差别之理；三、观察空性缘起之理
 
@@ -923,6 +965,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 07
+
+<SectionAudio
+  id="s4-zsxs10-qxbwl-ygbx-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e4%b8%9a%e5%9b%a0%e6%9e%9c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc07.mp3"
+  title="前行备忘录·业因果 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 丁四、感果先后之理
 
@@ -1102,6 +1151,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 08
+
+<SectionAudio
+  id="s4-zsxs10-qxbwl-ygbx-08"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e4%b8%9a%e5%9b%a0%e6%9e%9c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc08.mp3"
+  title="前行备忘录·业因果 第08课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 丁二、因果诸法悉皆空性　分三：一、略说；二、广说；三、结说
 
@@ -1306,6 +1362,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 09
 
+<SectionAudio
+  id="s4-zsxs10-qxbwl-ygbx-09"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e4%b8%9a%e5%9b%a0%e6%9e%9c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc09.mp3"
+  title="前行备忘录·业因果 第09课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 丁三、观察积业者　分二：一、赖耶缘起；二、真如缘起
 
 大小乘的佛法都说诸法从缘生，没有缘就没有法，对于这缘起的解释，有深浅、详略很多的层次。
@@ -1398,6 +1461,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 10
+
+<SectionAudio
+  id="s4-zsxs10-qxbwl-ygbx-10"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e4%b8%9a%e5%9b%a0%e6%9e%9c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc10.mp3"
+  title="前行备忘录·业因果 第10课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 丁四、由空性缘起正见趣入双运之道　分二：一、显示双运之道；二、初学者修心轨则
 
@@ -1509,6 +1579,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 11
+
+<SectionAudio
+  id="s4-zsxs10-qxbwl-ygbx-11"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e4%b8%9a%e5%9b%a0%e6%9e%9c%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc11.mp3"
+  title="前行备忘录·业因果 第11课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 戊二、初学者修心轨则　分二：一、应当取舍善恶；二、取舍的轨则
 
