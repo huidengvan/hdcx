@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
-sidebar_label: 2-前行备忘录.三殊胜实修引导
+sidebar_label: 2-前行备忘录.01三殊胜实修引导
 ---
 
-# 系列四.祖师心髓2-前行备忘录.三殊胜实修引导
+# 系列四.祖师心髓2-前行备忘录.01三殊胜实修引导
 
 
 import TOCInline from '@theme/TOCInline';

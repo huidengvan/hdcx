@@ -1,9 +1,9 @@
 ---
 sidebar_position: 3
-sidebar_label: 3-前行备忘录.闻法行为
+sidebar_label: 3-前行备忘录.02闻法行为
 ---
 
-# 系列四.祖师心髓3-前行备忘录.闻法行为
+# 系列四.祖师心髓3-前行备忘录.02闻法行为
 
 
 import TOCInline from '@theme/TOCInline';

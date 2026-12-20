@@ -1,9 +1,9 @@
 ---
 sidebar_position: 10
-sidebar_label: 10-前行备忘录.业果不虚
+sidebar_label: 10-前行备忘录.06业果不虚
 ---
 
-# 系列四.祖师心髓10-前行备忘录.业果不虚
+# 系列四.祖师心髓10-前行备忘录.06业果不虚
 
 
 import TOCInline from '@theme/TOCInline';
