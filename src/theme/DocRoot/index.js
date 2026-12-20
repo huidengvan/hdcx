@@ -6,13 +6,26 @@ import useLocalStorageState from 'use-local-storage-state';
 import ReaderToolbar from '../../components/ReaderToolbar';
 import LineJump, { findLine, highlightLine, LINE_PAGE_GAP } from '../../components/LineJump';
 
+const DEFAULT_ARTICLE_COL_CLASS =
+  'col docItemCol_node_modules-@docusaurus-theme-classic-lib-theme-DocItem-Layout-styles-module';
+
+// 支持 ?wide、?wide=1、?wide=true；显式 ?wide=0 / false / no / off 时不启用
+const isWideParam = (search) => {
+  const v = new URLSearchParams(search).get('wide');
+  return v !== null && !/^(0|false|no|off)$/i.test(v);
+};
+
 export default function DocRootWrapper(props) {
   const location = useLocation();
 
   const [fontSize, setFontSize] = useLocalStorageState('readerFontSize', { defaultValue: 16 });
+  const fontSizeRef = useRef(fontSize);
+  fontSizeRef.current = fontSize;
   const [isWidescreen, setIsWidescreen] = useState(false);
   const isWidescreenRef = useRef(isWidescreen);
   isWidescreenRef.current = isWidescreen;
+  const articleColClassRef = useRef('');
+  const appliedWideKeyRef = useRef('');
 
   // 获取视口内当前正在阅读的段落及距离视口顶部的偏移
   const getVisibleParagraph = useCallback(() => {
@@ -117,52 +130,100 @@ export default function DocRootWrapper(props) {
     return best;
   }, []);
 
+  // 进入宽屏模式（preserveScroll 为 true 时用于 URL 参数自动进入，不抢占锚点/高亮滚动）
+  const enterWidescreen = useCallback((options = {}) => {
+    const { preserveScroll = false } = options;
+    const articleCol = document.querySelector('article')?.parentElement?.parentElement;
+    if (!articleCol) return false;
+    const tocNode = document.querySelector('.theme-doc-toc-desktop');
+
+    const visibleInfo = preserveScroll ? null : getVisibleParagraph();
+    const targetEl = visibleInfo?.el;
+    const initialTop = visibleInfo?.top || 75;
+
+    if (articleCol.className) {
+      articleColClassRef.current = articleCol.className;
+    }
+    if (tocNode) tocNode.style.display = 'none';
+    articleCol.className = '';
+    articleCol.style.fontSize = '';
+    setIsWidescreen(true);
+
+    // 备份当前字号，并将宽屏基准字号设为 24px（若原本已大于24px则保持），后续点击 A+ 可在其基础上继续递增
+    try {
+      const currentSize = fontSizeRef.current;
+      sessionStorage.setItem('preWidescreenFontSize', String(currentSize));
+      const enlargedSize = Math.max(currentSize, 24);
+      setFontSize(enlargedSize);
+      const article = document.querySelector('article');
+      if (article) article.style.fontSize = `${enlargedSize}px`;
+      window.dispatchEvent(new CustomEvent('reader-fontsize-change', { detail: { size: enlargedSize } }));
+    } catch (e) {}
+
+    // 侧栏未折叠时才点击折叠按钮，避免重复触发反而展开
+    const isSidebarHidden = Boolean(document.querySelector('[class*="docSidebarContainerHidden"]'));
+    if (!isSidebarHidden) {
+      const sidebarButton = document.querySelector('[class*="collapseSidebarButton"]');
+      sidebarButton?.click();
+    }
+
+    if (!preserveScroll) {
+      const restoreScroll = () => {
+        if (targetEl && targetEl.isConnected) {
+          const rect = targetEl.getBoundingClientRect();
+          const idealTop = Math.max(65, Math.min(initialTop, 120));
+          const diff = rect.top - idealTop;
+          if (Math.abs(diff) > 2) {
+            window.scrollBy(0, diff);
+          }
+        }
+      };
+
+      requestAnimationFrame(restoreScroll);
+      setTimeout(restoreScroll, 60);
+      setTimeout(restoreScroll, 160);
+      setTimeout(() => {
+        restoreScroll();
+        if (targetEl) {
+          highlightParagraph(targetEl, 2000);
+        }
+      }, 280);
+    }
+    return true;
+  }, [setFontSize, getVisibleParagraph]);
+
   // 宽屏模式切换处理：精确定位当前段落，避免跳跃；字号在宽屏模式下无缝累加
   const handleWidescreen = useCallback(() => {
     const articleCol = document.querySelector('article')?.parentElement?.parentElement;
     if (!articleCol) return;
     const tocNode = document.querySelector('.theme-doc-toc-desktop');
 
+    const enteringWidescreen = articleCol.className !== '';
+    if (enteringWidescreen) {
+      enterWidescreen({ preserveScroll: false });
+      return;
+    }
+
     // 1. 记录切换前正在阅读的段落位置
     const visibleInfo = getVisibleParagraph();
     const targetEl = visibleInfo?.el;
     const initialTop = visibleInfo?.top || 75;
 
-    const enteringWidescreen = articleCol.className !== '';
+    // 退出宽屏模式
+    if (tocNode) tocNode.style.display = '';
+    articleCol.className = articleColClassRef.current || DEFAULT_ARTICLE_COL_CLASS;
+    articleCol.style.fontSize = '';
+    setIsWidescreen(false);
 
-    if (!enteringWidescreen) {
-      // 退出宽屏模式
-      if (tocNode) tocNode.style.display = '';
-      articleCol.className = 'col docItemCol_node_modules-@docusaurus-theme-classic-lib-theme-DocItem-Layout-styles-module';
-      articleCol.style.fontSize = '';
-      setIsWidescreen(false);
-
-      // 恢复进入宽屏前的字号
-      try {
-        const preSizeStr = sessionStorage.getItem('preWidescreenFontSize');
-        const preSize = preSizeStr ? parseInt(preSizeStr, 10) : 16;
-        setFontSize(preSize);
-        const article = document.querySelector('article');
-        if (article) article.style.fontSize = `${preSize}px`;
-        window.dispatchEvent(new CustomEvent('reader-fontsize-change', { detail: { size: preSize } }));
-      } catch (e) {}
-    } else {
-      // 进入宽屏模式
-      if (tocNode) tocNode.style.display = 'none';
-      articleCol.className = '';
-      articleCol.style.fontSize = '';
-      setIsWidescreen(true);
-
-      // 备份当前字号，并将宽屏基准字号设为 24px（若原本已大于24px则保持），后续点击 A+ 可在其基础上继续递增
-      try {
-        sessionStorage.setItem('preWidescreenFontSize', String(fontSize));
-        const enlargedSize = Math.max(fontSize, 24);
-        setFontSize(enlargedSize);
-        const article = document.querySelector('article');
-        if (article) article.style.fontSize = `${enlargedSize}px`;
-        window.dispatchEvent(new CustomEvent('reader-fontsize-change', { detail: { size: enlargedSize } }));
-      } catch (e) {}
-    }
+    // 恢复进入宽屏前的字号
+    try {
+      const preSizeStr = sessionStorage.getItem('preWidescreenFontSize');
+      const preSize = preSizeStr ? parseInt(preSizeStr, 10) : 16;
+      setFontSize(preSize);
+      const article = document.querySelector('article');
+      if (article) article.style.fontSize = `${preSize}px`;
+      window.dispatchEvent(new CustomEvent('reader-fontsize-change', { detail: { size: preSize } }));
+    } catch (e) {}
 
     const sidebarButton = document.querySelector('[class*="collapseSidebarButton"]');
     sidebarButton?.click();
@@ -188,7 +249,7 @@ export default function DocRootWrapper(props) {
         highlightParagraph(targetEl, 2000);
       }
     }, 280);
-  }, [fontSize, setFontSize, getVisibleParagraph]);
+  }, [enterWidescreen, setFontSize, getVisibleParagraph]);
 
 
   // 键盘左右方向键翻页：精准翻到下一段或上一段并高亮提示
@@ -301,6 +362,28 @@ export default function DocRootWrapper(props) {
       highlightParagraphRange(Number(range[1]), Number(range[2]));
     }
   }, [location.hash, location.pathname, location.search]);
+
+  // 地址栏带 ?wide / ?wide=1 / ?wide=true 时自动启用宽屏阅读（同一路由只触发一次，手动退出后不强制切回）
+  useEffect(() => {
+    const key = `${location.pathname}${location.search}`;
+    if (!isWideParam(location.search)) {
+      appliedWideKeyRef.current = '';
+      return undefined;
+    }
+    if (appliedWideKeyRef.current === key) return undefined;
+
+    if (enterWidescreen({ preserveScroll: true })) {
+      appliedWideKeyRef.current = key;
+      return undefined;
+    }
+    // 路由切换首帧正文可能尚未挂载，延后一帧重试
+    const raf = requestAnimationFrame(() => {
+      if (enterWidescreen({ preserveScroll: true })) {
+        appliedWideKeyRef.current = key;
+      }
+    });
+    return () => cancelAnimationFrame(raf);
+  }, [location.pathname, location.search, enterWidescreen]);
 
   useEffect(() => {
     const handleHashChange = () => {

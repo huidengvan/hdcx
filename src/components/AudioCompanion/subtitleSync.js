@@ -12,6 +12,8 @@ const SKIP_SELECTOR = 'a[data-footnote-ref], [data-footnotes], .hash-link, scrip
 
 export function srtUrlFor(src) {
   const dec = decodeURI(src);
+  // 慧灯禅修课目录为课程音频，同目录 .srt 是视频口语字幕，与法本文稿不对应，无需同步
+  if (/\/(?:jmy|禅修班)\/慧灯禅修课\//.test(dec)) return null;
   const m = /《慧灯之光》系列\/《慧灯之光》(\d+)\/([^/?#]+)\.[^./?#]+/.exec(dec);
   if (m) return `https://s3.ap-northeast-1.wasabisys.com/hdcx/hdv/docs/慧灯之光有声书1-10册字幕/${m[1].padStart(2, '0')}/${encodeURIComponent(m[2])}.srt`;
   return src.replace(/(\.[^./?#]*)?([?#].*)?$/, '.srt$2');
@@ -37,7 +39,9 @@ const subtitleCache = new Map();
 
 // 依次走各条线路；404 说明确实没有字幕，不用再试，其他失败才换线路
 async function fetchSrt(src) {
-  for (const { url } of mediaSources(srtUrlFor(src))) {
+  const srtUrl = srtUrlFor(src);
+  if (!srtUrl) return '';
+  for (const { url } of mediaSources(srtUrl)) {
     try {
       const res = await fetch(url);
       if (res.ok) return await res.text();
