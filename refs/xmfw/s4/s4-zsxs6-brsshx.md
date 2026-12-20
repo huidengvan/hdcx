@@ -31,6 +31,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 01
 
+<SectionAudio
+  id="s4-zsxs6-brsshx-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e8%88%ac%e8%8b%a5%e6%91%84%e9%a2%82%e5%9b%9e%e5%90%91%e5%a4%a7%e4%b9%89%e3%80%8b%e7%ac%ac1%e8%ae%b2.mp3"
+  title="般若摄颂回向大义 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 第四、令彼般若之自性在相续中生起分二：一、后得中作业；二、定中修持。
 
 一、后得中作业分三：（一）增福之因------随喜；（二）不失坏福之因------回向；（三）辗转增上之因------胜解。
@@ -89,6 +96,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 02
+
+<SectionAudio
+  id="s4-zsxs6-brsshx-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e8%88%ac%e8%8b%a5%e6%91%84%e9%a2%82%e5%9b%9e%e5%90%91%e5%a4%a7%e4%b9%89%e3%80%8b%e7%ac%ac2%e8%ae%b2.mp3"
+  title="般若摄颂回向大义 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 增福的因是随喜。首先必须了解菩萨随喜的殊胜利益，如果不了解、不比较，会感觉不怎么殊胜；一了解、一比较，就觉得太殊胜了。怎么来了解呢？透过譬喻转到意义，之后以理来证成。
 
@@ -186,6 +200,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 03
+
+<SectionAudio
+  id="s4-zsxs6-brsshx-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e8%88%ac%e8%8b%a5%e6%91%84%e9%a2%82%e5%9b%9e%e5%90%91%e5%a4%a7%e4%b9%89%e3%80%8b%e7%ac%ac3%e8%ae%b2.mp3"
+  title="般若摄颂回向大义 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 （二）不失坏福之因------回向分二：1、正说回向；2、如是回向之胜利。
 
@@ -290,6 +311,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 04
 
+<SectionAudio
+  id="s4-zsxs6-brsshx-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e8%88%ac%e8%8b%a5%e6%91%84%e9%a2%82%e5%9b%9e%e5%90%91%e5%a4%a7%e4%b9%89%e3%80%8b%e7%ac%ac4%e8%ae%b2.mp3"
+  title="般若摄颂回向大义 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 谈谈随喜的修法
 
 所谓随喜，就是对于别人的善根，在听到、见到、心里忆念时，没有不欢喜、想跟别人比较的嫉妒心，对于佛、菩萨、声闻、缘觉以及六道凡夫的善根都修欢喜心。随喜会得到相应的善根，由于它是很清净的一分善，将会以不失、不减的方式而获得，所以它是大善巧。随喜了别人的善，就像进入到了香场，香自然熏在身上一样。《摄颂》里也说，三千大千世界须弥山，还可以一两一两地称完而算得出量，随喜的大善根却不可量。
@@ -379,6 +407,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 05
 
+<SectionAudio
+  id="s4-zsxs6-brsshx-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e8%88%ac%e8%8b%a5%e6%91%84%e9%a2%82%e5%9b%9e%e5%90%91%e5%a4%a7%e4%b9%89%e3%80%8b%e7%ac%ac5%e8%ae%b2.mp3"
+  title="般若摄颂回向大义 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 有人疑惑：譬如一个大城市灯火通明，到了极度的程度，感觉比太阳光要亮，怎么说不及太阳发一次光的亿万分之一呢？
 
 这是一种错觉。比较时应把城市里所有光的积聚，放在太阳那个点上去看。一个城市放在太阳中是很小的一个点，太阳是庞大的星球。城市里无数电灯等的光体作为一个和合体，放在太阳那个点上看，只是一点点光，而且照射范围是很小的一圈，此外全是黑的。太阳在那个点上一时发光，炽盛明亮，而且普照到天下的范围。
@@ -449,6 +484,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 06
+
+<SectionAudio
+  id="s4-zsxs6-brsshx-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e8%88%ac%e8%8b%a5%e6%91%84%e9%a2%82%e5%9b%9e%e5%90%91%e5%a4%a7%e4%b9%89%e3%80%8b%e7%ac%ac6%e8%ae%b2.mp3"
+  title="般若摄颂回向大义 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 随佛回向
 
@@ -556,6 +598,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 07
+
+<SectionAudio
+  id="s4-zsxs6-brsshx-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e8%88%ac%e8%8b%a5%e6%91%84%e9%a2%82%e5%9b%9e%e5%90%91%e5%a4%a7%e4%b9%89%e3%80%8b%e7%ac%ac7%e8%ae%b2.mp3"
+  title="般若摄颂回向大义 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 2、如是回向之胜利分二：（1）正说胜利；（2）以喻广说。
 
@@ -676,6 +725,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 08
 
+<SectionAudio
+  id="s4-zsxs6-brsshx-08"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e8%88%ac%e8%8b%a5%e6%91%84%e9%a2%82%e5%9b%9e%e5%90%91%e5%a4%a7%e4%b9%89%e3%80%8b%e7%ac%ac8%e8%ae%b2.mp3"
+  title="般若摄颂回向大义 第08课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 前面几个地方还要补充解释。
 
 **譬如无眼的盲人没有导行的导盲者，纵然俱胝那由他数集聚一起，面前的道路也不见不知，怎能成立入彼道后得入城廓呢？即纯属非处。如是，没有此眼目般的般若度的话，布施等前五度如盲，就其自分而言，没有向导般的般若摄持，无助伴故不知圣道，是故以彼不能证达圆满菩提城中。**
@@ -775,6 +831,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 09
+
+<SectionAudio
+  id="s4-zsxs6-brsshx-09"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e8%88%ac%e8%8b%a5%e6%91%84%e9%a2%82%e5%9b%9e%e5%90%91%e5%a4%a7%e4%b9%89%e3%80%8b%e7%ac%ac9%e8%ae%b2.mp3"
+  title="般若摄颂回向大义 第09课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 2）获得清净波罗蜜多妙道之理分二：①由虚空之喻表诠无缘而入般若度数；②若离无缘则道不净之理。
 

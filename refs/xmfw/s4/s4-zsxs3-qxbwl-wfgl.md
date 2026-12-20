@@ -30,6 +30,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 01
 
+<SectionAudio
+  id="s4-zsxs3-qxbwl-wfgl-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e9%97%bb%e6%b3%95%e8%a1%8c%e4%b8%ba%e3%80%8b%e7%ac%ac1%e8%ae%b2.mp3"
+  title="前行备忘录·闻法行为 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 二者行为分二：（一）如毒应断之行为；（二）如药应取之行为。
 
 如毒应断之行为分三：1、器之三过；2、六垢；3、五不取。
@@ -157,6 +164,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 02
 
+<SectionAudio
+  id="s4-zsxs3-qxbwl-wfgl-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e9%97%bb%e6%b3%95%e8%a1%8c%e4%b8%ba%e3%80%8b%e7%ac%ac2%e8%ae%b2.mp3"
+  title="前行备忘录·闻法行为 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 2、六垢者，即慢等。
 
 行为上还要远离闻法的六种垢染。垢染是指它一起来心就不清净。我们的心像一面明镜，清净时能反应法义、领纳法义，心一旦动荡、染著，或者有各种烦恼情绪，就没办法受取到法，所以它也是心上像毒素一样的状况。这里又有骄慢、无信心、无励力求、外散、内收、疲厌等各种闻垢。
@@ -255,6 +269,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 03
 
+<SectionAudio
+  id="s4-zsxs3-qxbwl-wfgl-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e9%97%bb%e6%b3%95%e8%a1%8c%e4%b8%ba%e3%80%8b%e7%ac%ac3%e8%ae%b2.mp3"
+  title="前行备忘录·闻法行为 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **无信者，指对于法及法师不起正信。其对治为：对法与法师尤其需要无欺而生正信。**
 
 无信就是对法和法师不起信心。你要是不相信法，不相信法师，那就没用了。人和人之间重要的是信任，人和法之间也是信任最重要。你能信这个法有利益，它是安乐之道，你就会开始去行它，你能信师父的话是真实的、有利益，你就会照着去做；如果你不相信，说再多也没有用。没有信就断绝了入法之门。
@@ -352,6 +373,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 04
+
+<SectionAudio
+  id="s4-zsxs3-qxbwl-wfgl-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e9%97%bb%e6%b3%95%e8%a1%8c%e4%b8%ba%e3%80%8b%e7%ac%ac4%e8%ae%b2.mp3"
+  title="前行备忘录·闻法行为 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **外散，以由外散门，引生贪等烦恼故，成为垢染。彼之对治需要内收自心。**
 
@@ -465,6 +493,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 05
+
+<SectionAudio
+  id="s4-zsxs3-qxbwl-wfgl-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e9%97%bb%e6%b3%95%e8%a1%8c%e4%b8%ba%e3%80%8b%e7%ac%ac5%e8%ae%b2.mp3"
+  title="前行备忘录·闻法行为 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **3、五不取者，就是与佛的教证的法宝脱离而持。**
 
@@ -586,6 +621,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 06
+
+<SectionAudio
+  id="s4-zsxs3-qxbwl-wfgl-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e9%97%bb%e6%b3%95%e8%a1%8c%e4%b8%ba%e3%80%8b%e7%ac%ac6%e8%ae%b2.mp3"
+  title="前行备忘录·闻法行为 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 
 **它的对治是：须依法不依人。人的名声再大，如果法不相应因果和大乘之道，仅仅以人是没有利益的；若法和大乘相应，无论人怎么样都行，故须要依法。依法又要依义不依语。义有了义和不了义，须依了义。了义有智和识，须依智。**

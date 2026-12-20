@@ -33,6 +33,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 01
 
+<SectionAudio
+  id="s4-zsxs2-qxbwl-sss-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e4%b8%89%e6%ae%8a%e8%83%9c%e3%80%8b%e7%ac%ac01%e8%ae%b2.mp3"
+  title="前行备忘录·三殊胜 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 三殊胜实修引导
 
 纽西龙多尊者　讲授
@@ -129,6 +136,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 02
 
+<SectionAudio
+  id="s4-zsxs2-qxbwl-sss-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e4%b8%89%e6%ae%8a%e8%83%9c%e3%80%8b%e7%ac%ac02%e8%ae%b2.mp3"
+  title="前行备忘录·三殊胜 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **其二求名利之等起者，即从最初就计划贩卖正法而想：听闻某一个法，得一些灌顶、传承后，闭关作一些近修的话，我能得到一些财利及赞誉、名称，以财利赞誉名称三者在现世当中得可意事------衣食等之快乐共为四，及彼之违品------衰、毁、讥、苦四种不悦意，如此八者是世间八法故，以圣法成办现世后，赚的好的话，得到牛、马，赚的不好的话，下至得破旧的毛、粗毛，以珍贵的圣教法换世间的衣食等物后以法成办世间，和一个俗人家拿着一支又细又长的枪来成办财物，这两者比较起来，以正法成办世间的话，比这个更为恶劣的世间中没有了。如无等塔波云："若法如法而不行，以法作往后走恶趣之因。"**
 
 第二是求现世名利的等起，心想：我想早一点实现名利，怎么得到呢？听说得一些灌顶和传承，之后闭关做一点静修，别人会非常崇拜我。人们会认为：那是闭了三年、九年关的人，头发长长的，得了多少灌顶、多少传承。这样大家就蜂拥而上地献供养，不明就里，不知道他的内在如何。于是想：这个发财快，而且会得很大的名声，有很多恭敬。有了财力、赞誉、名声，我在这一世就会得到可意的衣食等的快乐。很多人到汉地跑了一圈后意识到：这么搞的话，很快就能有房子、小车、电脑，一屋子的贵重物品，居士们常常作供养。于是想：他那么好，我也要这么做。这样的人就是求现世名利。
@@ -223,6 +237,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 03
+
+<SectionAudio
+  id="s4-zsxs2-qxbwl-sss-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e4%b8%89%e6%ae%8a%e8%83%9c%e3%80%8b%e7%ac%ac03%e8%ae%b2.mp3"
+  title="前行备忘录·三殊胜 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **三、善之等起分三：下士之等起；中士之等起；大士之等起。**
 
@@ -367,6 +388,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 04
 
+<SectionAudio
+  id="s4-zsxs2-qxbwl-sss-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e4%b8%89%e6%ae%8a%e8%83%9c%e3%80%8b%e7%ac%ac04%e8%ae%b2.mp3"
+  title="前行备忘录·三殊胜 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **（三）上士之等起者：彼下四种等起，都毕竟（归根到底）是欲求成办我自利的意乐、加行故，从即日起，彼欲求成办我自利的意乐、加行，观为敌、视为过、破除它，非为我自利而为一切有情脱离苦因苦果二者，求不住二边之圆满的正等觉佛果位的意乐，彼者是广大意乐菩提心之等起。**
 
 上士之等起：比它低的四种等起，也就是求现世的不善的等起、无记的等起、求来世的等起、求解脱的等起，说到底都是欲求成办我自利的意乐和加行。这种以自利为重的心，恰恰是进入大乘道的根本障碍。所以我们从现在开始，要把欲求成办我自利的意乐和行为看成最大的敌人，看成非常大的过失。它一出现就不给它余地，一定要消灭它，不允许它出来挡住我入大乘的道。
@@ -455,6 +483,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 05
+
+<SectionAudio
+  id="s4-zsxs2-qxbwl-sss-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e4%b8%89%e6%ae%8a%e8%83%9c%e3%80%8b%e7%ac%ac05%e8%ae%b2.mp3"
+  title="前行备忘录·三殊胜 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 首先我们要具足第一个发心殊胜，大家这样来观想：弟子我发心愿把尽虚空遍法界的一切众生都摄持到三殊胜的轨道里，把他们安置在佛位，为此我要尽心尽力地修学三殊胜。大家按这样想，自己一定要发起一个承担的心，因为尽虚空界的有情都没有住在三殊胜，得不到佛果，所以我们有责任把这个法承起来，在自身上一点点实行，为此首先要听闻三殊胜的教法。
 
@@ -572,6 +607,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 06
+
+<SectionAudio
+  id="s4-zsxs2-qxbwl-sss-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e4%b8%89%e6%ae%8a%e8%83%9c%e3%80%8b%e7%ac%ac06%e8%ae%b2.mp3"
+  title="前行备忘录·三殊胜 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 修悲心有四项，自利方面发起愿、欲、誓三心，他利方面要祈求上师三宝加被自己完成救度众生的事业。也就是在自利修悲心方面，最后已经发起了立誓承担的心：由我来拔济一切母有情的苦果苦因，为此向具有救拔能力的上师三宝祈求。
 
@@ -698,6 +740,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 07
 
+<SectionAudio
+  id="s4-zsxs2-qxbwl-sss-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e4%b8%89%e6%ae%8a%e8%83%9c%e3%80%8b%e7%ac%ac07%e8%ae%b2.mp3"
+  title="前行备忘录·三殊胜 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **具足如是二分或二义------菩提心的发心，或善根以方便执持，即是所谓加行发心殊胜。如大遍知（大遍知龙钦巴在《心性休息》中）所说
 "由加行发心正行无缘，结行回向摄持者，是走解脱道之三珍重"一般，**
 
@@ -781,6 +830,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 08
+
+<SectionAudio
+  id="s4-zsxs2-qxbwl-sss-08"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e4%b8%89%e6%ae%8a%e8%83%9c%e3%80%8b%e7%ac%ac08%e8%ae%b2.mp3"
+  title="前行备忘录·三殊胜 第08课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **三、能令善根辗转增长的结行回向殊胜者：**
 
@@ -977,6 +1033,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 09
 
+<SectionAudio
+  id="s4-zsxs2-qxbwl-sss-09"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e4%b8%89%e6%ae%8a%e8%83%9c%e3%80%8b%e7%ac%ac09%e8%ae%b2.mp3"
+  title="前行备忘录·三殊胜 第09课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **广大方便秘密真言之等起**
 
 **二、广大方便秘密持明真言之等起者：此在密咒金刚乘之法，不论是听闻、传授、修行等任何时，也极为重要故，从最初必须要上师及弟子之缘起无错乱。**
@@ -1074,6 +1137,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 10
+
+<SectionAudio
+  id="s4-zsxs2-qxbwl-sss-10"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e4%b8%89%e6%ae%8a%e8%83%9c%e3%80%8b%e7%ac%ac10%e8%ae%b2.mp3"
+  title="前行备忘录·三殊胜 第10课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 既然五圆满这么重要，首先要以教理建立它，发起胜解，之后我们就发生欲乐，然后就发起修行。所以，所谓的信、欲、勤、安，这也是在密乘上来演说的。那么在五圆满里，首先要建立上师是佛，其次建立眷属是佛，再次建立住处是净土，法是大圆满，时是常相续轮。要按照这个次第来依次建立。其中又以建立上师和眷属是佛最为重要。这两个一经建立，之后的三个顺利成章就能趣入。
 

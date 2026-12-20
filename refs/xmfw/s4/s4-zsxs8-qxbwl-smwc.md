@@ -30,6 +30,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 01
 
+<SectionAudio
+  id="s4-zsxs8-qxbwl-smwc-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e6%97%a0%e5%b8%b8%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac1%e8%ae%b2.mp3"
+  title="前行备忘录·无常实修引导 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **二、寿命无常**
 
 认识到暇满的难得、义大后，就发起了取心要欲，想以此人身摄取真实大义。但是，以延缓摄取不到心要，会被死无常他自在转的缘故，因此要修无常。意思是，透过修无常，认识到暇满人身会很快没有，因此要及时修法。更迫切地看到，无常今天就会降临，不得不马上舍离此世，因此现在就要修法。时时以念死无常驱使心急切地修法，才能摄取到心要。因此，下面分七项思维寿命无常。
@@ -161,6 +168,13 @@ import TOCInline from '@theme/TOCInline';
 再扩展到一国、一洲乃至全地球，都观想被火灾所坏灭的情形。之后发厌离心：一切行无常，不久住法、速变易法、不可倚法，如是诸行不当乐著，当患厌之，当求舍离，当求解脱。这时要扩大观想境界。想到在整个中国大地上，无论有多少省、多少县、多少村落等，在火灾来临时，这里的所有草木园林都干枯而死，连一片绿叶都没有。之后想，这里的所有池流、溪沼、江河、大海，全都干得不剩一滴水。再想，这里所有最繁华的都市，都市里的商厦、地铁、公园、居民区、学校等，全都烧得烟雾腾腾。再想，整个国土全部燃起火来。之后推及到亚洲、欧洲等，整个五大洲、四大洋全部被火灾坏灭无余，最后整个地球彻底空尽。之后想：我在这样的地球上还求些什么？这里哪个法靠得住？再想："一切有为法都是无常的，不久住，很快要变掉，靠不住。我对一切有为法都不要乐著，要厌患，不要还痴心求取什么，要赶紧出离，不要再待在苦海里，要尽快解脱！"这样坚定地发出世之心。修1分钟。
 
 ## 02
+
+<SectionAudio
+  id="s4-zsxs8-qxbwl-smwc-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e6%97%a0%e5%b8%b8%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac2%e8%ae%b2.mp3"
+  title="前行备忘录·无常实修引导 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **二、寿命无常**
 
@@ -312,6 +326,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 03
 
+<SectionAudio
+  id="s4-zsxs8-qxbwl-smwc-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e6%97%a0%e5%b8%b8%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac3%e8%ae%b2.mp3"
+  title="前行备忘录·无常实修引导 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **如是如外器情法无常般，内之自身此身者为如器，心者为如有情，亦有成住坏空无常之相。即最初母胎中蕴成至出生之间成的阶段，婴儿至病之间住的阶段，死病染身至死之间白光水坏、红光火坏、黑光风坏这些坏的阶段，昏厥空的阶段。**
 
 这一段透过三方面来观修：（一）身如器，心如有情；（二）思择蕴身无常的必要性；（三）思择蕴身成住坏空的变易相。
@@ -395,6 +416,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 04
 
+<SectionAudio
+  id="s4-zsxs8-qxbwl-smwc-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e6%97%a0%e5%b8%b8%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac4%e8%ae%b2.mp3"
+  title="前行备忘录·无常实修引导 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 以下再细讲反省方面的引导。
 
 临终唯一能利益的是善，唯一能损害的是罪。这里一定要知道，"临终"表示自身相续断的那一刻，此后就到了中阴。由于冥阳两隔，此世的一切亲人、财富、名位、权势、身体等，都无法带到后世，因此作不了利益。再者，此世一切损害方面的因缘------怨敌等，也无法损害自己。这样就见到，唯一能带的就是业，其中善业作利益，恶业作损害。这样决定以后就明确，现前最重要的是忏罪、积善，这样才对临终有利益。
@@ -427,6 +455,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 05
+
+<SectionAudio
+  id="s4-zsxs8-qxbwl-smwc-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e6%97%a0%e5%b8%b8%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac5%e8%ae%b2.mp3"
+  title="前行备忘录·无常实修引导 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 第一根本------思择决定死分二：一、总思第一因相------有生者皆以死为自性故；二、别思第二因相------有限的寿命刹那无增、无间有减故。
 
@@ -561,6 +596,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 06
 
+<SectionAudio
+  id="s4-zsxs8-qxbwl-smwc-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e6%97%a0%e5%b8%b8%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac6%e8%ae%b2.mp3"
+  title="前行备忘录·无常实修引导 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 第二根本再补充一点。在死缘当中，有一类是过多享用信财。如果以非法手段获取非本分的财富，那病也多，死得也快。譬如僧人取很多白财、黑财会加速死亡。就像晋美朗巴大师所说，除了得十自在的菩萨外，信财享用过多会生各种病，而且不满寿数提早就丢掉了命。
 
 对僧人来说，突发性的死缘，最严重的莫过于过多积累信财，享用信财过多会骤然死亡。列绕朗巴大师的传记里也同样讲到：智慧空行母曾对他说："如果对财产耽著，多积累的话，你的伏藏法门对众生的利益不大，而且对你本人成为寿障。"可见受用过多会突遭死亡。再者，在家人以非法手段敛财或者过分享受，也导致福尽而死。这些也成为骤然性的死缘。
@@ -633,6 +675,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 07
+
+<SectionAudio
+  id="s4-zsxs8-qxbwl-smwc-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95%c2%b7%e6%97%a0%e5%b8%b8%e5%ae%9e%e4%bf%ae%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac7%e8%ae%b2.mp3"
+  title="前行备忘录·无常实修引导 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 四、完成死法的途径
 

@@ -27,6 +27,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 01
 
+<SectionAudio
+  id="s4-zsxs1-fhqz-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e6%b3%95%e6%b5%b7%e5%a5%87%e7%8f%8d%e3%80%8b%e7%ac%ac1%e8%ae%b2.mp3"
+  title="法海奇珍 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 法海奇珍
 
 益西彭措堪布　讲述
@@ -92,6 +99,13 @@ import TOCInline from '@theme/TOCInline';
 这个法被称为"心髓"，是因为它在行者心上最重要的几个地方切中了要害。我们知道，人生很短暂，没有太多的时间，尤其各种顺缘具足的时期相当宝贵，因缘一错失就会入到别的地方。而这个法的关键就是在要点上实修，其他皮毛方面，或者迂曲的事都不要，唯一在实用、有效、有加持，能在短时间内行持的所有重要方面着眼，所以称为心髓法门。但也要知道，前行相当重要，它是修正行的准备工作。如果心一开始没有调顺，各方面的因缘没有积聚，直接修正行也很难出现效果。
 
 ## 02
+
+<SectionAudio
+  id="s4-zsxs1-fhqz-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e6%b3%95%e6%b5%b7%e5%a5%87%e7%8f%8d%e3%80%8b%e7%ac%ac2%e8%ae%b2.mp3"
+  title="法海奇珍 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 本论的殊胜性
 
@@ -211,6 +225,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 03
+
+<SectionAudio
+  id="s4-zsxs1-fhqz-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e6%b3%95%e6%b5%b7%e5%a5%87%e7%8f%8d%e3%80%8b%e7%ac%ac3%e8%ae%b2.mp3"
+  title="法海奇珍 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 切身的关怀
 
@@ -337,6 +358,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 04
+
+<SectionAudio
+  id="s4-zsxs1-fhqz-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e6%b3%95%e6%b5%b7%e5%a5%87%e7%8f%8d%e3%80%8b%e7%ac%ac4%e8%ae%b2.mp3"
+  title="法海奇珍 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 无嗔阿阇黎
 
@@ -498,6 +526,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 05
+
+<SectionAudio
+  id="s4-zsxs1-fhqz-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e6%b3%95%e6%b5%b7%e5%a5%87%e7%8f%8d%e3%80%8b%e7%ac%ac5%e8%ae%b2.mp3"
+  title="法海奇珍 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 忠实的记录
 

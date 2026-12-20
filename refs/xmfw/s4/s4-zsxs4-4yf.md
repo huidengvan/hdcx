@@ -24,6 +24,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 01
 
+<SectionAudio
+  id="s4-zsxs4-4yf-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%9b%9b%e4%be%9d%e6%b3%95%e3%80%8b%e7%ac%ac1%e8%ae%b2.mp3"
+  title="四依法 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 四 依
 
 全知麦彭仁波切 造
@@ -152,6 +159,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 02
+
+<SectionAudio
+  id="s4-zsxs4-4yf-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%9b%9b%e4%be%9d%e6%b3%95%e3%80%8b%e7%ac%ac2%e8%ae%b2.mp3"
+  title="四依法 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **依了义不依不了义：**
 

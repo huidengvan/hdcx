@@ -25,6 +25,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 01
 
+<SectionAudio
+  id="s4-zsxs7-wcyj-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e6%97%a0%e5%b8%b8%e8%a6%81%e8%af%80%e8%ae%b2%e8%ae%b0%e3%80%8b%e7%ac%ac1%e8%ae%b2.mp3"
+  title="无常要诀讲记 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 无常要诀讲记
 
 第三世多珠千仁波切　造
@@ -177,6 +184,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 02 
 
+<SectionAudio
+  id="s4-zsxs7-wcyj-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e6%97%a0%e5%b8%b8%e8%a6%81%e8%af%80%e8%ae%b2%e8%ae%b0%e3%80%8b%e7%ac%ac2%e8%ae%b2.mp3"
+  title="无常要诀讲记 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 ## 三、教诫须恒时念死而修正法分四：（一）思择现法无益而放下此生；（二）思择来世堪忧而起心畏死；（三）思择过患利益而起念死欲；（四）思择真假法行而唯修善心。
 
 ### （一）思择现法无益而放下此生
@@ -292,6 +306,13 @@ import TOCInline from '@theme/TOCInline';
 像这样，无论上上下下哪种级别的人，都以念死时带的行李为最上等计划、第一计划。计划只有两种，为来世以上做打算的计划，和为今生名利做打算的计划。后者都是低等计划、无意义的计划、失算的计划，前者是高等计划、最好的计划，所以称为“计划的顶峰”。因此，真正的学道人跟世人的想法完全不同，他心心念念考虑的、打算的，就是要为来世以上做准备。像这样，一旦定准了这一点，手中就一定会有圣法。
 
 ## 03
+
+<SectionAudio
+  id="s4-zsxs7-wcyj-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e6%97%a0%e5%b8%b8%e8%a6%81%e8%af%80%e8%ae%b2%e8%ae%b0%e3%80%8b%e7%ac%ac3%e8%ae%b2.mp3"
+  title="无常要诀讲记 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 厌生大来源
 

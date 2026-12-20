@@ -34,6 +34,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 01 
 
+<SectionAudio
+  id="s4-zsxs5-qxbwl-xmnd-01"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e6%9a%87%e6%bb%a1%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac01%e8%ae%b2.mp3"
+  title="前行备忘录·暇满引导 第01课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **第二、所说之法的次第，即是暇满难得等六者。所谓的法，须如上述般依彼法调伏自己的心，如云"非以发髻非以棍"。是故，暇满等的此等法，需要在自心中数数地思维。**
 
 "所说之法"，是指大圆满龙钦宁体前行系列引导，它属于成熟引导。晋美朗巴祖师出世以来，不仅有胜解引导，还有能堪当成熟引导的传统，是指这么一个。
@@ -148,6 +155,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 02
+
+<SectionAudio
+  id="s4-zsxs5-qxbwl-xmnd-02"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e6%9a%87%e6%bb%a1%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac02%e8%ae%b2.mp3"
+  title="前行备忘录·暇满引导 第02课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **于彼退心的情形：下士于三恶趣退心后励力求善趣，中士于轮回六道退心后励力求解脱，其他引导轨则中唯有此二者，然于遍知父子之规，需要退除作意自欲之心。**
 
@@ -326,6 +340,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 03
 
+<SectionAudio
+  id="s4-zsxs5-qxbwl-xmnd-03"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e6%9a%87%e6%bb%a1%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac03%e8%ae%b2.mp3"
+  title="前行备忘录·暇满引导 第03课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **如是每一座都有前行、正行、结行三者。初者、前行，又有前行的前行及前行正体二者。前行的前行：擦鼻涕、洗脸，屋内屋外需做的一切都做好，总之需做到在座上不必下座而跑动。接着，在床上身心放松而住后休息，然后发这样的誓愿：现在我在这一座期间，大恩的父亲来到的话，也决不起座随迷乱而转，即使被指甲掐死也不舍弃此誓。发一个勇猛的誓愿。**
 
 每一座都有前行、正行、结行三个环节，都要很好地完成。而前行又有前行的前行和前行本身。修法是缘起事件，要求心从外到内逐渐和法相应，完成修法。在前行里，也有从外到内的各层做法，做好了能帮助正行安心修法，没做好就妨碍正行。
@@ -465,6 +486,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 04
 
+<SectionAudio
+  id="s4-zsxs5-qxbwl-xmnd-04"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e6%9a%87%e6%bb%a1%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac04%e8%ae%b2.mp3"
+  title="前行备忘录·暇满引导 第04课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **2、语要：排浊气，即右鼻孔三次，左鼻孔三次，同时三次，共九节；或者右一次，左一次，同时一次，共三节；或者同时三次，共三节。随做一种。**
 
 **对此，左手握着金刚拳压在腿的大脉上，右手以三股金刚印按住右鼻孔，从左鼻孔向内缓缓吸气，降到脐下之处，轻轻松松地压住。观想我从无始轮回受生以来，所积的业、惑、罪障、失坏誓言、修法之过------昏愦、沉没、蒙昧等，都成了黑气之相后向外排出，一干二净了。排气时，先是像青稞粒一样小，中间变大，最终长形排出。由此就像做了清洗器皿一样。**
@@ -511,6 +539,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 05
+
+<SectionAudio
+  id="s4-zsxs5-qxbwl-xmnd-05"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e6%9a%87%e6%bb%a1%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac05%e8%ae%b2.mp3"
+  title="前行备忘录·暇满引导 第05课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 在意要里，关键是要得上师加被，它的根本就是见师为佛的胜解和恭敬。要启开这个根本，就要发生"上师为佛"方面的五种认知，所以它是关要中的关要。接下来，我们就根据《前行备忘录》后面上师瑜伽部分的内容重点讲解这个主题，辅助大家产生这些如命根般的认知，它是证道的最关键因素。
 
@@ -636,6 +671,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 06
+
+<SectionAudio
+  id="s4-zsxs5-qxbwl-xmnd-06"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e6%9a%87%e6%bb%a1%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac06%e8%ae%b2.mp3"
+  title="前行备忘录·暇满引导 第06课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **正行中，八无暇里首先修非人类的四种无暇。**
 
@@ -772,6 +814,13 @@ import TOCInline from '@theme/TOCInline';
 
 ## 07
 
+<SectionAudio
+  id="s4-zsxs5-qxbwl-xmnd-07"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e6%9a%87%e6%bb%a1%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac07%e8%ae%b2.mp3"
+  title="前行备忘录·暇满引导 第07课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
+
 **座中之结行者，如是以座上所修的善根为代表的三时一切善根，以及诸佛佛子的无漏善根、一切有情的有漏善根，尽其所有以心合集为一，为了使一切有情远离苦因苦果二者后、获得圆满正等觉之大宝佛果而作回向。**
 
 结行是回向善根，目的是使善根辗转增长，具足殊胜。回向的方式要把握两点：一、尽一切善根量；二、回向最高目的。
@@ -840,6 +889,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 08
+
+<SectionAudio
+  id="s4-zsxs5-qxbwl-xmnd-08"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e6%9a%87%e6%bb%a1%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac08%e8%ae%b2.mp3"
+  title="前行备忘录·暇满引导 第08课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **随后十圆满者，如是以仅得闲暇无义，于修圣法上须具足自分五顺缘、他分五顺缘。此十者中，于具足两类的前三者唯修欢喜，于后二者须善观察而精勤于具足之方便。同样分座上、座间，思择、止住轮番而修。**
 
@@ -939,6 +995,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 09
+
+<SectionAudio
+  id="s4-zsxs5-qxbwl-xmnd-09"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e6%9a%87%e6%bb%a1%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac09%e8%ae%b2.mp3"
+  title="前行备忘录·暇满引导 第09课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **断种性者：自相续与解脱、一切种智之道别别分离故，绝断种性，或者此八随一产生的话，解脱三菩提之绿芽成为干枯后，绝离解脱种性故，称为断种性。**
 
@@ -1050,6 +1113,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 10
+
+<SectionAudio
+  id="s4-zsxs5-qxbwl-xmnd-10"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e6%9a%87%e6%bb%a1%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac10%e8%ae%b2.mp3"
+  title="前行备忘录·暇满引导 第10课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **纵然容或有得闲暇之因戒律清净，然而得圆满之因施等善法，譬如上供三宝，下济贫穷，随其所有给了多少，于自相续审察的话，这也难得。**
 
@@ -1171,6 +1241,13 @@ import TOCInline from '@theme/TOCInline';
 
 
 ## 11
+
+<SectionAudio
+  id="s4-zsxs5-qxbwl-xmnd-11"
+  src="https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s4/%e3%80%8a%e5%89%8d%e8%a1%8c%e5%a4%87%e5%bf%98%e5%bd%95-%e6%9a%87%e6%bb%a1%e5%bc%95%e5%af%bc%e3%80%8b%e7%ac%ac11%e8%ae%b2.mp3"
+  title="前行备忘录·暇满引导 第11课"
+  subtitle="益西彭措堪布 • 讲解音频"
+/>
 
 **取心要之方式，要这样想：下士了知三恶趣为苦之自性后，为欲成办增上生人天果位修戒福业事------断十不善、修十善，施福业事------上供三宝、下济贫苦，修福业事------四禅、四无色定，由修此等而摄取下士道轨之心要。然而此唯是道之所依外，非是道之自体，故不是取到中、上二道之心要。**
 

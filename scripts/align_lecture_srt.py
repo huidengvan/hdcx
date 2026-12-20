@@ -765,6 +765,13 @@ def trim_unscripted_units(text, ref, units):
         return units, info
 
     k_start, k_end, h_start, h_end = bounds
+    # 若文稿存在大段未匹配内容，检查其是否以乱序方式出现在片头/片尾录音中，避免被误裁剪
+    if sum(j is None for j in link) >= 80:
+        for _, m_h0, m_h1 in find_moves(text, ref, units, times, link):
+            if m_h0 < h_start:
+                h_start = m_h0
+            if m_h1 - 1 > h_end:
+                h_end = m_h1 - 1
     cut_start, cut_end = 0, len(units)
 
     if h_start > 0:
