@@ -28,19 +28,33 @@
   transform: scale(1.15);
 }
 
-.flash {
+.flash,
+.flashRead {
   position: absolute;
   z-index: 1;
   pointer-events: none;
   border-radius: 3px;
+  animation: lineFlash 15s ease-out forwards;
+}
+
+.flash {
   background-color: rgba(46, 133, 85, 0.22);
   box-shadow: inset 3px 0 0 var(--ifm-color-primary);
-  animation: lineFlash 2.4s ease-out forwards;
+}
+
+.flashRead {
+  background-color: rgba(125, 125, 125, 0.16);
+  box-shadow: inset 3px 0 0 rgba(125, 125, 125, 0.45);
+}
+
+:global([data-theme='dark']) .flashRead {
+  background-color: rgba(255, 255, 255, 0.09);
+  box-shadow: inset 3px 0 0 rgba(255, 255, 255, 0.32);
 }
 
 @keyframes lineFlash {
   0%,
-  65% {
+  88% {
     opacity: 1;
   }
   100% {

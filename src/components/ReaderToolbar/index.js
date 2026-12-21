@@ -129,10 +129,13 @@ export default function ReaderToolbar({ onToggleWidescreen, isWidescreen }) {
         } catch (e) {}
     }, [getDocRoot]);
 
-    // 应用字体大小
+    // 应用字体大小（通过 CSS 变量统一控制，与首帧脚本保持一致）
     const applyFontSize = useCallback((size) => {
-        const article = document.querySelector('article');
-        if (article) article.style.fontSize = `${size}px`;
+        if (typeof document !== 'undefined') {
+            document.documentElement.style.setProperty('--reader-font-size', `${size}px`);
+            const article = document.querySelector('article');
+            if (article && article.style.fontSize) article.style.fontSize = '';
+        }
     }, []);
 
     // 初始化/更新时应用设置
@@ -160,7 +163,7 @@ export default function ReaderToolbar({ onToggleWidescreen, isWidescreen }) {
         }
     };
 
-    useEffect(() => {
+    useIsomorphicLayoutEffect(() => {
         applyFontSize(fontSize);
     }, [fontSize, applyFontSize]);
 

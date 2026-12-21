@@ -27,6 +27,13 @@ const config = {
         defaultLocale: 'zh-Hans',
         locales: ['zh-Hans'],
     },
+    headTags: [
+        {
+            tagName: 'script',
+            attributes: { type: 'text/javascript' },
+            innerHTML: `(function(){try{var s=parseInt(localStorage.getItem('readerFontSize'),10);if(s>=12&&s<=36){document.documentElement.style.setProperty('--reader-font-size',s+'px');}}catch(e){}})();`,
+        },
+    ],
 
     presets: [
         [

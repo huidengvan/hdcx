@@ -176,11 +176,18 @@ export const highlightParagraphRange = (start, end, duration = 2500, retryCount 
     }, duration);
 };
 
-export const scrollToTarget = (targetNode, scrollBlock) => {
+let activeLocateCleanup = null;
+const LOCATE_SCROLL_KEYS = new Set(['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' ']);
+
+export const scrollToTarget = (targetNode, scrollBlock, options = {}) => {
     if (!targetNode) return;
-    const block = scrollBlock || sessionStorage.getItem('scrollBlock') || 'center';
-    targetNode.scrollIntoView({ block, behavior: 'smooth' });
-    highlightParagraph(targetNode, 2500);
+    const { behavior = 'smooth', highlight = true } = options;
+    const isHeading = /^H[1-6]$/.test(targetNode.tagName);
+    const block = scrollBlock || (isHeading ? 'start' : (sessionStorage.getItem('scrollBlock') || 'center'));
+    targetNode.scrollIntoView({ block, behavior });
+    if (highlight) {
+        highlightParagraph(targetNode, 2500);
+    }
 };
 
 export const showSecretDharmaPrompt = ({ warning, details, targetNode, scrollBlock }) => {
@@ -295,21 +302,79 @@ export const showSecretDharmaPrompt = ({ warning, details, targetNode, scrollBlo
     );
 };
 
-export const locateParagraph = (currentPara, retryCount = 0) => {
-    if (typeof window === 'undefined' || !currentPara) return;
+export const locateParagraph = (currentPara, retryCount = 0, options = {}) => {
+    if (typeof window === 'undefined' || !currentPara) return undefined;
+    if (retryCount === 0 && activeLocateCleanup) {
+        activeLocateCleanup();
+        activeLocateCleanup = null;
+    }
     if (/^\d+$/.test(currentPara)) { currentPara = `p${currentPara}`; }
+
+    const { behavior = 'smooth', realign = false } = options;
+
+    let cancelled = false;
+    let retryTimer = null;
+    let realignTimer = null;
+    let expireTimer = null;
+    let listenersAttached = false;
+
+    const cleanup = () => {
+        if (cancelled) return;
+        cancelled = true;
+        if (retryTimer) {
+            clearTimeout(retryTimer);
+            retryTimer = null;
+        }
+        if (realignTimer) {
+            clearTimeout(realignTimer);
+            realignTimer = null;
+        }
+        if (expireTimer) {
+            clearTimeout(expireTimer);
+            expireTimer = null;
+        }
+        if (listenersAttached) {
+            window.removeEventListener('wheel', onUserInteract);
+            window.removeEventListener('touchstart', onUserInteract);
+            window.removeEventListener('pointerdown', onUserInteract);
+            window.removeEventListener('keydown', onUserKeyDown);
+            listenersAttached = false;
+        }
+        if (activeLocateCleanup === cleanup) {
+            activeLocateCleanup = null;
+        }
+    };
+
+    const onUserInteract = () => {
+        cleanup();
+    };
+
+    const onUserKeyDown = (e) => {
+        if (LOCATE_SCROLL_KEYS.has(e.key)) {
+            cleanup();
+        }
+    };
+
+    activeLocateCleanup = cleanup;
 
     const targetNode = getTargetNode(currentPara);
     if (!targetNode) {
         if (retryCount < 8) {
-            setTimeout(() => {
-                locateParagraph(currentPara, retryCount + 1);
+            retryTimer = setTimeout(() => {
+                if (cancelled) return;
+                if (activeLocateCleanup === cleanup) {
+                    activeLocateCleanup = null;
+                }
+                locateParagraph(currentPara, retryCount + 1, options);
             }, 100);
+        } else {
+            cleanup();
         }
-        return;
+        return cleanup;
     }
 
-    const scrollBlock = sessionStorage.getItem('scrollBlock');
+    const isHeading = /^H[1-6]$/.test(targetNode.tagName);
+    const scrollBlock = isHeading ? undefined : sessionStorage.getItem('scrollBlock');
     const details = targetNode.tagName === 'DETAILS' ? targetNode : targetNode.closest('details');
 
     if (details) {
@@ -318,7 +383,8 @@ export const locateParagraph = (currentPara, retryCount = 0) => {
         if (warning && !userConfirmedDetails.has(details)) {
             closeDetails(details);
             showSecretDharmaPrompt({ warning, details, targetNode, scrollBlock });
-            return;
+            cleanup();
+            return undefined;
         }
 
         if (!details.open || details.getAttribute('data-collapsed') === 'true') {
@@ -326,7 +392,38 @@ export const locateParagraph = (currentPara, retryCount = 0) => {
         }
     }
 
-    scrollToTarget(targetNode, scrollBlock);
+    scrollToTarget(targetNode, scrollBlock, { behavior, highlight: true });
+
+    if (realign) {
+        const expectedBlock = scrollBlock || (isHeading ? 'start' : 'center');
+
+        const realignIfNeeded = () => {
+            if (cancelled || !targetNode.isConnected) return;
+            const rect = targetNode.getBoundingClientRect();
+            const drifted = expectedBlock === 'start'
+                ? (rect.top < 0 || rect.top > 180)
+                : (rect.top < 0 || rect.bottom > window.innerHeight);
+            if (drifted) {
+                scrollToTarget(targetNode, scrollBlock, { behavior: 'auto', highlight: false });
+            }
+        };
+
+        listenersAttached = true;
+        window.addEventListener('wheel', onUserInteract, { passive: true });
+        window.addEventListener('touchstart', onUserInteract, { passive: true });
+        window.addEventListener('pointerdown', onUserInteract, { passive: true });
+        window.addEventListener('keydown', onUserKeyDown, { passive: true });
+
+        realignTimer = setTimeout(realignIfNeeded, 150);
+        if (document.fonts && document.fonts.ready && typeof document.fonts.ready.then === 'function') {
+            document.fonts.ready.then(realignIfNeeded);
+        }
+        expireTimer = setTimeout(cleanup, 3000);
+        return cleanup;
+    }
+
+    cleanup();
+    return undefined;
 };
 
 export const parseTime = (timeString) => {

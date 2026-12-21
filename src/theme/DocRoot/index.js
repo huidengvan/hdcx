@@ -15,6 +15,16 @@ const isWideParam = (search) => {
   return v !== null && !/^(0|false|no|off)$/i.test(v);
 };
 
+const decodeHash = (rawHash) => {
+  if (!rawHash || rawHash.length <= 1) return '';
+  const raw = rawHash.slice(1);
+  try {
+    return decodeURIComponent(raw);
+  } catch (e) {
+    return decodeURI(raw);
+  }
+};
+
 export default function DocRootWrapper(props) {
   const location = useLocation();
 
@@ -155,8 +165,9 @@ export default function DocRootWrapper(props) {
       sessionStorage.setItem('preWidescreenFontSize', String(currentSize));
       const enlargedSize = Math.max(currentSize, 24);
       setFontSize(enlargedSize);
+      document.documentElement.style.setProperty('--reader-font-size', `${enlargedSize}px`);
       const article = document.querySelector('article');
-      if (article) article.style.fontSize = `${enlargedSize}px`;
+      if (article && article.style.fontSize) article.style.fontSize = '';
       window.dispatchEvent(new CustomEvent('reader-fontsize-change', { detail: { size: enlargedSize } }));
     } catch (e) {}
 
@@ -220,8 +231,9 @@ export default function DocRootWrapper(props) {
       const preSizeStr = sessionStorage.getItem('preWidescreenFontSize');
       const preSize = preSizeStr ? parseInt(preSizeStr, 10) : 16;
       setFontSize(preSize);
+      document.documentElement.style.setProperty('--reader-font-size', `${preSize}px`);
       const article = document.querySelector('article');
-      if (article) article.style.fontSize = `${preSize}px`;
+      if (article && article.style.fontSize) article.style.fontSize = '';
       window.dispatchEvent(new CustomEvent('reader-fontsize-change', { detail: { size: preSize } }));
     } catch (e) {}
 
@@ -339,28 +351,25 @@ export default function DocRootWrapper(props) {
   }, [getVisibleParagraph, getBottomParagraph, getPrevPageParagraph]);
 
   useEffect(() => {
-    const articleTitle = decodeURI(location.hash?.slice(1));
-    if (articleTitle) {
-      locateParagraph(articleTitle);
-    }
-
     window.addEventListener('keydown', handleKeyDown);
 
     return () => {
       window.removeEventListener('keydown', handleKeyDown);
     };
-  }, [handleKeyDown, location.hash]);
+  }, [handleKeyDown]);
 
   useEffect(() => {
-    const hash = decodeURI(location.hash?.slice(1));
+    const hash = decodeHash(location.hash);
+    let cleanup;
     if (hash) {
-      locateParagraph(hash);
+      cleanup = locateParagraph(hash, 0, { behavior: 'auto', realign: true });
     }
     // AI 搜索结果带 ?hl=起-止，首段由 locateParagraph 高亮，其余段落一并高亮
     const range = new URLSearchParams(location.search).get('hl')?.match(/^(\d+)-(\d+)$/);
     if (range) {
       highlightParagraphRange(Number(range[1]), Number(range[2]));
     }
+    return cleanup;
   }, [location.hash, location.pathname, location.search]);
 
   // 地址栏带 ?wide / ?wide=1 / ?wide=true 时自动启用宽屏阅读（同一路由只触发一次，手动退出后不强制切回）
@@ -387,9 +396,9 @@ export default function DocRootWrapper(props) {
 
   useEffect(() => {
     const handleHashChange = () => {
-      const hash = decodeURI(window.location.hash?.slice(1));
+      const hash = decodeHash(window.location.hash);
       if (hash) {
-        locateParagraph(hash);
+        locateParagraph(hash, 0, { behavior: 'smooth', realign: false });
       }
     };
     window.addEventListener('hashchange', handleHashChange);

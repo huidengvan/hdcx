@@ -43,12 +43,16 @@ export function getLineAt(content, y) {
   return { top, height: lineHeight };
 }
 
-// 在文档坐标中叠加一条短暂高亮的色条，不改动正文 DOM
-let activeFlash = null;
-function flashLine(docTop, height, left, width) {
-  activeFlash?.remove();
+// 在文档坐标中叠加一条高亮色条，不改动正文 DOM
+let activeFlashes = [];
+function clearFlashes() {
+  activeFlashes.forEach((el) => el.remove());
+  activeFlashes = [];
+}
+function flashLine(docTop, height, left, width, { className = styles.flash, clear = true } = {}) {
+  if (clear) clearFlashes();
   const el = document.createElement('div');
-  el.className = styles.flash;
+  el.className = className;
   Object.assign(el.style, {
     top: `${docTop}px`,
     left: `${left - 6}px`,
@@ -57,10 +61,22 @@ function flashLine(docTop, height, left, width) {
   });
   el.addEventListener('animationend', () => {
     el.remove();
-    if (activeFlash === el) activeFlash = null;
+    activeFlashes = activeFlashes.filter((item) => item !== el);
   });
   document.body.appendChild(el);
-  activeFlash = el;
+  activeFlashes.push(el);
+}
+
+// 向上探测紧邻 box 上方的那一条视觉行
+function findPrevLine(content, box) {
+  const minY = Math.max(0, box.top - box.height * 4);
+  for (let y = box.top - 4; y >= minY; y -= 4) {
+    const prev = getLineAt(content, y);
+    if (prev && prev.top + prev.height <= box.top + 2) {
+      return prev;
+    }
+  }
+  return null;
 }
 
 // 从 fromY 向 toY 逐点探测，返回遇到的第一条正文视觉行（跳过段落间隙、图片等）
@@ -139,9 +155,25 @@ export default function LineJump() {
   const handleJump = () => {
     const box = lineRef.current;
     if (!box) return;
-    flashLine(box.top + window.scrollY, box.height, box.contentLeft, box.contentWidth);
-    // 向下滚动时导航栏会自动隐藏，无需扣除其高度
-    window.scrollBy({ top: box.top - LINE_PAGE_GAP, behavior: 'smooth' });
+    clearFlashes();
+    const content = document.querySelector('article .markdown');
+    const prevBox = content ? findPrevLine(content, box) : null;
+    if (prevBox) {
+      flashLine(prevBox.top + window.scrollY, prevBox.height, box.contentLeft, box.contentWidth, {
+        className: styles.flashRead,
+        clear: false,
+      });
+      flashLine(box.top + window.scrollY, box.height, box.contentLeft, box.contentWidth, {
+        className: styles.flash,
+        clear: false,
+      });
+      // 保留已读的上一行在视口顶部，向下滚动时导航栏会自动隐藏，无需扣除其高度
+      window.scrollBy({ top: prevBox.top - LINE_PAGE_GAP, behavior: 'smooth' });
+    } else {
+      flashLine(box.top + window.scrollY, box.height, box.contentLeft, box.contentWidth);
+      // 向下滚动时导航栏会自动隐藏，无需扣除其高度
+      window.scrollBy({ top: box.top - LINE_PAGE_GAP, behavior: 'smooth' });
+    }
   };
 
   if (!line) return null;
