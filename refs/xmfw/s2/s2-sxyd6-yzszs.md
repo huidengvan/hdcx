@@ -25,15 +25,6 @@ import TOCInline from '@theme/TOCInline';
 - [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E6%B3%95%E8%BD%A8%E2%80%A2%E4%BE%9D%E6%AD%A2%E5%96%84%E7%9F%A5%E8%AF%86%E8%AE%B2%E8%AE%B0%EF%BC%88%E6%9C%AA%E5%AE%9A%E7%A8%BF%EF%BC%89.pdf)
 - [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%89%8D%E8%A1%8C%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E4%B9%8B%E6%B3%95%E8%BD%A838-%E4%BE%9D%E6%AD%A2%E5%96%84%E7%9F%A5%E8%AF%86%2001.mp3)
 
-## 前行实修引导之法轨39-依止善知识 02
-
-- [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E6%B3%95%E8%BD%A8%E2%80%A2%E4%BE%9D%E6%AD%A2%E5%96%84%E7%9F%A5%E8%AF%86%E8%AE%B2%E8%AE%B0%EF%BC%88%E6%9C%AA%E5%AE%9A%E7%A8%BF%EF%BC%89.pdf)
-- [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%89%8D%E8%A1%8C%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E4%B9%8B%E6%B3%95%E8%BD%A839-%E4%BE%9D%E6%AD%A2%E5%96%84%E7%9F%A5%E8%AF%86%2002.mp3)
-
-## 前行实修引导之法轨40-依止善知识 03
-
-- [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E6%B3%95%E8%BD%A8%E2%80%A2%E4%BE%9D%E6%AD%A2%E5%96%84%E7%9F%A5%E8%AF%86%E8%AE%B2%E8%AE%B0%EF%BC%88%E6%9C%AA%E5%AE%9A%E7%A8%BF%EF%BC%89.pdf)
-- [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%89%8D%E8%A1%8C%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E4%B9%8B%E6%B3%95%E8%BD%A840-%E4%BE%9D%E6%AD%A2%E5%96%84%E7%9F%A5%E8%AF%86%2003.mp3)
 
 <SectionAudio
   id="s2-sxyd6-yzszs-01"
@@ -153,6 +144,12 @@ import TOCInline from '@theme/TOCInline';
 - 2.修习依师之道中：
   - （1）如何修习依师意乐？
   - （2）如何修习依师加行？
+
+## 前行实修引导之法轨39-依止善知识 02
+
+- [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E6%B3%95%E8%BD%A8%E2%80%A2%E4%BE%9D%E6%AD%A2%E5%96%84%E7%9F%A5%E8%AF%86%E8%AE%B2%E8%AE%B0%EF%BC%88%E6%9C%AA%E5%AE%9A%E7%A8%BF%EF%BC%89.pdf)
+- [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%89%8D%E8%A1%8C%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E4%B9%8B%E6%B3%95%E8%BD%A839-%E4%BE%9D%E6%AD%A2%E5%96%84%E7%9F%A5%E8%AF%86%2002.mp3)
+
 
 <SectionAudio
   id="s2-sxyd6-yzszs-02"
@@ -292,6 +289,12 @@ import TOCInline from '@theme/TOCInline';
 ### （四）自由主义的退位
 
 就像盲人依止向导行路的时候，如果凭着自由主义，那么这样走也可以，那样走也可以，无数种的走法没有一个是真正踏上正道的，所以完全不可取；如果听从向导，依止一条路，那么既稳当，又可靠，又简单，又能快速到达安乐之处。这样思惟后，应当依从向导的指示，删除自由主义。思惟1分钟。
+
+## 前行实修引导之法轨40-依止善知识 03
+
+- [法本pdf](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E6%B3%95%E8%BD%A8%E2%80%A2%E4%BE%9D%E6%AD%A2%E5%96%84%E7%9F%A5%E8%AF%86%E8%AE%B2%E8%AE%B0%EF%BC%88%E6%9C%AA%E5%AE%9A%E7%A8%BF%EF%BC%89.pdf)
+- [音频mp3](https://s3.ap-northeast-1.wasabisys.com/hdcx/jmy/xmfw/s2/%E5%89%8D%E8%A1%8C%E5%AE%9E%E4%BF%AE%E5%BC%95%E5%AF%BC%E4%B9%8B%E6%B3%95%E8%BD%A840-%E4%BE%9D%E6%AD%A2%E5%96%84%E7%9F%A5%E8%AF%86%2003.mp3)
+
 
 <SectionAudio
   id="s2-sxyd6-yzszs-03"
