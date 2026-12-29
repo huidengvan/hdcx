@@ -808,18 +808,26 @@
         gap: 6px;
         max-height: 48vh;
         max-height: 48dvh;
-        flex-shrink: 0;
+        flex: 0 0 auto;
         display: flex;
         flex-direction: column;
         min-height: 0;
+    }
+
+    .videoWrapper {
+        min-height: 0;
+        flex: 0 1 auto;
+        max-height: calc(48vh - 48px);
+        max-height: calc(48dvh - 48px);
     }
 
     .audioWrapper {
         min-height: 0 !important;
         height: 38vh;
         height: 38dvh;
+        max-height: calc(48vh - 44px);
         max-height: calc(48dvh - 44px);
-        flex: 1;
+        flex: 0 1 auto;
     }
 
     .audioCoverContainer {
@@ -841,7 +849,7 @@
         height: 42dvh;
         max-height: 46vh;
         max-height: 46dvh;
-        flex: 1;
+        flex: 0 0 auto;
     }
 
     /* 手机端两个按钮竖排贴在右上角，只占一个小角，不再整行压住字幕 */
@@ -899,7 +907,7 @@
     }
 }
 
-/* ─── 独立播放页（/video）：移动端充满屏幕（导航栏以下），上播放器下字幕各占一半 ───────────── */
+/* ─── 独立播放页（/video）：移动端充满屏幕（导航栏以下），播放器按实际高度贴合、上限半屏，字幕自动占满剩余空间 ───────────── */
 @media screen and (max-width: 900px) {
     .videoPage {
         height: calc(100vh - var(--ifm-navbar-height, 60px));
@@ -938,7 +946,7 @@
 
     .videoPage .playerCard,
     .videoPage .playerCardFull {
-        flex-shrink: 0 !important;
+        flex: 0 0 auto !important;
         max-height: 48% !important;
         max-height: 48dvh !important;
         display: flex !important;
