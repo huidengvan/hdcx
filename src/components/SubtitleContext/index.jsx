@@ -172,7 +172,50 @@ const VideoPlayer = ({ src, current, setCurrent, onNotFound }) => {
     const currentIndexRef = useRef(-1);
     const videoRef = useVideo();
     const listRef = useRef(null);
+    const layoutRef = useRef(null);
     const fetchIdRef = useRef(0);
+
+    // 仅在支持容器全屏 API 的设备（安卓、iPad、桌面端）显示整体全屏按钮，iPhone Safari 自动隐藏
+    const canFullscreen = useMemo(() => {
+        if (typeof document === 'undefined') return false;
+        const el = document.documentElement;
+        return Boolean(
+            (document.fullscreenEnabled || document.webkitFullscreenEnabled) &&
+            (el.requestFullscreen || el.webkitRequestFullscreen)
+        );
+    }, []);
+    const [isFullscreen, setIsFullscreen] = useState(false);
+
+    useEffect(() => {
+        if (!canFullscreen) return;
+        const onFullscreenChange = () => {
+            const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+            setIsFullscreen(Boolean(layoutRef.current && fsEl === layoutRef.current));
+        };
+        document.addEventListener('fullscreenchange', onFullscreenChange);
+        document.addEventListener('webkitfullscreenchange', onFullscreenChange);
+        return () => {
+            document.removeEventListener('fullscreenchange', onFullscreenChange);
+            document.removeEventListener('webkitfullscreenchange', onFullscreenChange);
+        };
+    }, [canFullscreen]);
+
+    const toggleFullscreen = () => {
+        const el = layoutRef.current;
+        if (!el) return;
+        try {
+            const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+            if (fsEl) {
+                const exit = document.exitFullscreen || document.webkitExitFullscreen;
+                if (exit) Promise.resolve(exit.call(document)).catch(() => {});
+            } else {
+                const enter = el.requestFullscreen || el.webkitRequestFullscreen;
+                if (enter) Promise.resolve(enter.call(el)).catch(() => {});
+            }
+        } catch (e) {
+            // 忽略用户取消或权限拒绝
+        }
+    };
     const srtBase = useBaseUrl('/docs/srts/');
 
     // 片段结束时间（src 形如 "地址,结束时间"）；用 ref 保存，元数据加载后可按视频时长修正且不会被重渲染重置
@@ -419,9 +462,9 @@ const VideoPlayer = ({ src, current, setCurrent, onNotFound }) => {
 
     return (
         <div className={`${styles.container} ${isFullWidth ? styles.containerFull : ''}`}>
-            <div className={`${styles.layout} ${isFullWidth ? styles.layoutFull : ''}`}>
+            <div ref={layoutRef} className={`${styles.layout} ${isFullWidth ? styles.layoutFull : ''}`}>
                 {/* 左侧：播放器区域 */}
-                <div className={`${styles.playerCard} ${isFullWidth ? styles.playerCardFull : ''} ${!showTranscript ? styles.playerCardSolo : ''}`}>
+                <div className={`${styles.playerCard} ${isFullWidth ? styles.playerCardFull : ''} ${isMp4 ? styles.playerCardVideo : ''} ${!showTranscript ? styles.playerCardSolo : ''}`}>
                     {isMp4 ? (
                         <div className={`${styles.videoWrapper} ${isFullWidth ? styles.videoWrapperFull : ''}`}>
                             <video
@@ -528,6 +571,32 @@ const VideoPlayer = ({ src, current, setCurrent, onNotFound }) => {
                                     </svg>
                                     <span>自动跟随</span>
                                 </button>
+
+                                {canFullscreen && (
+                                    <button
+                                        type="button"
+                                        className={`${styles.pillToggle} ${isFullscreen ? styles.pillToggleActive : ''}`}
+                                        onClick={toggleFullscreen}
+                                        title={isFullscreen ? '退出全屏' : '视频与字幕一起全屏'}
+                                    >
+                                        {isFullscreen ? (
+                                            <svg className={styles.pillIcon} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                                                <polyline points="4 14 10 14 10 20" />
+                                                <polyline points="20 10 14 10 14 4" />
+                                                <line x1="14" y1="10" x2="21" y2="3" />
+                                                <line x1="3" y1="21" x2="10" y2="14" />
+                                            </svg>
+                                        ) : (
+                                            <svg className={styles.pillIcon} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                                                <polyline points="15 3 21 3 21 9" />
+                                                <polyline points="9 21 3 21 3 15" />
+                                                <line x1="21" y1="3" x2="14" y2="10" />
+                                                <line x1="3" y1="21" x2="10" y2="14" />
+                                            </svg>
+                                        )}
+                                        <span>{isFullscreen ? '退出' : '全屏'}</span>
+                                    </button>
+                                )}
                             </div>
                         </div>
 

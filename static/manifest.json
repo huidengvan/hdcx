@@ -1,0 +1,17 @@
+{
+    "name": "禅修班",
+    "short_name": "禅修班",
+    "description": "学修指南及参考课程进度安排",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#2e8555",
+    "icons": [
+        {
+            "src": "/img/hdlogo.png",
+            "sizes": "749x797",
+            "type": "image/png",
+            "purpose": "any"
+        }
+    ]
+}

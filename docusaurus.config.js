@@ -33,6 +33,34 @@ const config = {
             attributes: { type: 'text/javascript' },
             innerHTML: `(function(){try{var s=parseInt(localStorage.getItem('readerFontSize'),10);if(s>=12&&s<=36){document.documentElement.style.setProperty('--reader-font-size',s+'px');}}catch(e){}})();`,
         },
+        {
+            tagName: 'link',
+            attributes: { rel: 'manifest', href: '/manifest.json' },
+        },
+        {
+            tagName: 'link',
+            attributes: { rel: 'apple-touch-icon', href: '/img/hdlogo.png' },
+        },
+        {
+            tagName: 'meta',
+            attributes: { name: 'apple-mobile-web-app-capable', content: 'yes' },
+        },
+        {
+            tagName: 'meta',
+            attributes: { name: 'mobile-web-app-capable', content: 'yes' },
+        },
+        {
+            tagName: 'meta',
+            attributes: { name: 'apple-mobile-web-app-title', content: '禅修班' },
+        },
+        {
+            tagName: 'meta',
+            attributes: { name: 'apple-mobile-web-app-status-bar-style', content: 'default' },
+        },
+        {
+            tagName: 'meta',
+            attributes: { name: 'theme-color', content: '#2e8555' },
+        },
     ],
 
     presets: [
